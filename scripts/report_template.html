@@ -54,6 +54,13 @@ th{font-weight:600;border-bottom:1px solid var(--ink)}
 blockquote{margin:0 0 14px;padding:10px 16px;border-left:3px solid var(--col);background:var(--tint);max-width:75ch}
 code{font-size:14px;overflow-wrap:anywhere}
 .funnel .row{grid-template-columns:minmax(12em,22em) minmax(0,1fr) 5.5em}
+h3{font-size:18px;margin:18px 0 8px;font-weight:600}
+.lag .row{grid-template-columns:minmax(6.5em,8em) minmax(0,1fr) 6.5em;padding:3px 0}
+.lag .lab small{display:block;color:var(--mute);font-size:12px}
+.lagbar{position:relative;height:16px}
+.lagbar s{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink);text-decoration:none}
+.legend .tick{width:2px;background:var(--ink)}
+.note{color:var(--mute);font-size:14px;margin-top:10px}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}
@@ -127,6 +134,8 @@ $journals
 <h2>The ink is wet: a median of $lag_med days from print to TreatmentBank</h2>
 <p>For $lag_n articles with a publication and an upload date, the median time from publication to upload into TreatmentBank is $lag_med days (quartiles $lag_q1 and $lag_q3).</p>
 $lag
+<h3>CLB's copy of the Plazi datasets</h3>
+$clb
 </div>
 <div>
 <h2>Suggested sentences</h2>
@@ -148,7 +157,7 @@ $lag
 
 <footer class="band tint"><div class="wrap">
 <p><b>Rules.</b> COL: species-descriptions skill (ChecklistBank backend 122e8a205) on the extended ColDP export a3b25699 of 317037. It counts rank species, accepted and provisionally accepted names, synonyms and ambiguous synonyms, original combinations only, no replacement names, no nomina nuda or manuscript names, each name and authorship once. Zoological names are dated by their authorship, botanical ones by their publication. Plazi: srsStats treatments with <code>bib.year=2025</code> and a “new species” status at rank species, once per genus and epithet. “Plazi” is every dataset of GBIF's Plazi installation (62,324, 33 publishers). The union adds to COL's names the Plazi names absent from all of 317037, after exact, Latin-ending, other-genus and CLB match checks; 20 of them were checked by hand on checklistbank.org.</p>
-<p><b>Still to come.</b> The lag curve over the monthly XRs (<code>sql/d1_lag_curve.sql</code>), Garrulus' independent count (<code>sql/c_garrulus_spnov_2025.sql</code>) and CLB's copy of the Plazi datasets (<code>sql/b1</code>–<code>b3</code>). Package: data, scripts and queries in the <code>new-species-2025</code> repository, prepared for Zenodo.</p>
+$still
 </div></footer>
 </body>
 </html>

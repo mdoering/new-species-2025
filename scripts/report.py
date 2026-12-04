@@ -60,6 +60,7 @@ def main():
   lag = tsv(os.path.join(data, "raw", "clb", "d1_lag_curve.tsv"))
   gar = tsv(os.path.join(data, "raw", "garrulus", "c1_summary.tsv"))
   journals = tsv(os.path.join(d, "journals_2025.tsv"))
+  chk = js(os.path.join(d, "clb_checks.json")) or {}
 
   total = next(r for r in main_rows if r["group"] == "total")
   col, union, ponly = int(total["col"]), int(total["union"]), int(total["plazi_only"])
@@ -181,13 +182,72 @@ def main():
                  f"<td>{e(r['journals'])}</td></tr>")
     return "".join(out)
 
+  cal = chk.get("d1", {})
   if lag:
-    lag_html = "<table><thead><tr><th>release</th><th>issued</th><th class=num>2025 species</th></tr></thead><tbody>" + \
-      "".join(f"<tr><td>{e(r['alias'])}</td><td>{e(r['issued'])}</td><td class=num>{n(r['species_2025'])}</td></tr>" for r in lag) + \
-      "</tbody></table>"
+    top = max(max(int(r["species_2025"]), int(r["species_2024"])) for r in lag)
+    rows = []
+    for r in lag:
+      a, m, b = int(r["species_2025"]), int(r["species_2025_xr_merged"]), int(r["species_2024"])
+      rows.append(f'<div class="row lagrow"><span class="lab">{e(r["alias"])}<small>{e(r["issued"])}</small></span>'
+                  f'<span class="bar lagbar"><span class="bar" style="width:{100 * a / top:.2f}%">'
+                  f'<i class="c" style="flex:{a - m}" title="base release {a - m:,}"></i>'
+                  f'<i class="b" style="flex:{m}" title="merged into the XR {m:,}"></i></span>'
+                  f'<s style="left:{100 * b / top:.2f}%" title="species of 2024 {b:,}"></s></span>'
+                  f'<span class="val">{a:,}<small>2024: {b:,}</small></span></div>')
+    if cal.get("calibrated"):
+      note = (f"The query reproduces the skill's count for 317037 to within 1% ({n(cal['sql_317037'])} against "
+              f"{n(cal['skill_317037'])}).")
+    else:
+      note = (f"<b>Provisional.</b> For 317037 the query gives {n(cal['sql_317037'])}, {abs(cal['difference']) * 100:.1f}% "
+              f"below the skill's {n(cal['skill_317037'])}: CLB keeps a reference's year only when its CSL date is set, and "
+              f"the skill also reads the year from the citation text, which dates most of the missing botanical names. "
+              f"The query now does the same and needs one more run.") if "sql_317037" in cal else ""
+    lag_html = (f'<h3>2025 species in each monthly XR</h3><p class=legend><span><i class="c"></i>base release</span>'
+                f'<span><i class="b"></i>merged into the XR</span><span><i class="tick"></i>species of 2024, same rules</span></p>'
+                f'<div class="lag">{"".join(rows)}</div><p class=note>{note}</p>')
   else:
     lag_html = ("<p class=pending>Pending: <code>sql/d1_lag_curve.sql</code> counts the 2025 species in each monthly XR from "
                 "COL25.10 to COL26.11 with the skill's rules, calibrated on 317037.</p>")
+
+  b1 = chk.get("b1", {})
+  if "datasets" in b1:
+    st = b1["by_state"]
+    y25 = b1["created_since_2025"].get("2025", {})
+    sc = b1.get("sector_check", {})
+    failed = sum(v for k, v in st.items() if k.startswith("last import") and not k.endswith("finished"))
+    late = b1["not_in_clb_by_gbif_year"].get("2026", 0)
+    clb_html = (f"<p>ChecklistBank holds {n(b1['datasets'] - st.get('not in CLB', 0))} of the {n(b1['datasets'])} datasets "
+                f"of GBIF's Plazi installation. {n(st.get('not in CLB', 0))} are missing, {n(late)} of them registered "
+                f"in GBIF in 2026 and not yet synchronised; {n(failed)} did not finish their last import. Of the "
+                f"{n(sum(y25.values()))} article datasets GBIF registered in 2025, COL26.11 XR merges "
+                f"{n(y25.get('xr merge sector', 0))} and has no sector on {n(y25.get('no xr merge sector', 0))}. "
+                f"The sector list read from the database agrees with the API's "
+                f"({n(sc.get('sql', 0))} against {n(sc.get('api', 0))}, {n(sc.get('sql_only', 0) + sc.get('api_only', 0))} differences).</p>")
+    marks = chk.get("b2", {}).get("usages_by_marker", [])
+    spn = sum(m["usages"] for m in marks if m["year_2025"] and "nov" in m["value"] and m["value"].startswith("sp"))
+    if marks:
+      clb_html += (f"<p>The feeds mark a new species only in the verbatim record: <code>col:nameStatus</code> “sp. nov.” in "
+                   f"ColDP, <code>dwc:nomenclaturalStatus</code> “spec. nov.” in the few Darwin Core archives. CLB does not parse "
+                   f"it into a nomenclatural status. {n(spn)} species usages of 2025 carry the mark.</p>")
+    b3 = chk.get("b3", {})
+    if "names" in b3:
+      clb_html += (f"<p>Read from CLB, the Plazi datasets hold {n(b3['names'])} species of 2025 marked new, "
+                   f"{n(b3['in_treatmentbank_list'])} of them on TreatmentBank's list; {n(b3['clb_only'])} are only in CLB "
+                   f"and {n(b3['treatmentbank_only'])} only in TreatmentBank.</p>")
+    else:
+      clb_html += "<p class=pending>Pending: CLB's own list of the Plazi new species (<code>sql/b3_plazi_spnov_2025.sql</code>).</p>"
+  else:
+    clb_html = "<p class=pending>Pending: <code>sql/b1</code>–<code>b3</code>.</p>"
+
+  todo = []
+  if not cal.get("calibrated"):
+    todo.append("a calibrated run of the lag curve (<code>sql/d1_lag_curve.sql</code>)")
+  if "names" not in chk.get("b3", {}):
+    todo.append("CLB's list of the Plazi new species (<code>sql/b3_plazi_spnov_2025.sql</code>)")
+  if not gar:
+    todo.append("Garrulus' independent count (<code>sql/c_garrulus_spnov_2025.sql</code>)")
+  still = ("<p><b>Still to come.</b> " + "; ".join(todo)[:1].upper() + "; ".join(todo)[1:] + ". " if todo else "<p>") + \
+    "Package: data, scripts and queries in the <code>new-species-2025</code> repository, prepared for Zenodo.</p>"
 
   jt = ""
   if journals:
@@ -206,7 +266,7 @@ def main():
     no_gbif=n(no_gbif), no_gbif_pct=pct(no_gbif, pnames), no_gbif_in_col=n(no_gbif_in_col), no_gbif_only=n(no_gbif_only),
     art_total=n(art_total), art_nogbif=n(art_nogbif), older=n(older), older_noauth=n(older_noauth),
     lag_med=f"{lagq['median']:.0f}", lag_q1=f"{lagq['q1']:.0f}", lag_q3=f"{lagq['q3']:.0f}", lag_n=n(lagq["n"]),
-    lag=lag_html, journals=jt, journal_txt=e(journal_txt), gar_txt=e(gar_txt),
+    lag=lag_html, clb=clb_html, still=still, journals=jt, journal_txt=e(journal_txt), gar_txt=e(gar_txt),
     acc=n(sens["accepted_only"]["species"]), plus=n(sens["plus_recombined"]["species"]),
     tb_journals=n(tb["species_journals"]), prok=n(grp["prokaryotes"]["col"]),
     fungi_share=share("fungi"), ins=share("insects"), ara=share("arachnids"), mol=share("molluscs"),

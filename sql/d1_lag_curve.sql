@@ -9,11 +9,14 @@
 --   original combinations only: no basionym authors or year, authorship not starting with "(", no basionym
 --   relation to another name, not a replacement name (nomen novum); some authorship present;
 --   each scientific name + authorship once;
---   year: botanical names by their reference's year, then the authorship year; all other names by the
---   authorship year, then the reference's year.
+--   year: botanical names by their reference's year, then the last year in the reference's citation, then the
+--   authorship year; all other names by the authorship year, then the reference's year, then its citation.
+--   reference.year is filled from CSL issued only, so the citation fallback is needed: without it the first
+--   run gave 20,000 for 317037, 765 short of the skill, nearly all of them botanical names dated by citation.
 -- Calibration: the row for 317037 must lie within 1% of the skill's 20,765 (data/derived/col_2025_names.tsv).
--- Differences: the skill reads the year from the export's CSL issued or citation, this query from reference.year,
--- and the skill decides a name without code by its taxGroup, this query treats it as non-botanical.
+-- Remaining differences: the skill decides a name without code by its taxGroup, this query treats it as
+-- non-botanical; the skill keeps the first of several usages with the same name and authorship, this query the
+-- earliest year.
 -- Output: data/raw/clb/d1_lag_curve.tsv (COPY ... \g needs psql 14 or later)
 --
 COPY (
@@ -26,8 +29,10 @@ COPY (
     SELECT rel.key, n.scientific_name, coalesce(n.authorship, '') AS authorship,
            (s.mode = 'MERGE') AS merged,
            CASE WHEN n.code = 'BOTANICAL'
-                THEN coalesce(r.year, substring(n.combination_year FROM '\d{4}')::int)
-                ELSE coalesce(substring(n.combination_year FROM '\d{4}')::int, r.year) END AS year
+                THEN coalesce(r.year, (regexp_match(r.citation, '.*\m(1[5-9]\d\d|20\d\d)\M'))[1]::int,
+                              substring(n.combination_year FROM '\d{4}')::int)
+                ELSE coalesce(substring(n.combination_year FROM '\d{4}')::int, r.year,
+                              (regexp_match(r.citation, '.*\m(1[5-9]\d\d|20\d\d)\M'))[1]::int) END AS year
     FROM rel
     JOIN name_usage u ON u.dataset_key = rel.key
     JOIN name n ON n.dataset_key = u.dataset_key AND n.id = u.name_id

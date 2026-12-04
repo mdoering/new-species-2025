@@ -3,3 +3,4 @@ clb-exports/
 __pycache__/
 .DS_Store
 data/derived/skill/headline/names.tsv
+data/raw/gbif/plazi_installation_datasets.tsv

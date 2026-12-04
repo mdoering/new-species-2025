@@ -1,0 +1,117 @@
+{
+  "b1": {
+    "by_state": {
+      "last import canceled": 1,
+      "last import failed": 10,
+      "last import finished": 62150,
+      "not in CLB": 163
+    },
+    "created_since_2025": {
+      "2025": {
+        "no xr merge sector": 1205,
+        "xr merge sector": 4300
+      },
+      "2026": {
+        "no xr merge sector": 424,
+        "not in CLB": 162,
+        "xr merge sector": 2209
+      }
+    },
+    "datasets": 62324,
+    "not_in_clb_by_gbif_year": {
+      "2024": 1,
+      "2026": 162
+    },
+    "sector_check": {
+      "api": 32725,
+      "api_only": 0,
+      "sql": 32725,
+      "sql_only": 0
+    },
+    "with_xr_sector": 32725
+  },
+  "b2": {
+    "usages_by_marker": [
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 7115,
+        "value": "sp. nov.",
+        "year_2025": true
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 7114,
+        "value": "sp. nov.",
+        "year_2025": false
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 714,
+        "value": "comb. nov.",
+        "year_2025": true
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 690,
+        "value": "comb. nov.",
+        "year_2025": false
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 99,
+        "value": "stat. nov.",
+        "year_2025": false
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 63,
+        "value": "stat. nov.",
+        "year_2025": true
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 58,
+        "value": "nom. nov.",
+        "year_2025": true
+      },
+      {
+        "format": "COLDP",
+        "term": "col_name_status",
+        "usages": 47,
+        "value": "nom. nov.",
+        "year_2025": false
+      },
+      {
+        "format": "DWCA",
+        "term": "dwc_nom_status",
+        "usages": 8,
+        "value": "spec. nov.",
+        "year_2025": true
+      },
+      {
+        "format": "DWCA",
+        "term": "dwc_nom_status",
+        "usages": 6,
+        "value": "spec. nov.",
+        "year_2025": false
+      }
+    ]
+  },
+  "b3": {
+    "status": "empty: rerun sql/b3_plazi_spnov_2025.sql"
+  },
+  "d1": {
+    "calibrated": false,
+    "difference": -0.0368,
+    "releases": 14,
+    "skill_317037": 20765,
+    "sql_317037": 20000
+  }
+}

@@ -7,6 +7,8 @@
 -- combination year is 2025. One row per name usage; the reconciliation dedups on name and authorship, since the
 -- same species can be treated in several articles. Check b2 first: if the survey shows the marker in another
 -- term, widen the WHERE clause.
+-- Postgres regular expressions mark word boundaries with \m and \M (\b is a backspace): the first run used \b and
+-- returned no rows.
 -- Output: data/raw/clb/b3_plazi_spnov_2025.tsv (COPY ... \g needs psql 14 or later)
 --
 COPY (
@@ -38,6 +40,6 @@ COPY (
   WHERE n.rank = 'SPECIES'
     AND n.combination_year = '2025'
     AND coalesce(v.terms->>'col:nameStatus', v.terms->>'dwc:nomenclaturalStatus', '')
-        ~* '(sp(ec)?\.? ?(nov|n)\b|n(ov)?\.? ?sp\b|new species)'
+        ~* '(\msp(ec)?\.? ?(nov|n)\M|\mn(ov)?\.? ?sp\M|new species)'
   ORDER BY n.scientific_name, ds.key
 ) TO STDOUT WITH (FORMAT csv, DELIMITER E'\t', HEADER true) \g data/raw/clb/b3_plazi_spnov_2025.tsv

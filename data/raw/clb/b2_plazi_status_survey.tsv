@@ -1,0 +1,747 @@
+format	col_name_status	dwc_nom_status	taxonomic_status	taxon_remarks	combination_year	names	datasets
+COLDP			accepted			26468	2752
+COLDP			synonym			10369	1365
+COLDP	sp. nov.		accepted		2025	7115	2864
+COLDP	sp. nov.		accepted		2026	3803	1388
+COLDP	comb. nov.		accepted		2025	714	250
+COLDP	sp. nov.		accepted		2024	650	267
+COLDP	sp. nov.		accepted		2023	556	85
+COLDP			accepted		1758	383	88
+COLDP			accepted		2025	379	136
+COLDP			accepted		2023	369	131
+COLDP			synonym		1914	338	79
+COLDP			accepted		2021	328	120
+COLDP	comb. nov.		accepted		2026	321	112
+COLDP	sp. nov.		accepted			311	144
+COLDP			accepted		2022	309	133
+COLDP			accepted		2020	309	136
+COLDP			accepted		2019	286	130
+COLDP			synonym		1859	272	68
+COLDP			accepted		2018	266	120
+COLDP			accepted		2024	244	113
+COLDP			accepted		1910	240	66
+COLDP			accepted		2016	237	109
+COLDP			accepted		2009	235	101
+COLDP			accepted		2014	232	101
+COLDP			accepted		2015	229	126
+COLDP			accepted		2017	225	109
+COLDP			accepted		2011	224	105
+COLDP			accepted		2005	216	73
+COLDP			accepted		2013	216	92
+COLDP			synonym		1866	208	47
+COLDP			synonym		1910	207	74
+COLDP			synonym		1853	204	55
+COLDP			synonym		1758	195	56
+COLDP			synonym		1909	191	66
+COLDP			synonym		1880	186	79
+COLDP			accepted		1896	185	45
+COLDP			synonym		1912	179	90
+COLDP			synonym		1896	177	71
+COLDP			synonym		1863	176	44
+COLDP			synonym		1931	174	60
+COLDP			synonym		1871	171	47
+COLDP			accepted		2008	171	89
+COLDP			synonym		1854	170	44
+COLDP			synonym		1893	169	68
+COLDP			accepted		1995	168	87
+COLDP			accepted		2010	163	82
+COLDP			accepted		2012	161	89
+COLDP			accepted		1965	160	70
+COLDP			synonym		1913	158	86
+COLDP			synonym		1903	158	70
+COLDP			accepted		1996	157	76
+COLDP	sp. nov.		accepted		2014	157	110
+COLDP			accepted		2000	157	81
+COLDP			accepted		1912	156	76
+COLDP			synonym		1894	156	61
+COLDP			accepted		2007	155	93
+COLDP	sp. nov.		accepted		2022	154	71
+COLDP			accepted		1903	153	56
+COLDP			accepted		2002	153	87
+COLDP			synonym		1939	152	48
+COLDP			accepted		2006	150	89
+COLDP			accepted		1895	149	59
+COLDP			accepted		1997	148	77
+COLDP			accepted		1999	147	79
+COLDP			accepted		2003	146	70
+COLDP			synonym		1902	146	63
+COLDP			synonym		1874	144	69
+COLDP			accepted		1986	142	72
+COLDP			accepted		1974	141	66
+COLDP			accepted		1914	139	66
+COLDP			synonym		1858	139	63
+COLDP			synonym		1891	138	68
+COLDP			accepted		1982	138	69
+COLDP			synonym		1906	137	72
+COLDP			synonym		1878	136	68
+COLDP			accepted		1913	136	77
+COLDP			synonym		1911	136	69
+COLDP			accepted		2004	135	67
+COLDP			synonym		1898	135	69
+COLDP			accepted		2001	134	82
+COLDP			synonym		1905	133	67
+COLDP			synonym		1924	133	54
+COLDP			synonym		1915	132	60
+COLDP			synonym		1907	132	69
+COLDP			synonym		1856	132	40
+COLDP			accepted		1973	132	61
+COLDP			synonym		1900	131	68
+COLDP			accepted		1894	130	60
+COLDP			synonym		1897	129	64
+COLDP			synonym		1916	127	54
+COLDP			synonym		1927	126	58
+COLDP			accepted		1891	126	50
+COLDP			accepted		1909	126	50
+COLDP			synonym		1890	125	58
+COLDP			synonym		1926	125	60
+COLDP			accepted		1977	125	72
+COLDP			synonym		1841	125	48
+COLDP			accepted		1993	125	76
+COLDP			synonym		1895	124	72
+COLDP			synonym		1904	124	66
+COLDP			synonym		1867	124	59
+COLDP			synonym		1873	124	44
+COLDP			accepted		1893	124	60
+COLDP			accepted		1888	124	42
+COLDP			synonym		1879	124	62
+COLDP			synonym		1921	123	60
+COLDP			synonym		1889	122	67
+COLDP			accepted		1998	122	72
+COLDP			accepted		1989	122	61
+COLDP			synonym		1883	122	42
+COLDP			synonym		1862	121	45
+COLDP			synonym		1901	121	65
+COLDP	sp. nov.		accepted		2020	121	73
+COLDP			synonym		1892	121	61
+COLDP			synonym		1877	121	53
+COLDP			accepted		1908	121	63
+COLDP			accepted		1902	120	65
+COLDP			accepted		1889	120	59
+COLDP			synonym		1881	119	56
+COLDP			accepted		1923	118	46
+COLDP			accepted		1992	118	73
+COLDP			synonym		1884	117	60
+COLDP			accepted		1859	117	63
+COLDP			accepted		1935	117	65
+COLDP			synonym		1860	117	57
+COLDP			synonym		1885	117	62
+COLDP			synonym		1888	115	59
+COLDP			accepted		1994	115	63
+COLDP			synonym		1935	114	63
+COLDP			accepted		1926	113	49
+COLDP			synonym		1861	112	56
+COLDP			synonym		1908	112	77
+COLDP			synonym		1838	112	52
+COLDP			accepted		1885	112	47
+COLDP			accepted		1981	111	68
+COLDP			accepted		1930	111	59
+COLDP			synonym		1933	110	60
+COLDP			accepted		1970	110	58
+COLDP			synonym		1930	109	57
+COLDP			synonym		1938	109	59
+COLDP			accepted		1987	109	67
+COLDP			synonym		1887	107	49
+COLDP			accepted		1985	107	72
+COLDP			accepted		1931	106	52
+COLDP	sp. nov.		accepted		2018	106	66
+COLDP			accepted		1967	106	62
+COLDP			accepted		1979	106	57
+COLDP			accepted		1988	106	68
+COLDP			synonym		1886	106	47
+COLDP			accepted		1991	105	71
+COLDP			synonym		1928	105	55
+COLDP			synonym		1958	105	37
+COLDP			synonym		1929	105	60
+COLDP			synonym		1875	105	47
+COLDP			synonym		1934	105	64
+COLDP			accepted		1915	105	62
+COLDP			accepted		1897	104	54
+COLDP			synonym		1899	104	57
+COLDP			accepted		1983	103	61
+COLDP			synonym		1922	103	54
+COLDP			accepted		1899	103	43
+COLDP			synonym		1973	103	50
+COLDP			accepted		1968	103	62
+COLDP			synonym		1923	102	62
+COLDP			synonym		1925	102	59
+COLDP			accepted		1863	102	44
+COLDP			accepted		1900	101	56
+COLDP			accepted		1925	101	57
+DWCA				This record was generated by the automat		101	2
+COLDP	sp. nov.		accepted		2021	101	47
+COLDP			synonym		1876	101	48
+COLDP			synonym		1872	100	53
+COLDP			accepted		1898	100	64
+COLDP	sp. nov.		accepted		2017	99	70
+COLDP			synonym		1932	99	58
+COLDP			synonym		1868	99	58
+COLDP			accepted		1906	99	53
+COLDP			accepted		1959	98	65
+COLDP			accepted		1877	98	47
+COLDP			accepted		1919	98	41
+COLDP			accepted		1933	97	58
+COLDP			synonym		1857	97	41
+COLDP			synonym		1870	96	51
+COLDP			synonym		1940	96	46
+COLDP			synonym		1833	96	36
+COLDP			accepted		1980	96	63
+COLDP			accepted		1911	96	61
+COLDP			accepted		1924	95	47
+COLDP			synonym		1970	95	47
+COLDP			accepted		1901	95	49
+COLDP			synonym		1937	94	53
+COLDP			accepted		1934	94	73
+COLDP			synonym		1882	93	50
+COLDP			synonym		1844	93	43
+COLDP			accepted		1990	93	65
+COLDP			synonym		1851	92	49
+COLDP			synonym		1936	92	57
+COLDP			accepted		1941	92	48
+COLDP			synonym		1842	92	39
+COLDP			synonym		1869	92	49
+COLDP			synonym		1919	91	36
+COLDP			synonym		1864	91	48
+COLDP			accepted		1964	91	55
+COLDP			accepted		1978	90	60
+COLDP			accepted		1843	90	40
+COLDP			accepted		1922	90	48
+COLDP			accepted		1963	90	49
+COLDP			accepted		1905	90	55
+COLDP			accepted		1921	89	54
+COLDP			synonym		1979	89	34
+COLDP			accepted		1972	89	55
+COLDP			accepted		1867	89	33
+COLDP			accepted		1936	87	52
+COLDP			accepted		1858	86	37
+COLDP			accepted		1971	86	59
+COLDP			accepted		1958	86	48
+COLDP			accepted		1939	86	52
+COLDP			accepted		1927	86	49
+COLDP			synonym		1920	86	49
+COLDP			accepted		1866	85	34
+COLDP			synonym		1941	85	49
+COLDP	sp. nov.		accepted		2015	85	44
+COLDP			accepted		1907	85	51
+COLDP			accepted		1962	85	53
+COLDP			accepted		1851	84	31
+COLDP	sp. nov.		accepted		2019	84	44
+COLDP			accepted		1904	84	56
+COLDP	sp. nov.		accepted		2008	84	39
+COLDP			synonym		1846	84	44
+COLDP	sp. nov.		accepted		2016	84	49
+COLDP			accepted		1852	83	36
+COLDP			synonym		1959	83	41
+COLDP			accepted		1984	83	58
+COLDP			accepted		1937	83	54
+COLDP			synonym		1843	83	40
+COLDP			synonym		2000	82	44
+COLDP			synonym		2025	82	52
+COLDP			accepted		1938	82	56
+COLDP			synonym		1918	82	35
+COLDP			synonym		1840	82	38
+COLDP			synonym		1855	82	49
+COLDP	sp. nov.		accepted		2005	82	33
+COLDP			synonym		1852	81	41
+COLDP			accepted		1857	80	41
+COLDP			synonym		1965	80	43
+COLDP			synonym		1836	80	41
+COLDP			synonym		1984	80	55
+COLDP			synonym		1865	80	46
+COLDP			accepted		1884	80	56
+COLDP			synonym		1839	80	41
+COLDP			accepted		1892	79	38
+COLDP			synonym		1917	79	34
+COLDP			accepted		1844	79	27
+COLDP			accepted		1966	79	44
+COLDP			accepted		1929	78	45
+COLDP			accepted		1854	78	30
+COLDP			accepted		1875	78	41
+COLDP			accepted		1916	78	35
+COLDP			accepted		1960	77	47
+COLDP			synonym		1837	77	41
+COLDP			accepted		1880	77	50
+COLDP			synonym		1961	76	49
+COLDP			accepted		1920	76	51
+COLDP			synonym		1975	76	45
+COLDP			synonym		1992	76	47
+COLDP			synonym		1847	75	36
+COLDP			synonym		1962	75	48
+COLDP			accepted		1890	75	37
+COLDP			accepted		1975	75	45
+COLDP			accepted		1969	75	58
+COLDP			accepted		1951	74	36
+COLDP			synonym		2002	74	40
+COLDP			synonym		1963	74	45
+COLDP			accepted		1842	73	38
+COLDP			synonym		1977	73	47
+COLDP			accepted		1872	73	42
+COLDP			synonym		1998	72	52
+COLDP			accepted		1860	72	39
+COLDP			accepted		1878	72	51
+COLDP			accepted		1932	72	50
+COLDP			synonym		1960	72	41
+COLDP			synonym		1955	71	39
+COLDP			synonym		1982	71	47
+COLDP			synonym		1957	71	42
+COLDP			accepted		1862	71	40
+COLDP			synonym		1993	71	48
+COLDP			synonym		1943	70	40
+COLDP			synonym		1988	70	49
+COLDP			synonym		1989	70	46
+COLDP			synonym		1954	70	37
+COLDP			synonym		1967	69	46
+COLDP	comb. nov.		accepted			69	29
+COLDP			synonym		1995	69	44
+COLDP			accepted		1846	69	39
+COLDP			accepted		1955	69	42
+COLDP			accepted		1838	68	51
+COLDP			accepted		1957	68	41
+COLDP			accepted		1874	68	48
+COLDP			accepted		1942	68	38
+COLDP	comb. nov.		accepted		2023	67	16
+COLDP			synonym		1999	67	40
+COLDP			synonym		1953	67	41
+COLDP			accepted		1876	66	41
+COLDP			synonym		1981	66	46
+COLDP			accepted		1952	66	35
+COLDP			synonym		1986	66	43
+COLDP			accepted		1887	66	43
+COLDP			accepted		1917	65	34
+COLDP			accepted		1956	65	44
+COLDP			synonym		1966	65	36
+COLDP			accepted		1881	65	40
+COLDP			accepted		1954	65	33
+COLDP			synonym		1972	64	43
+COLDP			accepted		1841	64	33
+COLDP			synonym		1980	63	46
+COLDP			synonym		1775	63	33
+COLDP	stat. nov.		accepted		2025	63	26
+COLDP			accepted		1940	63	54
+COLDP			synonym		1950	62	33
+COLDP			accepted		1953	62	34
+COLDP			accepted		1868	62	34
+COLDP			synonym		1956	62	32
+COLDP			accepted		1918	62	28
+COLDP	sp. nov.		accepted		2012	62	16
+COLDP			synonym		1974	62	41
+COLDP			synonym		1968	62	40
+COLDP			synonym		1987	61	46
+COLDP			accepted		1879	61	41
+COLDP			accepted		1961	61	41
+COLDP	sp. nov.		accepted		2013	61	38
+COLDP			accepted		2026	61	33
+COLDP			synonym		1991	61	35
+COLDP			accepted		1869	61	41
+COLDP			accepted		1928	61	42
+COLDP			synonym		2013	60	43
+COLDP			synonym		2016	60	29
+COLDP			accepted		1882	60	38
+COLDP			synonym		1850	59	31
+COLDP			accepted		1873	59	36
+COLDP			synonym		1996	59	42
+COLDP	nom. nov.		accepted		2025	58	23
+COLDP			accepted		1853	58	44
+COLDP	sp. nov.		accepted		2009	58	27
+COLDP			synonym		1969	58	36
+COLDP			accepted		1946	58	29
+COLDP			accepted		1950	58	32
+COLDP			synonym		2024	58	32
+COLDP			accepted		1976	58	46
+COLDP			accepted		1943	57	27
+COLDP			synonym		1985	57	37
+COLDP			synonym		2001	57	40
+COLDP			synonym		1834	57	35
+COLDP			accepted		1856	57	35
+COLDP			synonym		1835	57	37
+COLDP			synonym		1947	56	34
+COLDP			synonym		2006	56	41
+COLDP			accepted		1886	56	37
+COLDP			accepted		1883	56	34
+COLDP			synonym		2019	56	38
+COLDP			synonym		1971	56	40
+COLDP			synonym		1949	56	23
+COLDP			accepted		1840	55	26
+COLDP			synonym		2023	55	36
+COLDP			synonym		1832	55	31
+COLDP			synonym		1997	55	39
+COLDP			synonym		1976	54	34
+COLDP	sp. nov.		accepted		2007	54	26
+COLDP			synonym		1951	54	37
+COLDP			accepted		1855	53	32
+COLDP			synonym		1994	53	38
+COLDP			synonym		1824	53	16
+COLDP			accepted		1870	53	39
+COLDP	sp. nov.		accepted		2000	53	26
+COLDP			accepted		1948	52	33
+COLDP			accepted		1847	52	28
+COLDP			synonym		1983	51	30
+COLDP			synonym		1964	51	38
+COLDP	comb. nov.		accepted		2024	51	28
+COLDP			synonym		2015	51	41
+COLDP			accepted		1861	50	37
+COLDP			synonym		1830	50	37
+COLDP			synonym		1952	50	34
+COLDP			synonym		2014	50	33
+COLDP			accepted		1949	49	35
+COLDP			synonym		1845	49	34
+COLDP			synonym		2008	49	38
+COLDP			accepted		1871	49	34
+COLDP			synonym		1944	48	26
+COLDP			accepted		1837	48	34
+COLDP			accepted		1834	48	34
+COLDP			accepted		1830	48	26
+COLDP			synonym		1942	48	33
+COLDP			synonym		2026	47	13
+COLDP			accepted		1865	47	32
+COLDP	sp. nov.		accepted		2010	47	35
+COLDP			synonym		1823	47	22
+COLDP			synonym		2007	46	32
+COLDP			synonym		1945	46	28
+COLDP			synonym		1990	46	33
+COLDP			synonym		1948	46	25
+COLDP			accepted		1832	46	33
+COLDP			synonym		2003	45	30
+COLDP			accepted		1944	45	34
+COLDP			synonym		2010	45	32
+COLDP			synonym		1826	45	20
+COLDP			synonym		2017	44	31
+COLDP			accepted		1833	44	30
+COLDP			synonym		2018	44	33
+COLDP			accepted		1831	44	31
+COLDP	sp. nov.		accepted		2001	44	14
+DWCA						43	15
+COLDP			synonym		1978	43	30
+COLDP			accepted		1947	43	32
+COLDP			accepted		1945	43	24
+COLDP			synonym		1828	42	29
+COLDP			synonym		1849	41	35
+COLDP			synonym		1848	41	26
+COLDP			synonym		2009	40	31
+COLDP	sp. nov.		accepted		2004	40	21
+COLDP			synonym		1792	39	18
+COLDP			synonym		1816	39	13
+COLDP			synonym		1798	39	24
+COLDP			synonym		2021	38	31
+COLDP			accepted		1864	38	25
+COLDP			accepted		1848	38	31
+COLDP			accepted		1850	38	31
+COLDP			accepted		1845	38	26
+COLDP			synonym		1793	37	19
+COLDP			synonym		2012	37	31
+COLDP			synonym		1825	37	24
+COLDP			synonym		2011	37	32
+COLDP	sp. nov.		accepted		2002	37	17
+COLDP			synonym		1807	37	10
+COLDP			synonym		1827	36	20
+COLDP			accepted		1839	36	28
+COLDP			synonym		1802	35	18
+COLDP			synonym		1946	35	23
+COLDP			synonym		2005	34	24
+COLDP			accepted		1835	34	29
+COLDP			synonym		1781	33	23
+COLDP			accepted		1849	33	29
+COLDP			accepted		1829	33	19
+COLDP			synonym		2022	33	22
+COLDP			accepted		1825	33	27
+COLDP			synonym		1790	32	21
+COLDP			synonym		2004	32	26
+COLDP			accepted		1824	32	23
+COLDP			synonym		1831	31	17
+COLDP			synonym		1822	31	15
+COLDP			synonym		2020	31	28
+COLDP			accepted		1836	30	23
+COLDP			synonym		1803	29	12
+COLDP			synonym		1787	29	19
+COLDP			synonym		1829	29	17
+COLDP	sp. nov.		accepted		1885	29	3
+COLDP			accepted		1826	28	21
+COLDP			accepted		1828	28	18
+COLDP			synonym		1794	28	17
+COLDP			synonym		1801	27	19
+COLDP	sp. nov.		accepted		2011	27	18
+COLDP			synonym		1796	27	11
+COLDP			accepted		1822	26	18
+COLDP			accepted		1818	26	20
+COLDP			synonym		1804	26	20
+COLDP	comb. nov.		accepted		2014	26	7
+COLDP			synonym		1821	25	13
+COLDP			synonym		1818	24	16
+COLDP	sp. nov.		accepted		2003	24	11
+COLDP			accepted		1823	23	18
+COLDP			accepted		1801	23	8
+COLDP			accepted		1807	23	2
+COLDP			synonym		1777	23	13
+COLDP			accepted		1820	21	17
+COLDP			synonym		1767	21	15
+COLDP			synonym		1814	21	11
+COLDP			accepted		1775	21	15
+COLDP			synonym		1817	20	12
+COLDP	sp. nov.		accepted		2006	20	11
+COLDP			synonym		1791	20	13
+COLDP			synonym		1776	19	12
+COLDP			accepted		1816	19	10
+COLDP			synonym		1763	18	12
+COLDP	sp. nov.		accepted		1999	18	1
+COLDP			synonym		1810	18	7
+COLDP			synonym		1815	17	9
+COLDP			synonym		1820	17	12
+COLDP			synonym		1773	17	11
+COLDP			synonym		1783	17	10
+COLDP			synonym		1789	17	14
+COLDP			synonym		1797	17	10
+COLDP			accepted		1798	17	13
+COLDP			accepted		1789	16	10
+COLDP	nom. nov.		accepted		2026	16	16
+COLDP			synonym		1811	16	12
+COLDP			synonym		1778	15	9
+COLDP			accepted		1817	15	12
+COLDP			accepted		1827	14	13
+COLDP			synonym		1808	14	12
+COLDP	stat. nov.		accepted		2026	14	12
+COLDP			synonym		1819	14	10
+COLDP	comb. nov.		accepted		2005	13	1
+COLDP			accepted		1809	13	10
+COLDP			synonym		1795	13	5
+COLDP			accepted		1813	13	4
+COLDP			accepted		1790	12	9
+COLDP			accepted		1766	12	10
+COLDP			accepted		1815	12	9
+COLDP			accepted		1792	12	10
+COLDP			accepted		1819	11	10
+COLDP	comb. nov.		accepted		2019	11	5
+COLDP			synonym		1806	11	9
+COLDP			accepted		1805	11	7
+COLDP	sp. nov.		accepted		1970	11	2
+COLDP	comb. nov.		accepted		2020	11	9
+COLDP	stat. nov.		accepted		2023	11	3
+COLDP	sp. nov.		accepted		1993	11	2
+COLDP	comb. nov.		accepted		2009	10	4
+COLDP			accepted		1804	10	10
+COLDP			accepted		1806	10	8
+COLDP	comb. nov.		accepted		2021	10	6
+COLDP	comb. nov.		accepted		2022	10	6
+COLDP			accepted		1821	10	9
+COLDP			accepted		1796	10	3
+COLDP	comb. nov.		accepted		2002	10	3
+COLDP			synonym		1761	10	7
+COLDP			accepted		1773	10	5
+COLDP			synonym		1766	10	7
+COLDP			synonym		1788	10	9
+COLDP			accepted		1802	9	9
+COLDP			synonym		1771	9	8
+COLDP			synonym		1764	9	7
+COLDP			accepted		1771	9	8
+COLDP	comb. nov.		accepted		2013	9	1
+COLDP			synonym		1786	9	7
+COLDP			accepted		1781	8	7
+COLDP	nom. nov.		accepted		2024	8	7
+COLDP	nom. nov.		accepted		2023	8	3
+COLDP			synonym		1779	8	7
+COLDP			synonym		1785	8	7
+COLDP			synonym		1805	8	7
+COLDP			accepted		1794	8	7
+DWCA		spec. nov.			2025	8	5
+COLDP			synonym		1813	7	5
+COLDP			accepted		1793	7	6
+COLDP			accepted		1788	7	7
+COLDP			synonym		1768	7	4
+COLDP	comb. nov.		accepted		2011	7	3
+COLDP			accepted		1763	7	4
+COLDP			accepted		1812	7	4
+COLDP	comb. nov.		accepted		1984	7	1
+COLDP	stat. nov.		accepted		1968	7	1
+COLDP			accepted		1780	7	6
+COLDP			synonym		1809	7	6
+COLDP			synonym		1799	7	4
+DWCA					1956	6	1
+COLDP			accepted		1753	6	4
+COLDP	comb. nov.		accepted		2010	6	3
+COLDP			accepted		1791	6	4
+COLDP			accepted		1810	6	6
+COLDP	comb. nov.		accepted		2015	6	3
+COLDP	comb. nov.		accepted		2000	5	3
+COLDP			accepted		1767	5	5
+COLDP			accepted		1777	5	4
+COLDP			accepted		1778	5	5
+COLDP			accepted		1808	5	5
+COLDP			accepted		1811	5	5
+COLDP			accepted		1814	5	4
+COLDP	sp. nov.		accepted		1956	5	1
+COLDP			synonym		1782	5	4
+COLDP			synonym		1800	5	3
+COLDP	comb. nov.		accepted		2018	5	3
+COLDP			accepted		1776	4	4
+COLDP	comb. nov.		accepted		1982	4	1
+COLDP			synonym		1780	4	4
+COLDP	nom. nov.		accepted		2014	4	1
+COLDP	comb. nov.		accepted		2007	4	2
+COLDP	comb. nov.		accepted		2016	4	3
+COLDP			accepted		1782	4	4
+COLDP			accepted		1783	4	4
+COLDP			synonym		1784	4	4
+COLDP			accepted		1797	3	1
+COLDP	stat. nov.		accepted		2019	3	2
+COLDP	nom. nov.		accepted		2003	3	1
+DWCA					2014	3	2
+COLDP	nom. nov.		accepted		2020	3	2
+DWCA					1981	3	2
+COLDP	comb. nov.		accepted		1980	3	1
+COLDP	comb. nov.		accepted		1979	3	1
+COLDP	sp. nov.		accepted		1962	3	2
+COLDP			synonym		1774	3	3
+COLDP	sp. nov.		accepted		1997	3	1
+COLDP	sp. nov.		accepted		1998	3	3
+COLDP			accepted		1803	3	3
+COLDP	stat. nov.		accepted		1944	3	1
+COLDP			accepted		1795	3	2
+COLDP			accepted		1787	3	3
+COLDP	comb. nov.		accepted		1970	3	1
+COLDP			accepted		1764	3	2
+COLDP	comb. nov.		accepted		2017	3	3
+DWCA					1876	3	2
+COLDP			accepted		1757	3	1
+COLDP	comb. nov.		accepted		2008	3	1
+COLDP			synonym		1812	3	2
+COLDP			accepted		1799	2	2
+COLDP	stat. nov.		accepted		2011	2	2
+COLDP			accepted		1768	2	2
+COLDP			accepted		1761	2	2
+COLDP	stat. nov.		accepted		1932	2	2
+COLDP			accepted		1786	2	2
+COLDP	sp. nov.		accepted		1857	2	2
+COLDP	stat. nov.		accepted		1979	2	2
+COLDP			accepted		1785	2	2
+DWCA			synonym			2	1
+COLDP	stat. nov.		accepted		1974	2	1
+COLDP	comb. nov.		accepted		1972	2	1
+COLDP	sp. nov.		accepted		1968	2	2
+COLDP	stat. nov.		accepted		1967	2	1
+COLDP	sp. nov.		accepted		1981	2	2
+COLDP	stat. nov.		accepted		2013	2	1
+COLDP	stat. nov.		accepted		1918	2	2
+DWCA					1758	2	2
+COLDP			synonym		1772	2	2
+COLDP	stat. nov.		accepted			2	2
+COLDP	stat. nov.		accepted		1903	2	2
+COLDP			accepted		1800	2	2
+COLDP	sp. nov.		accepted		1870	1	1
+DWCA			synonym		1879	1	1
+DWCA		spec. nov.				1	1
+COLDP	sp. nov.		accepted		1872	1	1
+DWCA		spec. nov.			2026	1	1
+COLDP	sp. nov.		accepted		1879	1	1
+COLDP	sp. nov.		accepted		1883	1	1
+COLDP	sp. nov.		accepted		1891	1	1
+COLDP	sp. nov.		accepted		1911	1	1
+DWCA		spec. nov.			2023	1	1
+DWCA		spec. nov.			2021	1	1
+COLDP	sp. nov.		accepted		1917	1	1
+COLDP	sp. nov.		accepted		1918	1	1
+COLDP	sp. nov.		accepted		1920	1	1
+COLDP	sp. nov.		accepted		1924	1	1
+COLDP	sp. nov.		accepted		1934	1	1
+COLDP	sp. nov.		accepted		1936	1	1
+COLDP	sp. nov.		accepted		1943	1	1
+COLDP	sp. nov.		accepted		1983	1	1
+DWCA		spec. nov.			2010	1	1
+COLDP			accepted		1784	1	1
+COLDP			accepted		1769	1	1
+COLDP			accepted		1762	1	1
+COLDP	stat. nov.		accepted		1847	1	1
+COLDP			accepted		1592	1	1
+COLDP			accepted		1564	1	1
+COLDP			accepted		1078	1	1
+COLDP	stat. nov.		accepted		2024	1	1
+COLDP	stat. nov.		accepted		2020	1	1
+COLDP	stat. nov.		accepted		2018	1	1
+COLDP	stat. nov.		accepted		2010	1	1
+COLDP	stat. nov.		accepted		2008	1	1
+COLDP	stat. nov.		accepted		2006	1	1
+COLDP	stat. nov.		accepted		2001	1	1
+COLDP	stat. nov.		accepted		1993	1	1
+COLDP	stat. nov.		accepted		1991	1	1
+COLDP	stat. nov.		accepted		1990	1	1
+COLDP	stat. nov.		accepted		1981	1	1
+COLDP	stat. nov.		accepted		1976	1	1
+COLDP	stat. nov.		accepted		1975	1	1
+COLDP	stat. nov.		accepted		1972	1	1
+COLDP	stat. nov.		accepted		1971	1	1
+COLDP	stat. nov.		accepted		1966	1	1
+COLDP	stat. nov.		accepted		1965	1	1
+COLDP	stat. nov.		accepted		1952	1	1
+COLDP	stat. nov.		accepted		1950	1	1
+COLDP	stat. nov.		accepted		1948	1	1
+COLDP	stat. nov.		accepted		1947	1	1
+COLDP	stat. nov.		accepted		1942	1	1
+COLDP	stat. nov.		accepted		1887	1	1
+COLDP	stat. nov.		accepted		1939	1	1
+COLDP	stat. nov.		accepted		1937	1	1
+COLDP	stat. nov.		accepted		1934	1	1
+COLDP	stat. nov.		accepted		1930	1	1
+COLDP	stat. nov.		accepted		1929	1	1
+COLDP	stat. nov.		accepted		1927	1	1
+COLDP	stat. nov.		accepted		1919	1	1
+COLDP	stat. nov.		accepted		1915	1	1
+COLDP	stat. nov.		accepted		1914	1	1
+COLDP	stat. nov.		accepted		1912	1	1
+COLDP	stat. nov.		accepted		1907	1	1
+COLDP	stat. nov.		accepted		1906	1	1
+COLDP	stat. nov.		accepted		1902	1	1
+COLDP	stat. nov.		accepted		1891	1	1
+COLDP	stat. nov.		accepted		1860	1	1
+COLDP	stat. nov.		accepted		1878	1	1
+COLDP	stat. nov.		accepted		1886	1	1
+COLDP	stat. nov.		accepted		1940	1	1
+COLDP			synonym		1770	1	1
+COLDP	comb. nov.		accepted		2012	1	1
+COLDP			synonym		1762	1	1
+COLDP			synonym		1760	1	1
+COLDP			synonym		1759	1	1
+COLDP			synonym		1757	1	1
+COLDP			synonym		1754	1	1
+COLDP			synonym		1753	1	1
+COLDP			synonym		1283	1	1
+COLDP			synonym		1169	1	1
+COLDP			synonym		1131	1	1
+COLDP	comb. nov.		accepted		2006	1	1
+COLDP			synonym		1123	1	1
+COLDP			synonym		1031	1	1
+COLDP	nom. nov.		accepted		1941	1	1
+COLDP	nom. nov.		accepted		2001	1	1
+COLDP	comb. nov.		accepted		2001	1	1
+COLDP	stat. nov.		accepted		1889	1	1
+COLDP	comb. nov.		accepted		1978	1	1
+DWCA		spec. nov.			2014	1	1
+COLDP	comb. nov.		accepted		1937	1	1
+COLDP	comb. nov.		accepted		1920	1	1
+COLDP	comb. nov.		accepted		1897	1	1
+COLDP	nom. nov.		accepted		2019	1	1
+DWCA					2024	1	1
+DWCA					2022	1	1
+DWCA					2020	1	1
+DWCA					2018	1	1
+DWCA					2011	1	1
+DWCA					1970	1	1
+COLDP	nom. nov.		accepted		2021	1	1
+DWCA					1953	1	1
+DWCA					1941	1	1
+DWCA					1931	1	1
+DWCA					1906	1	1
+DWCA					1887	1	1
+DWCA					1858	1	1
+DWCA					1836	1	1
+DWCA					1820	1	1
+DWCA					1779	1	1
+DWCA					1776	1	1
+COLDP	nom. nov.		accepted		2022	1	1
+DWCA				This record was generated by the automat	1964	1	1
+COLDP	sp. nov.		accepted		1816	1	1
+COLDP	sp. nov.		accepted		1836	1	1
+COLDP	sp. nov.		accepted		1845	1	1
+COLDP	sp. nov.		accepted		1854	1	1
+DWCA				This record was generated by the automat	1889	1	1
+COLDP	sp. nov.		accepted		1860	1	1
+COLDP	sp. nov.		accepted		1866	1	1
+DWCA			synonym		1935	1	1
+DWCA			synonym		1896	1	1
+COLDP	sp. nov.		accepted		1867	1	1
