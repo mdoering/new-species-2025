@@ -36,3 +36,21 @@
   7,240 of 10,336
   7,640 of 10,336
   8,040 of 10,336
+  attempt 1: IncompleteRead(428305 bytes read)
+  attempt 2: IncompleteRead(428335 bytes read)
+  8,440 of 10,336
+  attempt 1: IncompleteRead(404516 bytes read)
+  attempt 2: IncompleteRead(363022 bytes read)
+  attempt 3: IncompleteRead(411002 bytes read)
+  8,840 of 10,336
+  attempt 1: HTTP 400
+  attempt 1: IncompleteRead(788687 bytes read)
+  attempt 2: IncompleteRead(805164 bytes read)
+  attempt 1: IncompleteRead(273654 bytes read)
+  attempt 2: IncompleteRead(312722 bytes read)
+  9,240 of 10,336
+  9,640 of 10,336
+  attempt 1: IncompleteRead(610080 bytes read)
+  10,040 of 10,336
+  attempt 1: IncompleteRead(118680 bytes read)
+fetched 2026-12-04: 9,365 of 10,336 found

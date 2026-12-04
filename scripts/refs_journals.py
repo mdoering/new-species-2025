@@ -70,6 +70,10 @@ def citation_journal(cit, known):
   # botanical style "Austral. Orchid Res. 7: 75 (2025)": the whole head when it has no year
   if not re.search(r"\b(1[89]|20)\d\d\b", head):
     return head, "citation segment"
+  # after the author and year: a short remainder is the journal alone ("Jones (2025). Austral. Orchid Res. 7: 75")
+  rest = re.split(r"\b(?:1[89]|20)\d\d[a-z]?\)?\.?\s+", head)[-1].strip(" .,")
+  if rest and len(rest.split()) <= 6:
+    return rest, "citation segment"
   seg = re.split(r"(?<=[a-z\)\]?!])\.\s+(?=[A-Z])", head)[-1]
   return seg.strip(), "citation segment"
 

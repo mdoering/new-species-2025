@@ -12,6 +12,7 @@ Columns:
   col_via_plazi       ... whose source dataset is in the Plazi installation (article datasets merged by the XR)
   col_via_base        ... from a curated checklist of the base release
   col_via_xr_other    ... from another source the XR merges (ZooBank, ...)
+  col_and_plazi       ... that TreatmentBank lists too
   plazi               Plazi (TreatmentBank) new species names of 2025, all classes
   plazi_in_col_2025   ... among COL's 2025 species
   plazi_only          ... not in COL at all
@@ -76,7 +77,7 @@ def main():
 
   union = read_tsv(args.union)
   plazi = read_tsv(args.plazi)
-  cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "plazi", "plazi_in_col_2025", "plazi_only",
+  cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "col_and_plazi", "plazi", "plazi_in_col_2025", "plazi_only",
           "union", "plazi_share", "journals"]
 
   def tally(key_fn, keys):
@@ -91,6 +92,8 @@ def main():
           c["col_via_" + r["path"]] += 1
         if r["inPlazi"] == "yes":
           c["plazi_listed"] += 1
+          if r["origin"] == "COL":
+            c["col_and_plazi"] += 1
         j = journal_key(r["issn"], r["journal"])
         if j:
           jour[k].add(j)

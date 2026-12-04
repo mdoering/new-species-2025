@@ -25,6 +25,8 @@ import urllib.request
 API = "https://api.crossref.org/works"
 UA = "new-species-2025-verification/1.0 (stdlib urllib)"
 BATCH = 40
+# only the fields used: full records carry abstracts and reference lists, and big responses break off
+SELECT = "DOI,type,container-title,short-container-title,ISSN,issn-type,publisher,issued,published-online,published-print"
 
 csv.field_size_limit(2 ** 31 - 1)
 
@@ -64,6 +66,13 @@ def slim(item):
           "print": "-".join(str(x) for x in printed[0] if x)}
 
 
+def save(path, have):
+  with gzip.open(path + ".tmp", "wt", encoding="utf-8") as f:
+    for d in sorted(have):
+      f.write(json.dumps(have[d], ensure_ascii=False, sort_keys=True) + "\n")
+  os.replace(path + ".tmp", path)
+
+
 def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   ap.add_argument("names")
@@ -88,7 +97,7 @@ def main():
   for i in range(0, len(todo), BATCH):
     batch = todo[i:i + BATCH]
     flt = ",".join("doi:" + d for d in batch)
-    res = get(f"{API}?" + urllib.parse.urlencode({"filter": flt, "rows": BATCH * 2}))
+    res = get(f"{API}?" + urllib.parse.urlencode({"filter": flt, "rows": BATCH * 2, "select": SELECT}))
     found = {}
     for item in ((res or {}).get("message") or {}).get("items") or []:
       found[item["DOI"].lower()] = slim(item)
@@ -96,10 +105,9 @@ def main():
       have[d] = found.get(d) or {"doi": d, "found": False}
     if (i // BATCH) % 10 == 0:
       print(f"  {i + len(batch):,} of {len(todo):,}", file=sys.stderr, flush=True)
+      save(args.out, have)
     time.sleep(0.5)
-  with gzip.open(args.out, "wt", encoding="utf-8") as f:
-    for d in sorted(have):
-      f.write(json.dumps(have[d], ensure_ascii=False, sort_keys=True) + "\n")
+  save(args.out, have)
   print(f"fetched {datetime.date.today()}: {sum(1 for r in have.values() if r['found']):,} of {len(have):,} found",
         file=sys.stderr)
 

@@ -1,0 +1,30 @@
+{
+ "publications": 8971,
+ "publications_by_type": {
+  "journal": 8150,
+  "unknown": 817,
+  "peer-review": 1,
+  "posted-content": 1,
+  "journal-issue": 1,
+  "monograph": 1
+ },
+ "journal_identified_by": {
+  "Crossref": 3859,
+  "known title in citation": 2099,
+  "citation segment": 1665,
+  "none": 817,
+  "COL containerTitle": 494,
+  "TreatmentBank": 37
+ },
+ "journals": 927,
+ "journals_by_issn": 341,
+ "journals_by_title_only": 586,
+ "journals_identified_without_citation_parsing": 488,
+ "journals_plazi_processed": 139,
+ "species_in_plazi_processed_journals": 11274,
+ "species_in_journals": 17561,
+ "species_without_reference": {
+  "COL": 1685
+ },
+ "species_in_monographs_or_unknown": 2345
+}
