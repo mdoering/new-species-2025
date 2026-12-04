@@ -1,0 +1,90 @@
+# Species described in 2025: Catalogue of Life and Plazi
+
+Data, scripts and queries behind the figures of the Nature Correspondence "Count the year's new species while the
+ink is still wet" (Catalogue of Life × Plazi). Every figure in the letter is reproducible from the files here, with
+its counting rules stated below.
+
+## Question
+
+How many species were described in 2025, as known on 2026-12-04 to the Catalogue of Life (COL) and to Plazi's
+TreatmentBank, how much of that arrived through TreatmentBank, and how is it spread over groups and journals?
+
+## Sources
+
+| source | version | how it was read |
+|---|---|---|
+| Catalogue of Life | **COL26.11 XR**, ChecklistBank dataset **317037**, DOI [10.48580/dgzzc](https://doi.org/10.48580/dgzzc), issued 2026-11-20, import attempt 662 | extended ColDP export `a3b25699-2de1-4bc5-a4e7-24a3f822eb6b` (1.26 GB, created 2026-11-27, SHA-256 `50d0c6ed1bdda1a793b189dca8a52aa054312e459fda8e7a7b85305e451095c2`), from `https://api.checklistbank.org/job/a3b25699-2de1-4bc5-a4e7-24a3f822eb6b`. Not in this repository; put it at `clb-exports/`. |
+| ChecklistBank API | `d8ef583 2026-12-03` | sectors of 317037, the CLB copies of the Plazi datasets, the taxGroup vocabulary, the name match API (`data/raw/clb/`) |
+| Plazi TreatmentBank | statistics API `https://tb.plazi.org/GgServer/{srsStats,dioStats}/stats`, fetched 2026-12-04 15:04 UTC | every query URL with its fetch time is in `data/raw/tb/queries.tsv` |
+| GBIF | Plazi HTTP installation `7ce8aef1-9e92-11dc-8740-b8a03c50a999`, 62,324 datasets, fetched 2026-12-04 15:05 UTC | `data/raw/gbif/` |
+| Crossref | works API, fetched 2026-12-04 | journal and ISSN of every DOI (`data/raw/crossref/`) |
+| species-descriptions skill | ChecklistBank backend commit `122e8a205` (`.claude/skills/species-descriptions/`) | copied as `scripts/species_descriptions.py` |
+| Garrulus, CLB database | queries in `sql/`, results to come in `data/raw/garrulus/` and `data/raw/clb/` | run by the ChecklistBank team |
+
+**"Plazi"** means every dataset GBIF's Plazi installation hosts, whoever publishes it (Plazi.org, European Journal of
+Taxonomy, ZooKeys, PhytoKeys, MycoKeys, Zoosystema and 27 more), not the Plazi.org publisher alone.
+
+## Counting rules
+
+**COL** (the skill, `scripts/species_descriptions.SKILL.md`): rank species; accepted, provisionally accepted,
+synonym and ambiguous synonym; original combinations only (no basionym authorship, no bracketed authorship, no
+basionym relation to another name); no replacement names; nomenclatural status not "not established",
+"manuscript" or "chresonym"; each scientific name + authorship once; year 2025, taken for zoological and other names
+from the authorship, for botanical names from the publication (reference issued, else the citation). The group is
+the `clb:taxGroup` ChecklistBank assigns.
+
+**Plazi**: treatments in TreatmentBank articles of 2025 (`bib.year=2025`) whose taxonomic status is a spelling of
+"new species" (`sp. nov.` and 9 rare variants, `data/raw/tb/status_spellings.json`), at rank species, counted once
+per genus + species epithet.
+
+**Reconciliation** (`scripts/reconcile.py`): each Plazi name is compared with all of COL26.11 XR: among COL's 2025
+species; in COL with another year; in another genus (already recombined); a Latin ending variant; found by the CLB
+match API; or not in COL. The **union** is every COL 2025 species plus the Plazi names not in COL at all.
+
+**Path into COL**: a COL 2025 name came *via Plazi* when the dataset it was taken from (`sourceID`) is in the Plazi
+installation; *via the base release* when a curated checklist of the base release holds it (the XR merges onto the
+base, so a name both have counts as base); otherwise *via another XR source* (ZooBank, …).
+
+## Rerun
+
+```sh
+# fetches (network), each writes data/raw
+python3 -I scripts/gbif_plazi_datasets.py data/raw/gbif
+python3 -I scripts/tb_fetch.py data/raw/tb
+python3 -I scripts/clb_fetch.py data/raw/clb --release 317037 --gbif data/raw/gbif/plazi_installation_fetch.json --names data/derived/col_2025_names.tsv
+curl -s https://api.checklistbank.org/vocab/taxgroup -o data/raw/clb/vocab_taxgroup.json
+python3 -I scripts/clb_match.py data/derived/plazi_match_requests.tsv data/raw/clb/match_317037.jsonl.gz
+python3 -I scripts/crossref_fetch.py data/derived/col_2025_names.tsv data/derived/plazi_tb_articles.tsv data/raw/crossref/works.jsonl.gz
+# COL counts with the skill (reads the export zip; asks the CLB API for vocabularies)
+sh scripts/skill_runs.sh
+# everything in data/derived from data/raw and the export, offline and deterministic
+sh scripts/derive.sh
+```
+
+All scripts are Python 3 standard library only (tested with 3.13), run with `python3 -I`, paths as arguments.
+`clb_match.py` needs `plazi_match_requests.tsv` from a first `reconcile.py` run; a rerun with the cache answers them.
+
+The SQL in `sql/` runs in `psql` 14 or later from the repository root (it writes with `COPY … TO STDOUT \g file`):
+`00_load_plazi_keys.sql` first, then `b1`–`b3` in the same session on ChecklistBank, `d1_lag_curve.sql` on
+ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
+
+## Claims and the files behind them
+
+| claim | file |
+|---|---|
+| species of 2025 in COL26.11 XR | `data/derived/col_2025_names.tsv`, `data/derived/skill/*/summary.txt` |
+| range under other rules | `data/derived/sensitivity.tsv`, `data/derived/recombined_2025.tsv` |
+| Plazi new species of 2025 | `data/derived/plazi_tb_species.tsv`, `plazi_tb_treatments.tsv`, `plazi_tb_summary.json` |
+| Plazi names not in COL, union | `data/derived/plazi_2025_names.tsv`, `union_2025_names.tsv`, `reconcile_summary.json` |
+| path into COL (via Plazi, base, other) | `data/derived/col_2025_paths.tsv` |
+| reach of TreatmentBank articles (GBIF, CLB, XR) | `data/derived/plazi_tb_articles.tsv`, `reconcile_summary.json` (`articles_reach`) |
+| shares per group and code | `data/derived/breakdown_main.tsv`, `breakdown_taxgroup.tsv`, `breakdown_code.tsv`, `breakdown_taxgroup_code.tsv` |
+| journals and publications | `data/derived/journals_2025.tsv`, `references_2025.tsv`, `refs_journals_summary.json` |
+| lag curve | `sql/d1_lag_curve.sql` → `data/raw/clb/d1_lag_curve.tsv` |
+| Garrulus (provisional) | `sql/c_garrulus_spnov_2025.sql` → `data/raw/garrulus/` |
+| the verification report | `report/index.html` |
+
+## Licence
+
+Data: CC BY 4.0. Scripts and queries: Apache 2.0. (To be confirmed.) The TreatmentBank, GBIF, Crossref and COL
+records keep their own licences.

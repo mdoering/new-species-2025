@@ -217,7 +217,7 @@ def main():
   missing_ids = col25_ids - set(by_id)
   # canonical names of the counted COL names, read from the archive (only those sharing an epithet with Plazi)
   col25_canon = defaultdict(list)
-  for cid in col25_ids:
+  for cid in sorted(col25_ids):
     u = by_id.get(cid)
     if u:
       col25_canon[f"{u['genus']} {u['epithet']}"].append(u)
@@ -252,7 +252,8 @@ def main():
     auth = surnames(p["authority"])
     cls, cu, detail = None, None, ""
     if canon in col25_canon:
-      cls, cu = "col_2025", col25_canon[canon][0]
+      # homonyms or duplicates with other authors: the one sharing an author with Plazi, then the lowest id
+      cls, cu = "col_2025", min(col25_canon[canon], key=lambda u: (not (auth & surnames(u["authorship"])), u["ID"]))
     elif canon in species:
       us = species[canon]
       by_year = {u["year"] for u in us}

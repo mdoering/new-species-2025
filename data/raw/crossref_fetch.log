@@ -24,3 +24,15 @@
   attempt 1: IncompleteRead(946613 bytes read)
   5,240 of 10,336
   attempt 1: IncompleteRead(902410 bytes read)
+  attempt 1: IncompleteRead(35231 bytes read)
+  5,640 of 10,336
+  attempt 1: IncompleteRead(166263 bytes read)
+  6,040 of 10,336
+  6,440 of 10,336
+  attempt 1: HTTP 400
+  attempt 1: HTTP 429
+  6,840 of 10,336
+  attempt 1: IncompleteRead(407607 bytes read)
+  7,240 of 10,336
+  7,640 of 10,336
+  8,040 of 10,336

@@ -8184,8 +8184,8 @@ COL	Haploniscus nyx	Knauber & Riehl in Knauber, Schell, Brandt & Riehl, 2025	KW2
 COL	Haplopappus neoscaposus	Zuloaga & C.A.Zanotti	V5J93			base	angiosperms	botanical			
 COL	Haploperla longa	Rehman, Huo & Du, 2025	V9RLG			base	otherinsects	zoological			10.1080/00379271.2025.2513609
 COL	Haploperla reniforma	Rehman, Huo & Du, 2025	V9WN3			base	otherinsects	zoological			10.1080/00379271.2025.2513609
-COL	Haplothrips (Trybomiella) microcephalum	Priesner, 2025	VQ5Q6		yes	base	otherinsects	zoological			
-COL	Haplothrips (Trybomiella) microcephalum	Rasool, Alattal, Ansi & Aldhafer, 2025	V3CQ3			base	otherinsects	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5627.3.2
+COL	Haplothrips (Trybomiella) microcephalum	Priesner, 2025	VQ5Q6			base	otherinsects	zoological			
+COL	Haplothrips (Trybomiella) microcephalum	Rasool, Alattal, Ansi & Aldhafer, 2025	V3CQ3		yes	base	otherinsects	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5627.3.2
 COL	Happia decaensi	Gargominy, 2025	DKNGQ		yes	base	gastropods	zoological	ZooKeys		10.3897/zookeys.1230.133585
 COL	Haptomerus maximi	Borovec & Colonnelli, 2025	V9V8Y			base	coleoptera	zoological			
 COL	Haptomerus metallicus	Borovec & Colonnelli, 2025	V9SXK			base	coleoptera	zoological			
@@ -11069,14 +11069,14 @@ COL	Merucata pujoli	Scorpione, Soares & Camargo, 2025	V9668		yes	base	diptera	zo
 COL	Merucata vieirai	Soares, Camargo & Lamas, 2025	V9935		yes	base	diptera	zoological			10.11646/zootaxa.5692.3.3
 COL	Meruliopsis rhizomorpha	Y. C. Dai, Chao G. Wang & Yuan Yuan, 2025	V8TPV		yes	plazi	basidiomycetes	botanical	IMA Fungus		10.3897/imafungus.16.161336
 COL	Mesalina cryptica	Šmíd, Velenská, Pola, Tamar, Busais, Shobrak, Almutairi, Salim, Alsubaie, Algethami, Algethami, Alanazi, Alshammari, Egan, Ramalho, Olson, Smithson, Chirio, Burger, Huyssteen, Petford & Carranza, 2025	V7DLL			base	chordates	zoological			
-COL	Mesandrothrips brevisetis	Okajima & Masumato, 2025	VPWB6		yes	base	otherinsects	zoological			
-COL	Mesandrothrips brevisetis	Okajima & Masumoto, 2025	VPWB5			base	otherinsects	zoological			
+COL	Mesandrothrips brevisetis	Okajima & Masumato, 2025	VPWB6			base	otherinsects	zoological			
+COL	Mesandrothrips brevisetis	Okajima & Masumoto, 2025	VPWB5		yes	base	otherinsects	zoological			
 COL	Mesandrothrips crassicornis	Okajima & Masumato, 2025	VQ3HC			base	otherinsects	zoological			
 COL	Mesandrothrips crassicornis	Okajima & Masumoto, 2025	VQ3HB		yes	base	otherinsects	zoological			
-COL	Mesandrothrips eximius	Okajima & Masumato, 2025	VPZQ3		yes	base	otherinsects	zoological			
-COL	Mesandrothrips eximius	Okajima & Masumoto, 2025	VPZQ2			base	otherinsects	zoological			
-COL	Mesandrothrips ichikaianus	Okajima & Masumato, 2025	VQB4H		yes	base	otherinsects	zoological			
-COL	Mesandrothrips ichikaianus	Okajima & Masumoto, 2025	VQB4G			base	otherinsects	zoological			
+COL	Mesandrothrips eximius	Okajima & Masumato, 2025	VPZQ3			base	otherinsects	zoological			
+COL	Mesandrothrips eximius	Okajima & Masumoto, 2025	VPZQ2		yes	base	otherinsects	zoological			
+COL	Mesandrothrips ichikaianus	Okajima & Masumato, 2025	VQB4H			base	otherinsects	zoological			
+COL	Mesandrothrips ichikaianus	Okajima & Masumoto, 2025	VQB4G		yes	base	otherinsects	zoological			
 COL	Mesanthura sol	Shiraki & Kakui, 2025	KZJ4D			base	crustacean	zoological	Journal of the Marine Biological Association of the United Kingdom		10.1017/s0025315425000402
 COL	Mesembrinella guimaraesi	Gomes & Solórzano Kraemer, 2025	VRWJ9			xr_other	diptera	zoological			
 COL	Mesenchytraeus jeombongensis	Dózsa-Farkas, Nagy, Felföldi & Hong, 2025	KTTX4			base	otheranimals	zoological	Animal Taxonomy and Ecology		10.1556/1777.2024.00031
@@ -14788,8 +14788,8 @@ COL	Phyllophaga (Phytalus) psittacina	Cortes-Dávila, Lozano-Trejo, Ramírez-Pon
 COL	Phyllophaga (Phytalus) sumacoensis	Barria & Franco, 2025	V7KD6			base	coleoptera	zoological	Faunitaxys 13(50):1-6		10.64338/im.1140.pjfuq
 COL	Phylloporia afropectinata	Decock, Jerusalem, Amalfi & Castillo, 2025	V4KM5		yes	plazi	basidiomycetes	botanical			
 COL	Phylloporia cinnamomea	Decock, Yombiy., & Amalfi, 2025	V4KM4		yes	plazi	basidiomycetes	botanical			
-COL	Phylloporia memecyli	Jerusalem & Amalfi & Yombiyeni & Castillo & Decock, 2025	V4KM6		yes	plazi	basidiomycetes	botanical			
-COL	Phylloporia memecyli	Jerusalem, Yombiy., Amalfi & Decock, 2025	V4KLZ			plazi	basidiomycetes	botanical			
+COL	Phylloporia memecyli	Jerusalem & Amalfi & Yombiyeni & Castillo & Decock, 2025	V4KM6			plazi	basidiomycetes	botanical			
+COL	Phylloporia memecyli	Jerusalem, Yombiy., Amalfi & Decock, 2025	V4KLZ		yes	plazi	basidiomycetes	botanical			
 COL	Phylloporia miomboensis	Decock & Amalfi, 2025	V4KM3		yes	plazi	basidiomycetes	botanical			
 COL	Phylloporia pseudoweberiana	Jerusalem & Amalfi & Yombiyeni & Castillo & Decock, 2025	V4KLX		yes	plazi	basidiomycetes	botanical			
 COL	Phylloporia warneckeicola	Jerusalem, Yombiy., Amalfi & Decock, 2025	V4KLY		yes	plazi	basidiomycetes	botanical			
@@ -19242,8 +19242,8 @@ COL	Thraulus pascalae	Sartori & Salles, 2025	V44WV		yes	xr_other	otherinsects	zo
 COL	Thraulus samueli	Sartori & Salles, 2025	V44WR		yes	xr_other	otherinsects	zoological			10.3897/zookeys.1245.141723
 COL	Thraulus timorensis	Sartori & Salles, 2025	V44WJ		yes	xr_other	otherinsects	zoological			10.3897/zookeys.1245.141723
 COL	Thraulus wemale	Sartori & Salles, 2025	V44WZ		yes	xr_other	otherinsects	zoological			10.3897/zookeys.1245.141723
-COL	Thrips apricus	Tyagi et al., 2025	V27MQ			base	otherinsects	zoological			
-COL	Thrips apricus	Tyagi, Pal, Sarma M & Kumar V, 2025	VQ9VV		yes	base	otherinsects	zoological			
+COL	Thrips apricus	Tyagi et al., 2025	V27MQ		yes	base	otherinsects	zoological			
+COL	Thrips apricus	Tyagi, Pal, Sarma M & Kumar V, 2025	VQ9VV			base	otherinsects	zoological			
 COL	Thrips hehuanshaensis	Boonmee & Yeh, 2025	VRV6Y			xr_other	otherinsects	zoological			
 COL	Thrips hemkundensis	Tyagi et al., 2025	V27MP		yes	base	otherinsects	zoological			
 COL	Thrips hemkundensis	Tyagi, Pal, Sarma M & Kumar V, 2025	VPVTH			base	otherinsects	zoological			
@@ -20522,14 +20522,14 @@ COL	Xyphandrothrips amamiannus	Okajima & Masumato, 2025	VPX2V			base	otherinsect
 COL	Xyphandrothrips amamianus	Okajima & Masumoto, 2025	VPX2T			base	otherinsects	zoological			
 COL	Xyphandrothrips cinctus	Okajima & Masumato, 2025	VQ72D			base	otherinsects	zoological			
 COL	Xyphandrothrips cinctus	Okajima & Masumoto, 2025	VQ72C		yes	base	otherinsects	zoological			
-COL	Xyphandrothrips conjunctus	Okajima & Masumato, 2025	VPWGF		yes	base	otherinsects	zoological			
-COL	Xyphandrothrips conjunctus	Okajima & Masumoto, 2025	VPWGD			base	otherinsects	zoological			
-COL	Xyphandrothrips formosae	Okajima & Masumato, 2025	VQ5L4		yes	base	otherinsects	zoological			
-COL	Xyphandrothrips formosae	Okajima & Masumoto, 2025	VQ5L3			base	otherinsects	zoological			
+COL	Xyphandrothrips conjunctus	Okajima & Masumato, 2025	VPWGF			base	otherinsects	zoological			
+COL	Xyphandrothrips conjunctus	Okajima & Masumoto, 2025	VPWGD		yes	base	otherinsects	zoological			
+COL	Xyphandrothrips formosae	Okajima & Masumato, 2025	VQ5L4			base	otherinsects	zoological			
+COL	Xyphandrothrips formosae	Okajima & Masumoto, 2025	VQ5L3		yes	base	otherinsects	zoological			
 COL	Xyphandrothrips karaentae	Okajima & Masumato, 2025	VQ99J			base	otherinsects	zoological			
 COL	Xyphandrothrips karaentae	Okajima & Masumoto, 2025	VQ99H		yes	base	otherinsects	zoological			
-COL	Xyphandrothrips megacephalus	Okajima & Masumato, 2025	VQBL8		yes	base	otherinsects	zoological			
-COL	Xyphandrothrips megacephalus	Okajima & Masumoto, 2025	VQBL7			base	otherinsects	zoological			
+COL	Xyphandrothrips megacephalus	Okajima & Masumato, 2025	VQBL8			base	otherinsects	zoological			
+COL	Xyphandrothrips megacephalus	Okajima & Masumoto, 2025	VQBL7		yes	base	otherinsects	zoological			
 COL	Xyphandrothrips pallens	Okajima & Masumato, 2025	VQ8WV			base	otherinsects	zoological			
 COL	Xyphandrothrips pallens	Okajima & Masumoto, 2025	VQ8WT		yes	base	otherinsects	zoological			
 COL	Xyphandrothrips septemfidus	Okajima & Masumato, 2025	VQ585			base	otherinsects	zoological			
