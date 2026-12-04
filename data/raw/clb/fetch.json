@@ -1,0 +1,12 @@
+{
+ "api": "https://api.checklistbank.org",
+ "api_version": "d8ef583 2026-12-03",
+ "fetched_utc": "2026-12-04T15:17:27+00:00",
+ "release": 317037,
+ "sectors": 33846,
+ "publisher_datasets": 62174,
+ "source_datasets": 588,
+ "unreadable_datasets": [
+  305659
+ ]
+}

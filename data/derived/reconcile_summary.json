@@ -1,0 +1,58 @@
+{
+ "col_2025": 20765,
+ "col_2025_by_path": {
+  "base": 13679,
+  "plazi": 1742,
+  "xr_other": 5344
+ },
+ "col_2025_ids_without_plazi_epithet": 8599,
+ "plazi_species_names": 10953,
+ "plazi_by_class": {
+  "col_2025": 9774,
+  "not_in_col": 826,
+  "col_other_year": 229,
+  "col_2024": 36,
+  "col_other_genus": 30,
+  "col_no_year": 24,
+  "col_spelling": 22,
+  "col_match": 7,
+  "col_2025_uncounted": 3,
+  "col_2026": 2
+ },
+ "plazi_not_in_col": 826,
+ "union": 21591,
+ "plazi_reach": {
+  "in CLB with XR merge sector": 6946,
+  "no GBIF dataset": 3676,
+  "in CLB, no XR merge sector": 329,
+  "GBIF dataset not in CLB": 2
+ },
+ "plazi_not_in_col_by_reach": {
+  "no GBIF dataset": 813,
+  "in CLB, no XR merge sector": 9,
+  "in CLB with XR merge sector": 4
+ },
+ "articles_reach": {
+  "1 no GBIF dataset": 1240,
+  "3 GBIF dataset not in CLB": 1,
+  "4 in CLB, no XR merge sector": 235,
+  "5 in CLB with XR merge sector": 2665
+ },
+ "articles_reach_species_treatments": {
+  "1 no GBIF dataset": 3820,
+  "3 GBIF dataset not in CLB": 2,
+  "4 in CLB, no XR merge sector": 333,
+  "5 in CLB with XR merge sector": 7032
+ },
+ "plazi_placed_by": {
+  "COL usage": 10127,
+  "COL genus": 763,
+  "COL family": 42,
+  "COL genus (homonym, most frequent)": 20,
+  "COL class": 1
+ },
+ "match_requests_pending": 0,
+ "plazi_installation_datasets": 62324,
+ "plazi_datasets_in_clb_public": 62160,
+ "xr_merge_subjects": 33164
+}

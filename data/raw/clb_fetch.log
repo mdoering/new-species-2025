@@ -1,0 +1,57 @@
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=4000: IncompleteRead(245760 bytes read, 5838 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=5000: IncompleteRead(212992 bytes read, 38852 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=12000: IncompleteRead(212992 bytes read, 38828 more expected)
+  attempt 2 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=12000: IncompleteRead(200367 bytes read, 51453 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=13000: IncompleteRead(249519 bytes read, 2276 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=15000: IncompleteRead(216751 bytes read, 35114 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=20000: IncompleteRead(245760 bytes read, 6981 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=26000: IncompleteRead(229376 bytes read, 24043 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=27000: IncompleteRead(245760 bytes read, 8817 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=29000: IncompleteRead(229376 bytes read, 22809 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/317037/sector?limit=1000&offset=30000: IncompleteRead(245760 bytes read, 52859 more expected)
+33,846 sectors
+  attempt 1 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=03433ccd-5166-4730-94a9-e06ec25d1a72&limit=1000&offset=0: IncompleteRead(0 bytes read)
+Check List                               17
+African Invertebrates                    20
+Comptes Rendus Palevol                   52
+Nota Lepidopterologica                   19
+Neotropical Biology and Conservation     4
+Cryptogamie, Algologie                   34
+Herpetozoa                               31
+Cryptogamie, Mycologie                   44
+Vertebrate Zoology                       43
+  attempt 1 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=4a99b0fe-19ca-4e28-9682-4ea0e3bec4e0&limit=1000&offset=0: IncompleteRead(98304 bytes read)
+Journal of Hymenoptera Research          77
+Contributions to Entomology              29
+  attempt 1 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=75690ef9-a4be-483d-b2df-f5a19bdd1f9e&limit=1000&offset=0: IncompleteRead(196608 bytes read)
+  attempt 2 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=75690ef9-a4be-483d-b2df-f5a19bdd1f9e&limit=1000&offset=0: IncompleteRead(196608 bytes read)
+Geodiversitas                            185
+Evolutionary Systematics                 49
+Subterranean Biology                     39
+  attempt 1 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=7ce8aef0-9e92-11dc-8738-b8a03c50a862&limit=1000&offset=19000: IncompleteRead(1277952 bytes read)
+  attempt 1 failed for https://api.checklistbank.org/dataset?gbifPublisherKey=7ce8aef0-9e92-11dc-8738-b8a03c50a862&limit=1000&offset=44000: IncompleteRead(1277952 bytes read)
+Plazi.org taxonomic treatments database  56,413
+Arthropod Systematics & Phylogeny        51
+Cryptogamie, Bryologie                   32
+Caucasiana                               19
+European Journal of Taxonomy             1,732
+Zitteliana                               14
+Deutsche Entomologische Zeitschrift      61
+Plant Ecology and Evolution              57
+Acta Ichthyologica et Piscatoria         35
+MycoKeys                                 491
+Adansonia                                229
+Journal of Orthoptera Research           21
+ZooKeys                                  1,233
+Zoosystematics and Evolution             256
+Fossil Record                            38
+Zoosystema                               292
+Italian Botanist                         12
+Alpine Entomology                        20
+PhytoKeys                                525
+589 source datasets outside the publishers, fetching one by one
+  200
+  attempt 1 failed for https://api.checklistbank.org/dataset/30477: IncompleteRead(3575 bytes read, 5562 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/31908: IncompleteRead(13600 bytes read, 6657 more expected)
+  attempt 1 failed for https://api.checklistbank.org/dataset/56545: IncompleteRead(3575 bytes read, 4727 more expected)
+  400

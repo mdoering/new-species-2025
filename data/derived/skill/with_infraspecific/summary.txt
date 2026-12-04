@@ -1,0 +1,45 @@
+Dataset 317037 COL26.11 XR - Catalogue of Life (version 2026-11-20 XR, imported 2026-11-22, issued 2026-11-20)
+21,063 original descriptions of species and infraspecific names, 2025-2025, accepted names and synonyms
+By rank: species 20,765; infraspecific names 298 (subspecies 233, variety 56, form 9)
+
+Largest groups as assigned (the TSV and charts include subgroups in their parents):
+  Angiosperms               2,655
+  Coleoptera                2,616
+  Gastropods                1,571
+  Arachnids                 1,565
+  Lepidoptera               1,532
+  Hymenoptera               1,385
+  Diptera                   1,264
+  Other animals             1,191
+  Chordates                 1,180
+  Bacteria                  1,159
+  Crustacean                  806
+  Hemiptera                   750
+
+Left out, of all 5,768,428 names of the requested ranks in the dataset, any year:
+  year before 2025                                         3,526,502
+  recombination: basionym authorship                       1,606,715
+  no year                                                    199,189
+  recombination: basionym relation to another name           148,642
+  autonym or nominotypical name (repeats its parent)         108,978
+  no authorship: original or recombination cannot be told     81,757
+  nomenclatural status not established                        32,220
+  year after 2025                                             13,895
+  replacement name (nomen novum)                              12,404
+  same name counted already (pro parte, duplicate)             7,067
+  status misapplied                                            6,403
+  nomenclatural status manuscript                              2,500
+  recombination: bracketed authorship                          1,093
+
+Year taken from:
+  other codes: authorship                                     17,228
+  botanical: reference issued                                  2,986
+  botanical: reference citation                                  790
+  botanical: authorship                                           25
+  other codes: reference issued                                   19
+  other codes: reference citation                                 15
+
+TSV:    data/derived/skill/with_infraspecific/species-descriptions-317037.tsv
+Report: data/derived/skill/with_infraspecific/species-descriptions-317037.html
+SVGs:   data/derived/skill/with_infraspecific/svg/
+Names:  data/derived/skill/with_infraspecific/names.tsv (21,063 names, 19,353 with a reference)

@@ -1,0 +1,5 @@
+clb-exports/
+*.part
+__pycache__/
+.DS_Store
+data/derived/skill/headline/names.tsv

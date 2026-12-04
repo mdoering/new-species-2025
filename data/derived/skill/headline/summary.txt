@@ -1,0 +1,43 @@
+Dataset 317037 COL26.11 XR - Catalogue of Life (version 2026-11-20 XR, imported 2026-11-22, issued 2026-11-20)
+20,765 original descriptions of species, 2025-2025, accepted names and synonyms
+
+Largest groups as assigned (the TSV and charts include subgroups in their parents):
+  Coleoptera                2,573
+  Angiosperms               2,542
+  Arachnids                 1,564
+  Gastropods                1,538
+  Lepidoptera               1,506
+  Hymenoptera               1,369
+  Diptera                   1,263
+  Other animals             1,187
+  Chordates                 1,165
+  Bacteria                  1,146
+  Crustacean                  805
+  Hemiptera                   748
+
+Left out, of all 4,927,497 names of the requested ranks in the dataset, any year:
+  year before 2025                                         3,148,932
+  recombination: basionym authorship                       1,343,447
+  no year                                                    152,661
+  recombination: basionym relation to another name           124,230
+  no authorship: original or recombination cannot be told     74,757
+  nomenclatural status not established                        24,472
+  year after 2025                                             13,651
+  replacement name (nomen novum)                               9,810
+  same name counted already (pro parte, duplicate)             6,429
+  status misapplied                                            6,154
+  nomenclatural status manuscript                              1,643
+  recombination: bracketed authorship                            546
+
+Year taken from:
+  other codes: authorship                                     17,050
+  botanical: reference issued                                  2,900
+  botanical: reference citation                                  758
+  botanical: authorship                                           25
+  other codes: reference issued                                   17
+  other codes: reference citation                                 15
+
+TSV:    data/derived/skill/headline/species-descriptions-317037.tsv
+Report: data/derived/skill/headline/species-descriptions-317037.html
+SVGs:   data/derived/skill/headline/svg/
+Names:  data/derived/skill/headline/names.tsv (20,765 names, 19,080 with a reference)

@@ -1,0 +1,79 @@
+{
+ "treatments_all_spellings": 11282,
+ "treatments_by_status": {
+  "n.": 3,
+  "n. sp.": 2,
+  "n.sp.": 1,
+  "new species": 6,
+  "nov.": 2,
+  "sp.": 2,
+  "sp. n": 2,
+  "sp. n.": 1,
+  "sp. nov.": 11261,
+  "sp.n.": 2
+ },
+ "treatments_by_rank": {
+  "": 54,
+  "genus": 35,
+  "order": 2,
+  "species": 11189,
+  "subFamily": 1,
+  "subGenus": 1
+ },
+ "species_treatments": 11187,
+ "species_treatments_strict": 11185,
+ "species_names": 10953,
+ "species_names_strict": 10951,
+ "species_names_with_authority": 10990,
+ "species_authYear": {
+  "0": 187,
+  "1934": 1,
+  "2008": 1,
+  "2015": 1,
+  "2024": 3,
+  "2025": 10994
+ },
+ "species_kingdom_names": {
+  "Animalia": 8701,
+  "Fungi": 1253,
+  "Plantae": 923,
+  "Chromista": 65,
+  "Protozoa": 5,
+  "": 4,
+  "Bacillati": 2
+ },
+ "species_treatments_with_gbif_taxon": 7368,
+ "species_treatments_with_article_gbif_dataset": 7367,
+ "species_treatments_with_article_clb_dataset": 7365,
+ "species_treatments_with_col_id": 1561,
+ "species_names_with_gbif_taxon": 7278,
+ "species_articles": 4141,
+ "species_journals": 135,
+ "species_issns": 104,
+ "dio_articles_2025": 9376,
+ "dio_articles_with_spnov": 4068,
+ "dio_spnov_treatments": 10674,
+ "dio_articles_with_spnov_and_clb": 2881,
+ "dio_articles_with_spnov_and_gbif": 2882,
+ "dio_spnov_treatments_without_clb": 3417,
+ "srs_articles_not_in_dio": 0,
+ "upload_lag_days_species_articles": {
+  "n": 4005,
+  "q1": 0.0,
+  "median": 9.0,
+  "q3": 61.0
+ },
+ "upload_users_species_treatments": {
+  "plazi": 5278,
+  "felipe": 2942,
+  "pensoft": 2805,
+  "jonas": 112,
+  "valdenar": 21,
+  "guilherme": 12,
+  "carolina": 7,
+  "luisschmitz": 6,
+  "julia": 2,
+  "juliana": 1,
+  "tatiana": 1
+ }
+}

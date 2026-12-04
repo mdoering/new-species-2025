@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""
+The range the COL headline sits in: how the count of 2025 species changes with the counting rules.
+
+  python3 -I scripts/sensitivity.py --coldp-zip clb-exports/a3b25699-....zip \
+      --names data/derived/col_2025_names.tsv --skill data/derived/skill --out data/derived
+
+Variants:
+  headline              the skill: species, accepted names and synonyms, original combinations (skill_runs.sh)
+  accepted_only         the skill with --accepted-only
+  with_infraspecific    the skill with --rank species,infraspecific
+  canonical_dedup       the headline names counted once per scientific name, ignoring authorship spelling
+  plus_recombined       the headline plus species of 2025 that COL only has in a later combination: bracketed
+                        authorship with the year 2025, whose original combination is not among the counted names
+                        (same epithet stem and a shared author). The skill drops these by design.
+Writes sensitivity.tsv and recombined_2025.tsv (the names behind plus_recombined). Standard library only.
+"""
+import argparse
+import csv
+import io
+import os
+import re
+import zipfile
+
+csv.field_size_limit(2 ** 31 - 1)
+STATUSES = {"accepted", "provisionally accepted", "synonym", "ambiguous synonym"}
+YEAR = re.compile(r"(?<!\d)(20\d\d|1[5-9]\d\d)(?!\d)")
+ENDINGS = re.compile(r"(ensis|ense|iae|ae|us|um|is|os|on|a|e|i)$")
+
+
+def stem(e):
+  e = e.lower()
+  return ENDINGS.sub("", e) if len(e) > 5 else e
+
+
+def surnames(a):
+  s = re.sub(r"\d{4}|\bet al\.?|\bex\b|\bin\b|&|,|\(|\)", " ", a or "")
+  return {w.lower() for w in re.findall(r"[^\W\d_][^\s.]{2,}", s)}
+
+
+def skill_total(path):
+  with open(path, encoding="utf-8") as f:
+    for line in f:
+      m = re.match(r"([\d,]+) original descriptions", line)
+      if m:
+        return int(m.group(1).replace(",", ""))
+  return None
+
+
+def main():
+  ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+  ap.add_argument("--coldp-zip", required=True)
+  ap.add_argument("--names", required=True)
+  ap.add_argument("--skill", default="data/derived/skill")
+  ap.add_argument("--out", required=True)
+  args = ap.parse_args()
+
+  with open(args.names, encoding="utf-8", newline="") as f:
+    counted = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+  originals = {}
+  for r in counted:
+    ep = r["scientificName"].split()[-1]
+    originals.setdefault(stem(ep), []).append(surnames(r["authorship"]))
+
+  rec, seen = [], set()
+  with zipfile.ZipFile(args.coldp_zip) as zf:
+    reader = csv.reader(io.TextIOWrapper(zf.open("NameUsage.tsv"), encoding="utf-8", newline=""), delimiter="\t",
+                        quoting=csv.QUOTE_NONE)
+    idx = {h.split(":", 1)[-1]: i for i, h in enumerate(next(reader))}
+
+    def g(row, k):
+      i = idx[k]
+      return row[i].strip() if i < len(row) else ""
+
+    for row in reader:
+      if g(row, "rank") != "species" or g(row, "status") not in STATUSES:
+        continue
+      auth = g(row, "authorship")
+      by = g(row, "basionymAuthorshipYear")
+      if not by and auth.startswith("("):
+        m = re.match(r"\(([^)]*)\)", auth)
+        by = m.group(1) if m else ""
+      y = YEAR.search(by or "")
+      if not y or y.group(1) != "2025":
+        continue
+      key = (g(row, "scientificName"), auth)
+      if key in seen:
+        continue
+      seen.add(key)
+      ep = g(row, "specificEpithet")
+      basauth = surnames(g(row, "basionymAuthorship") or by)
+      has_original = any(basauth & a for a in originals.get(stem(ep), []))
+      rec.append({"ID": g(row, "ID"), "scientificName": key[0], "authorship": auth, "status": g(row, "status"),
+                  "taxGroup": g(row, "taxGroup"), "code": g(row, "code"), "sourceID": g(row, "sourceID"),
+                  "merged": g(row, "merged"), "originalCounted": "yes" if has_original else ""})
+  rec.sort(key=lambda r: (r["scientificName"], r["authorship"], r["ID"]))
+  cols = ["ID", "scientificName", "authorship", "status", "taxGroup", "code", "sourceID", "merged", "originalCounted"]
+  with open(os.path.join(args.out, "recombined_2025.tsv"), "w", encoding="utf-8") as f:
+    f.write("\t".join(cols) + "\n")
+    for r in rec:
+      f.write("\t".join(" ".join(r[c].split()) for c in cols) + "\n")
+
+  headline = len(counted)
+  extra = sum(1 for r in rec if not r["originalCounted"])
+  rows = [
+    ("headline", headline, "species; accepted, provisionally accepted, synonyms; original combinations; 317037"),
+    ("accepted_only", skill_total(os.path.join(args.skill, "accepted_only", "summary.txt")), "skill --accepted-only"),
+    ("with_infraspecific", skill_total(os.path.join(args.skill, "with_infraspecific", "summary.txt")),
+     "skill --rank species,infraspecific"),
+    ("canonical_dedup", len({r["scientificName"] for r in counted}), "headline names once per scientific name"),
+    ("recombined_2025_all", len(rec), "species with a bracketed 2025 authorship (later combinations of 2025 species)"),
+    ("plus_recombined", headline + extra,
+     f"headline + {extra} bracketed 2025 species whose original combination is not counted"),
+  ]
+  with open(os.path.join(args.out, "sensitivity.tsv"), "w", encoding="utf-8") as f:
+    f.write("variant\tspecies\trule\n")
+    for v, n, rule in rows:
+      f.write(f"{v}\t{'' if n is None else n}\t{rule}\n")
+  for v, n, rule in rows:
+    print(f"{v:<22} {n if n is not None else '-':>8}  {rule}")
+
+
+if __name__ == "__main__":
+  main()

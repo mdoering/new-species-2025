@@ -1,0 +1,13 @@
+Dataset 317037 COL26.11 XR: Catalogue of Life (origin xrelease, attempt 662)
+Reading names ...
+  1,000,000 name usages read
+  2,000,000 name usages read
+  3,000,000 name usages read
+  4,000,000 name usages read
+  5,000,000 name usages read
+  6,000,000 name usages read
+  7,000,000 name usages read
+  8,000,000 name usages read
+  3,760,649 original names of the requested ranks
+Reading references ...
+Writing the names ...

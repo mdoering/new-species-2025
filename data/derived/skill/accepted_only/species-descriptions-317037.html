@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Description rates</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+--grid:#e1e0d9;--axis:#c3c2b7;--series:#2a78d6;--ring:rgba(11,11,11,.10)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--page:#0d0d0d;--surface:#1a1a19;
+--ink:#fff;--ink-2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;--series:#3987e5;--ring:rgba(255,255,255,.10)}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0d0d0d;--surface:#1a1a19;--ink:#fff;--ink-2:#c3c2b7;--muted:#898781;
+--grid:#2c2c2a;--axis:#383835;--series:#3987e5;--ring:rgba(255,255,255,.10)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:32px 0 8px}
+.sub{color:var(--ink-2);margin:0 0 16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin:16px 0;padding:0;list-style:none}
+.facts li{color:var(--ink-2)}.facts b{color:var(--ink);font-weight:600}
+.panels{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.panel{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:12px 12px 6px}
+.panel h3{font-size:14px;margin:0;display:flex;justify-content:space-between;gap:8px}
+.panel h3 span{color:var(--ink-2);font-weight:400;font-variant-numeric:tabular-nums}
+.panel p{margin:0;color:var(--muted);font-size:12px;min-height:18px;display:flex;justify-content:space-between;gap:8px}
+.panel p span:last-child{color:var(--ink-2);white-space:nowrap}
+svg.chart{display:block;width:100%;height:auto;outline:none}
+svg.chart:focus-visible{outline:2px solid var(--series);outline-offset:2px;border-radius:4px}
+.chart .gl{stroke:var(--grid);stroke-width:1}.chart .axis{stroke:var(--axis);stroke-width:1}
+.chart .tick{fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.chart .line{fill:none;stroke:var(--series);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .area{fill:var(--series);fill-opacity:.1}
+.chart .peak,.chart .hover-dot{fill:var(--series);stroke:var(--surface);stroke-width:2}
+.chart .xhair{stroke:var(--axis);stroke-width:1}
+#tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--ring);border-radius:8px;
+padding:6px 10px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:10}
+#tip b{display:block;font-size:15px;font-variant-numeric:tabular-nums}#tip span{color:var(--ink-2)}
+table{border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:3px 8px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--surface)}
+thead th{position:sticky;top:0;background:var(--surface)}
+.table-wrap{max-height:70vh;overflow:auto;background:var(--surface);border:1px solid var(--ring);border-radius:10px}
+table.kv td:first-child{white-space:normal;position:static;background:none;text-align:left}
+details summary{cursor:pointer;color:var(--ink-2);margin:8px 0}
+ul.method li{margin:2px 0}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Original descriptions of species per year</h1>
+<p class="sub">COL26.11 XR · Catalogue of Life · dataset 317037 attempt 662 · version 2026-11-20 XR, imported 2026-11-22, issued 2026-11-20</p>
+<ul class="facts">
+<li><b>19,858</b> original descriptions</li>
+<li><b>2025–2025</b></li>
+<li><b>species</b></li>
+<li><b>accepted names only</b></li>
+</ul>
+<p class="sub">Each panel has its own y scale. A group includes all its subgroups, so the panels do not add up to the total. Algae count under plants and pseudofungi under fungi, their primary parent groups. A group whose names all fall into one subgroup gets no panel of its own. Hover or focus a chart and use the arrow keys to read single years.</p>
+<p class="sub">The most recent years are incomplete: new names take a while to reach the source databases.</p>
+<div class="panels">
+<section class="panel"><h3>All groups<span>19,858</span></h3><p><span></span><span>peak 19,858 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="total" tabindex="0" role="img" aria-label="All groups"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">10,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">20,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,14.9 L196.0,144.0 Z"/><path class="line" d="M196.0,14.9"/><circle class="peak" cx="196.0" cy="14.9" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="20000"></g></svg>
+</section>
+<section class="panel"><h3>Prokaryotes<span>1,131</span></h3><p><span></span><span>peak 1,131 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="prokaryotes" tabindex="0" role="img" aria-label="Prokaryotes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,70.5 L196.0,144.0 Z"/><path class="line" d="M196.0,70.5"/><circle class="peak" cx="196.0" cy="70.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Bacteria<span>1,072</span></h3><p><span>Prokaryotes</span><span>peak 1,072 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="bacteria" tabindex="0" role="img" aria-label="Bacteria"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,74.3 L196.0,144.0 Z"/><path class="line" d="M196.0,74.3"/><circle class="peak" cx="196.0" cy="74.3" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Archaea<span>59</span></h3><p><span>Prokaryotes</span><span>peak 59 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="archaea" tabindex="0" role="img" aria-label="Archaea"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">30</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">60</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,16.2 L196.0,144.0 Z"/><path class="line" d="M196.0,16.2"/><circle class="peak" cx="196.0" cy="16.2" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="60"></g></svg>
+</section>
+<section class="panel"><h3>Eukaryotes<span>17,929</span></h3><p><span></span><span>peak 17,929 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="eukaryotes" tabindex="0" role="img" aria-label="Eukaryotes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">10,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">20,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,27.5 L196.0,144.0 Z"/><path class="line" d="M196.0,27.5"/><circle class="peak" cx="196.0" cy="27.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="20000"></g></svg>
+</section>
+<section class="panel"><h3>Protists<span>95</span></h3><p><span>Eukaryotes</span><span>peak 95 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="protists" tabindex="0" role="img" aria-label="Protists"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">50</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">100</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,20.5 L196.0,144.0 Z"/><path class="line" d="M196.0,20.5"/><circle class="peak" cx="196.0" cy="20.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="100"></g></svg>
+</section>
+<section class="panel"><h3>Plants<span>2,473</span></h3><p><span>Eukaryotes</span><span>peak 2,473 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="plants" tabindex="0" role="img" aria-label="Plants"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,500</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">3,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,36.8 L196.0,144.0 Z"/><path class="line" d="M196.0,36.8"/><circle class="peak" cx="196.0" cy="36.8" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="3000"></g></svg>
+</section>
+<section class="panel"><h3>Algae<span>54</span></h3><p><span>Eukaryotes › Plants</span><span>peak 54 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="algae" tabindex="0" role="img" aria-label="Algae"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">30</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">60</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,27.0 L196.0,144.0 Z"/><path class="line" d="M196.0,27.0"/><circle class="peak" cx="196.0" cy="27.0" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="60"></g></svg>
+</section>
+<section class="panel"><h3>Bryophytes<span>87</span></h3><p><span>Eukaryotes › Plants</span><span>peak 87 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="bryophytes" tabindex="0" role="img" aria-label="Bryophytes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">50</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">100</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,30.9 L196.0,144.0 Z"/><path class="line" d="M196.0,30.9"/><circle class="peak" cx="196.0" cy="30.9" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="100"></g></svg>
+</section>
+<section class="panel"><h3>Pteridophytes<span>44</span></h3><p><span>Eukaryotes › Plants</span><span>peak 44 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="pteridophytes" tabindex="0" role="img" aria-label="Pteridophytes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">25</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">50</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,29.6 L196.0,144.0 Z"/><path class="line" d="M196.0,29.6"/><circle class="peak" cx="196.0" cy="29.6" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="50"></g></svg>
+</section>
+<section class="panel"><h3>Angiosperms<span>2,285</span></h3><p><span>Eukaryotes › Plants</span><span>peak 2,285 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="angiosperms" tabindex="0" role="img" aria-label="Angiosperms"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,500</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">3,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,45.0 L196.0,144.0 Z"/><path class="line" d="M196.0,45.0"/><circle class="peak" cx="196.0" cy="45.0" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="3000"></g></svg>
+</section>
+<section class="panel"><h3>Gymnosperms<span>2</span></h3><p><span>Eukaryotes › Plants</span><span>peak 2 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="gymnosperms" tabindex="0" role="img" aria-label="Gymnosperms"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,14.0 L196.0,144.0 Z"/><path class="line" d="M196.0,14.0"/><circle class="peak" cx="196.0" cy="14.0" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2"></g></svg>
+</section>
+<section class="panel"><h3>Fungi<span>916</span></h3><p><span>Eukaryotes</span><span>peak 916 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="fungi" tabindex="0" role="img" aria-label="Fungi"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">500</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">1,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,24.9 L196.0,144.0 Z"/><path class="line" d="M196.0,24.9"/><circle class="peak" cx="196.0" cy="24.9" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="1000"></g></svg>
+</section>
+<section class="panel"><h3>Ascomycetes<span>529</span></h3><p><span>Eukaryotes › Fungi</span><span>peak 529 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="ascomycetes" tabindex="0" role="img" aria-label="Ascomycetes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">300</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">600</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,29.4 L196.0,144.0 Z"/><path class="line" d="M196.0,29.4"/><circle class="peak" cx="196.0" cy="29.4" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="600"></g></svg>
+</section>
+<section class="panel"><h3>Basidiomycetes<span>355</span></h3><p><span>Eukaryotes › Fungi</span><span>peak 355 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="basidiomycetes" tabindex="0" role="img" aria-label="Basidiomycetes"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">200</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">400</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,28.6 L196.0,144.0 Z"/><path class="line" d="M196.0,28.6"/><circle class="peak" cx="196.0" cy="28.6" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="400"></g></svg>
+</section>
+<section class="panel"><h3>Other fungi<span>28</span></h3><p><span>Eukaryotes › Fungi</span><span>peak 28 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="otherfungi" tabindex="0" role="img" aria-label="Other fungi"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">15</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">30</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,22.7 L196.0,144.0 Z"/><path class="line" d="M196.0,22.7"/><circle class="peak" cx="196.0" cy="22.7" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="30"></g></svg>
+</section>
+<section class="panel"><h3>Animals<span>14,400</span></h3><p><span>Eukaryotes</span><span>peak 14,400 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="animals" tabindex="0" role="img" aria-label="Animals"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">10,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">20,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,50.4 L196.0,144.0 Z"/><path class="line" d="M196.0,50.4"/><circle class="peak" cx="196.0" cy="50.4" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="20000"></g></svg>
+</section>
+<section class="panel"><h3>Arthropods<span>10,164</span></h3><p><span>Eukaryotes › Animals</span><span>peak 10,164 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="arthropods" tabindex="0" role="img" aria-label="Arthropods"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">10,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">20,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,77.9 L196.0,144.0 Z"/><path class="line" d="M196.0,77.9"/><circle class="peak" cx="196.0" cy="77.9" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="20000"></g></svg>
+</section>
+<section class="panel"><h3>Insects<span>8,344</span></h3><p><span>Eukaryotes › Animals › Arthropods</span><span>peak 8,344 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="insects" tabindex="0" role="img" aria-label="Insects"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">5,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">10,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,35.5 L196.0,144.0 Z"/><path class="line" d="M196.0,35.5"/><circle class="peak" cx="196.0" cy="35.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="10000"></g></svg>
+</section>
+<section class="panel"><h3>Coleoptera<span>2,498</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 2,498 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="coleoptera" tabindex="0" role="img" aria-label="Coleoptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,500</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">3,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,35.8 L196.0,144.0 Z"/><path class="line" d="M196.0,35.8"/><circle class="peak" cx="196.0" cy="35.8" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="3000"></g></svg>
+</section>
+<section class="panel"><h3>Diptera<span>1,204</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 1,204 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="diptera" tabindex="0" role="img" aria-label="Diptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,65.7 L196.0,144.0 Z"/><path class="line" d="M196.0,65.7"/><circle class="peak" cx="196.0" cy="65.7" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Lepidoptera<span>1,469</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 1,469 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="lepidoptera" tabindex="0" role="img" aria-label="Lepidoptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,48.5 L196.0,144.0 Z"/><path class="line" d="M196.0,48.5"/><circle class="peak" cx="196.0" cy="48.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Hymenoptera<span>1,338</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 1,338 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="hymenoptera" tabindex="0" role="img" aria-label="Hymenoptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,57.0 L196.0,144.0 Z"/><path class="line" d="M196.0,57.0"/><circle class="peak" cx="196.0" cy="57.0" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Hemiptera<span>705</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 705 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="hemiptera" tabindex="0" role="img" aria-label="Hemiptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">400</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">800</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,29.4 L196.0,144.0 Z"/><path class="line" d="M196.0,29.4"/><circle class="peak" cx="196.0" cy="29.4" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="800"></g></svg>
+</section>
+<section class="panel"><h3>Orthoptera<span>380</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 380 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="orthoptera" tabindex="0" role="img" aria-label="Orthoptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">200</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">400</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,20.5 L196.0,144.0 Z"/><path class="line" d="M196.0,20.5"/><circle class="peak" cx="196.0" cy="20.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="400"></g></svg>
+</section>
+<section class="panel"><h3>Trichoptera<span>95</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 95 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="trichoptera" tabindex="0" role="img" aria-label="Trichoptera"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">50</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">100</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,20.5 L196.0,144.0 Z"/><path class="line" d="M196.0,20.5"/><circle class="peak" cx="196.0" cy="20.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="100"></g></svg>
+</section>
+<section class="panel"><h3>Other insects<span>650</span></h3><p><span>Eukaryotes › Animals › Arthropods › Insects</span><span>peak 650 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="otherinsects" tabindex="0" role="img" aria-label="Other insects"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">400</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">800</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,38.4 L196.0,144.0 Z"/><path class="line" d="M196.0,38.4"/><circle class="peak" cx="196.0" cy="38.4" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="800"></g></svg>
+</section>
+<section class="panel"><h3>Arachnids<span>1,545</span></h3><p><span>Eukaryotes › Animals › Arthropods</span><span>peak 1,545 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="arachnids" tabindex="0" role="img" aria-label="Arachnids"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,43.6 L196.0,144.0 Z"/><path class="line" d="M196.0,43.6"/><circle class="peak" cx="196.0" cy="43.6" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Other arthropods<span>269</span></h3><p><span>Eukaryotes › Animals › Arthropods</span><span>peak 269 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="otherarthropods" tabindex="0" role="img" aria-label="Other arthropods"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">150</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">300</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,27.4 L196.0,144.0 Z"/><path class="line" d="M196.0,27.4"/><circle class="peak" cx="196.0" cy="27.4" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="300"></g></svg>
+</section>
+<section class="panel"><h3>Molluscs<span>1,721</span></h3><p><span>Eukaryotes › Animals</span><span>peak 1,721 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="molluscs" tabindex="0" role="img" aria-label="Molluscs"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,32.1 L196.0,144.0 Z"/><path class="line" d="M196.0,32.1"/><circle class="peak" cx="196.0" cy="32.1" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Gastropods<span>1,411</span></h3><p><span>Eukaryotes › Animals › Molluscs</span><span>peak 1,411 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="gastropods" tabindex="0" role="img" aria-label="Gastropods"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,52.3 L196.0,144.0 Z"/><path class="line" d="M196.0,52.3"/><circle class="peak" cx="196.0" cy="52.3" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Bivalves<span>105</span></h3><p><span>Eukaryotes › Animals › Molluscs</span><span>peak 105 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="bivalves" tabindex="0" role="img" aria-label="Bivalves"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">100</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">200</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,75.8 L196.0,144.0 Z"/><path class="line" d="M196.0,75.8"/><circle class="peak" cx="196.0" cy="75.8" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="200"></g></svg>
+</section>
+<section class="panel"><h3>Other molluscs<span>202</span></h3><p><span>Eukaryotes › Animals › Molluscs</span><span>peak 202 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="othermolluscs" tabindex="0" role="img" aria-label="Other molluscs"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">150</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">300</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,56.5 L196.0,144.0 Z"/><path class="line" d="M196.0,56.5"/><circle class="peak" cx="196.0" cy="56.5" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="300"></g></svg>
+</section>
+<section class="panel"><h3>Chordates<span>1,140</span></h3><p><span>Eukaryotes › Animals</span><span>peak 1,140 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="chordates" tabindex="0" role="img" aria-label="Chordates"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,69.9 L196.0,144.0 Z"/><path class="line" d="M196.0,69.9"/><circle class="peak" cx="196.0" cy="69.9" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Other animals<span>1,165</span></h3><p><span>Eukaryotes › Animals</span><span>peak 1,165 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="otheranimals" tabindex="0" role="img" aria-label="Other animals"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">1,000</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">2,000</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,68.3 L196.0,144.0 Z"/><path class="line" d="M196.0,68.3"/><circle class="peak" cx="196.0" cy="68.3" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="2000"></g></svg>
+</section>
+<section class="panel"><h3>Crustacean<span>798</span></h3><p><span></span><span>peak 798 in 2025</span></p>
+<svg viewBox="0 0 360 168" class="chart" data-col="crustacean" tabindex="0" role="img" aria-label="Crustacean"><line class="gl" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="40" y="148.0" text-anchor="end">0</text><line class="gl" x1="46" x2="346" y1="79.0" y2="79.0"/><text class="tick" x="40" y="83.0" text-anchor="end">400</text><line class="gl" x1="46" x2="346" y1="14.0" y2="14.0"/><text class="tick" x="40" y="18.0" text-anchor="end">800</text><line class="axis" x1="46" x2="346" y1="144.0" y2="144.0"/><text class="tick" x="196.0" y="162" text-anchor="middle">2025</text><path class="area" d="M196.0,144.0 L196.0,14.3 L196.0,144.0 Z"/><path class="line" d="M196.0,14.3"/><circle class="peak" cx="196.0" cy="14.3" r="4"/><line class="xhair" x1="0" x2="0" y1="14" y2="144.0" visibility="hidden"/><circle class="hover-dot" r="4" visibility="hidden"/><g class="geom" data-l="46" data-w="300" data-t="14" data-h="130" data-max="800"></g></svg>
+</section>
+</div>
+<h2>How names were counted</h2><ul class="method">
+<li>Ranks: species.</li>
+<li>Autonyms and nominotypical names such as Carabus (Carabus) or Xus alba alba repeat the description of their parent and are left out.</li>
+<li>Taxonomic status: accepted, provisionally accepted. Misapplied and bare names are never counted.</li>
+<li>Only names in their original combination: no basionym authorship, no bracketed authorship and no basionym relation to another name. Replacement names (nomina nova) and names without any authorship are left out.</li>
+<li>Nomenclatural status chresonym, manuscript, not established is not a valid description and is left out.</li>
+<li>A name with the same scientific name, authorship and rank is counted once.</li>
+<li>Botanical names are dated by their publication: the name&#x27;s publishedInYear, then the year issued of its reference, then the last year in the reference citation, and only then the authorship year. All other names are dated by the year of their authorship first.</li>
+<li>Years outside 2025-2025 are left out.</li>
+<li>The taxGroup is the one ChecklistBank assigns to each usage from its classification.</li>
+</ul>
+<h2>Names left out</h2>
+<p class="sub">Of all 4,927,497 names of the requested ranks in the dataset, in any year.</p>
+<table class="kv"><tbody>
+<tr><td>status synonym</td><td>2,283,116</td></tr>
+<tr><td>year before 2025</td><td>1,620,917</td></tr>
+<tr><td>recombination: basionym authorship</td><td>694,147</td></tr>
+<tr><td>status ambiguous synonym</td><td>132,036</td></tr>
+<tr><td>recombination: basionym relation to another name</td><td>81,284</td></tr>
+<tr><td>no authorship: original or recombination cannot be told</td><td>41,421</td></tr>
+<tr><td>no year</td><td>30,999</td></tr>
+<tr><td>year after 2025</td><td>13,233</td></tr>
+<tr><td>status misapplied</td><td>6,154</td></tr>
+<tr><td>replacement name (nomen novum)</td><td>2,666</td></tr>
+<tr><td>nomenclatural status manuscript</td><td>1,134</td></tr>
+<tr><td>recombination: bracketed authorship</td><td>325</td></tr>
+<tr><td>nomenclatural status not established</td><td>153</td></tr>
+<tr><td>same name counted already (pro parte, duplicate)</td><td>54</td></tr>
+</tbody></table>
+<h2>Where the years came from</h2><table class="kv"><tbody>
+<tr><td>other codes: authorship</td><td>16,417</td></tr>
+<tr><td>botanical: reference issued</td><td>2,661</td></tr>
+<tr><td>botanical: reference citation</td><td>725</td></tr>
+<tr><td>botanical: authorship</td><td>23</td></tr>
+<tr><td>other codes: reference issued</td><td>17</td></tr>
+<tr><td>other codes: reference citation</td><td>15</td></tr>
+</tbody></table>
+<h2>Table</h2><details><summary>Show all counts per year and group</summary><div class="table-wrap"><table>
+<thead><tr><th>year</th><th>All groups</th><th>Prokaryotes</th><th>Bacteria</th><th>Archaea</th><th>Eukaryotes</th><th>Protists</th><th>Plants</th><th>Algae</th><th>Bryophytes</th><th>Pteridophytes</th><th>Angiosperms</th><th>Gymnosperms</th><th>Fungi</th><th>Ascomycetes</th><th>Basidiomycetes</th><th>Other fungi</th><th>Animals</th><th>Arthropods</th><th>Insects</th><th>Coleoptera</th><th>Diptera</th><th>Lepidoptera</th><th>Hymenoptera</th><th>Hemiptera</th><th>Orthoptera</th><th>Trichoptera</th><th>Other insects</th><th>Arachnids</th><th>Other arthropods</th><th>Molluscs</th><th>Gastropods</th><th>Bivalves</th><th>Other molluscs</th><th>Chordates</th><th>Other animals</th><th>Crustacean</th></tr></thead><tbody>
+<tr><td>2025</td><td>19,858</td><td>1,131</td><td>1,072</td><td>59</td><td>17,929</td><td>95</td><td>2,473</td><td>54</td><td>87</td><td>44</td><td>2,285</td><td>2</td><td>916</td><td>529</td><td>355</td><td>28</td><td>14,400</td><td>10,164</td><td>8,344</td><td>2,498</td><td>1,204</td><td>1,469</td><td>1,338</td><td>705</td><td>380</td><td>95</td><td>650</td><td>1,545</td><td>269</td><td>1,721</td><td>1,411</td><td>105</td><td>202</td><td>1,140</td><td>1,165</td><td>798</td></tr>
+</tbody></table></div></details>
+<p class="sub">Sources: extended ColDP export a3b25699-2de1-4bc5-a4e7-24a3f822eb6b.zip. Generated 2026-12-04.</p>
+<script type="application/json" id="series">{"years":[2025],"series":{"total":[19858],"prokaryotes":[1131],"bacteria":[1072],"archaea":[59],"eukaryotes":[17929],"protists":[95],"plants":[2473],"algae":[54],"bryophytes":[87],"pteridophytes":[44],"angiosperms":[2285],"gymnosperms":[2],"fungi":[916],"ascomycetes":[529],"basidiomycetes":[355],"otherfungi":[28],"animals":[14400],"arthropods":[10164],"insects":[8344],"coleoptera":[2498],"diptera":[1204],"lepidoptera":[1469],"hymenoptera":[1338],"hemiptera":[705],"orthoptera":[380],"trichoptera":[95],"otherinsects":[650],"arachnids":[1545],"otherarthropods":[269],"molluscs":[1721],"gastropods":[1411],"bivalves":[105],"othermolluscs":[202],"chordates":[1140],"otheranimals":[1165],"crustacean":[798]}}</script>
+
+<div id="tip" role="status"><b></b><span></span></div>
+<script>
+(() => {
+  const data = JSON.parse(document.getElementById('series').textContent);
+  const tip = document.getElementById('tip');
+  const fmt = new Intl.NumberFormat();
+  document.querySelectorAll('svg.chart').forEach(svg => {
+    const vals = data.series[svg.dataset.col];
+    const g = svg.querySelector('.geom').dataset;
+    const L = +g.l, Wd = +g.w, T = +g.t, Hd = +g.h, M = +g.max, n = data.years.length;
+    const xh = svg.querySelector('.xhair'), dot = svg.querySelector('.hover-dot');
+    const vb = svg.viewBox.baseVal;
+    let cur = -1;
+    const xOf = i => L + (n > 1 ? Wd * i / (n - 1) : Wd / 2);
+    function show(i, cx, cy) {
+      cur = Math.max(0, Math.min(n - 1, i));
+      const x = xOf(cur), y = T + Hd - Hd * vals[cur] / M;
+      xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('visibility', 'visible');
+      dot.setAttribute('cx', x); dot.setAttribute('cy', y); dot.setAttribute('visibility', 'visible');
+      tip.querySelector('b').textContent = fmt.format(vals[cur]);
+      tip.querySelector('span').textContent = data.years[cur] + ' · ' + svg.getAttribute('aria-label');
+      tip.style.display = 'block';
+      const r = svg.getBoundingClientRect();
+      const px = cx ?? r.left + x / vb.width * r.width, py = cy ?? r.top + y / vb.height * r.height;
+      const tw = tip.offsetWidth;
+      tip.style.left = Math.min(window.innerWidth - tw - 8, px + 14) + 'px';
+      tip.style.top = Math.max(8, py - 48) + 'px';
+    }
+    function hide() { xh.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); tip.style.display = 'none'; }
+    svg.addEventListener('pointermove', e => {
+      const r = svg.getBoundingClientRect();
+      const vx = (e.clientX - r.left) / r.width * vb.width;
+      show(Math.round((vx - L) / Wd * (n - 1)), e.clientX, e.clientY);
+    });
+    svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('blur', hide);
+    svg.addEventListener('focus', () => show(cur < 0 ? n - 1 : cur));
+    svg.addEventListener('keydown', e => {
+      const step = e.shiftKey ? 10 : 1;
+      if (e.key === 'ArrowLeft') { show(cur - step); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { show(cur + step); e.preventDefault(); }
+    });
+  });
+})();
+</script>
+</main>
+</body>
+</html>

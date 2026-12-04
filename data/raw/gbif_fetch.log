@@ -1,0 +1,139 @@
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=0: IncompleteRead(3473408 bytes read)
+  500 of 62,324
+  1,000 of 62,324
+  1,500 of 62,324
+  2,000 of 62,324
+  2,500 of 62,324
+  3,000 of 62,324
+  3,500 of 62,324
+  4,000 of 62,324
+  4,500 of 62,324
+  5,000 of 62,324
+  5,500 of 62,324
+  6,000 of 62,324
+  6,500 of 62,324
+  7,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=7000: IncompleteRead(2703360 bytes read)
+  7,500 of 62,324
+  8,000 of 62,324
+  8,500 of 62,324
+  9,000 of 62,324
+  9,500 of 62,324
+  10,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=10000: IncompleteRead(3126837 bytes read)
+  10,500 of 62,324
+  11,000 of 62,324
+  11,500 of 62,324
+  12,000 of 62,324
+  12,500 of 62,324
+  13,000 of 62,324
+  13,500 of 62,324
+  14,000 of 62,324
+  14,500 of 62,324
+  15,000 of 62,324
+  15,500 of 62,324
+  16,000 of 62,324
+  16,500 of 62,324
+  17,000 of 62,324
+  17,500 of 62,324
+  18,000 of 62,324
+  18,500 of 62,324
+  19,000 of 62,324
+  19,500 of 62,324
+  20,000 of 62,324
+  20,500 of 62,324
+  21,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=21000: IncompleteRead(3014656 bytes read)
+  21,500 of 62,324
+  22,000 of 62,324
+  22,500 of 62,324
+  23,000 of 62,324
+  23,500 of 62,324
+  24,000 of 62,324
+  24,500 of 62,324
+  25,000 of 62,324
+  25,500 of 62,324
+  26,000 of 62,324
+  26,500 of 62,324
+  27,000 of 62,324
+  27,500 of 62,324
+  28,000 of 62,324
+  28,500 of 62,324
+  29,000 of 62,324
+  29,500 of 62,324
+  30,000 of 62,324
+  30,500 of 62,324
+  31,000 of 62,324
+  31,500 of 62,324
+  32,000 of 62,324
+  32,500 of 62,324
+  33,000 of 62,324
+  33,500 of 62,324
+  34,000 of 62,324
+  34,500 of 62,324
+  35,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=35000: IncompleteRead(3227648 bytes read)
+  35,500 of 62,324
+  36,000 of 62,324
+  36,500 of 62,324
+  37,000 of 62,324
+  37,500 of 62,324
+  38,000 of 62,324
+  38,500 of 62,324
+  39,000 of 62,324
+  39,500 of 62,324
+  40,000 of 62,324
+  40,500 of 62,324
+  41,000 of 62,324
+  41,500 of 62,324
+  42,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=42000: IncompleteRead(3227648 bytes read)
+  42,500 of 62,324
+  43,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=43000: IncompleteRead(2703360 bytes read)
+  43,500 of 62,324
+  44,000 of 62,324
+  44,500 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=44500: IncompleteRead(2703360 bytes read)
+  45,000 of 62,324
+  45,500 of 62,324
+  46,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=46000: IncompleteRead(3227648 bytes read)
+  46,500 of 62,324
+  47,000 of 62,324
+  47,500 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=47500: IncompleteRead(3211264 bytes read)
+  48,000 of 62,324
+  48,500 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=48500: IncompleteRead(3211264 bytes read)
+  49,000 of 62,324
+  49,500 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=49500: IncompleteRead(3211264 bytes read)
+  50,000 of 62,324
+  50,500 of 62,324
+  51,000 of 62,324
+  51,500 of 62,324
+  52,000 of 62,324
+  52,500 of 62,324
+  53,000 of 62,324
+  attempt 1 failed for https://api.gbif.org/v1/installation/7ce8aef1-9e92-11dc-8740-b8a03c50a999/dataset?limit=500&offset=53000: IncompleteRead(3211264 bytes read)
+  53,500 of 62,324
+  54,000 of 62,324
+  54,500 of 62,324
+  55,000 of 62,324
+  55,500 of 62,324
+  56,000 of 62,324
+  56,500 of 62,324
+  57,000 of 62,324
+  57,500 of 62,324
+  58,000 of 62,324
+  58,500 of 62,324
+  59,000 of 62,324
+  59,500 of 62,324
+  60,000 of 62,324
+  60,500 of 62,324
+  61,000 of 62,324
+  61,500 of 62,324
+  62,000 of 62,324
+  62,324 of 62,324
+62,324 datasets (GBIF says 62,324), 33 publishers
