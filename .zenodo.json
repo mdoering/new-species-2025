@@ -1,0 +1,30 @@
+{
+  "title": "Species described in 2025: Catalogue of Life and Plazi. Data, scripts and queries",
+  "upload_type": "dataset",
+  "description": "<p>Data, scripts and queries behind the figures of the Nature Correspondence “Count the year's new species while the ink is still wet”. They count the species first described in 2025 as known on 2026-12-04 to the Catalogue of Life (release COL26.11 XR, ChecklistBank dataset 317037) and to Plazi's TreatmentBank, reconcile the two lists, and break them down by taxonomic group, nomenclatural code and journal. Every figure is rebuilt offline from the raw API responses and SQL results kept here; see README.md for sources, versions and counting rules.</p><p>Data are licensed CC BY 4.0; scripts and queries are licensed Apache 2.0.</p>",
+  "creators": [
+    {
+      "name": "Döring, Markus"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "taxonomy",
+    "new species",
+    "species description",
+    "Catalogue of Life",
+    "ChecklistBank",
+    "Plazi",
+    "TreatmentBank",
+    "biodiversity informatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48580/dgzzc",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "language": "eng"
+}

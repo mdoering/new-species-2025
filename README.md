@@ -86,5 +86,5 @@ ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
 
 ## Licence
 
-Data: CC BY 4.0. Scripts and queries: Apache 2.0. (To be confirmed.) The TreatmentBank, GBIF, Crossref and COL
-records keep their own licences.
+Data (`data/`, `report/`): CC BY 4.0, see [LICENSE-DATA](LICENSE-DATA). Scripts and queries (`scripts/`, `sql/`):
+Apache License 2.0, see [LICENSE](LICENSE). The TreatmentBank, GBIF, Crossref and COL records keep their own terms.

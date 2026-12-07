@@ -1,0 +1,12 @@
+Copyright 2026 Markus Döring
+
+The data in this repository (everything under data/ and report/) is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt it for any purpose, provided you give appropriate credit, link to the licence and
+indicate if changes were made.
+
+The records it was built from keep their own terms: Catalogue of Life releases are CC BY 4.0, Crossref metadata is
+CC0, and the TreatmentBank and GBIF responses are subject to the terms of Plazi and GBIF.
+
+The scripts and queries (scripts/ and sql/) are licensed under the Apache License 2.0, see LICENSE.
