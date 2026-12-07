@@ -32,11 +32,11 @@ def main():
     rows.append({**{c: p.get(c, "") for c in COLS}, "verdict": v["verdict"], "colID": v["colID"], "note": v["note"],
                  "treatment": v["treatment"]})
   rows.sort(key=lambda r: (r["verdict"], r["articleDois"], r["canonical"]))
+  # plain TSV like reconcile.py: no quoting or escaping, whitespace (tabs, newlines) collapsed to single spaces
   with open(dst, "w", encoding="utf-8", newline="") as f:
-    w = csv.writer(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\", lineterminator="\n")
-    w.writerow(COLS)
+    f.write("\t".join(COLS) + "\n")
     for r in rows:
-      w.writerow([r[c] for c in COLS])
+      f.write("\t".join(" ".join((r[c] or "").split()) for c in COLS) + "\n")
 
 
 if __name__ == "__main__":
