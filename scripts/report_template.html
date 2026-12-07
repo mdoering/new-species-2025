@@ -124,8 +124,10 @@ $bars
 </div>
 <div>
 <h2>Journals</h2>
-<p>$journal_txt. $gar_txt. Journal identity is the ISSN where Crossref, COL or TreatmentBank gives one, else the normalised title. Titles parsed from citations without a DOI can count a journal twice under two spellings.</p>
+<p>$journal_txt. Journal identity is the ISSN where Crossref, COL or TreatmentBank gives one, else the normalised title. Titles parsed from citations can count a journal twice under two spellings, and some parsed “titles” are author lists. $gar_txt, a floor that counts no title twice.</p>
 $journals
+<h3>Garrulus, provisional</h3>
+$garrulus
 </div>
 </div></section>
 
@@ -142,6 +144,7 @@ $clb
 <blockquote>The November 2026 release of the Catalogue of Life (COL26.11 XR) lists $col species first described in 2025. Plazi's TreatmentBank adds $ponly not yet in COL, $union in all.</blockquote>
 <blockquote>TreatmentBank extracted $tb_strict new species from 2025 articles; about two thirds of them ($with_gbif) have already passed to GBIF.</blockquote>
 <blockquote>Plazi processes about $ins of the year's new insects, $ara of arachnids, $mol of molluscs and $fungi_share of fungi, but almost no bacteria.</blockquote>
+$lag_sentence
 <blockquote>Recent estimates put the global rate at more than 16,000 species a year (17,044 in 2020).</blockquote>
 </div>
 </div></section>

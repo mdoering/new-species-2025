@@ -105,13 +105,19 @@
     ]
   },
   "b3": {
-    "status": "empty: rerun sql/b3_plazi_spnov_2025.sql"
+    "clb_only": 12,
+    "datasets": 2869,
+    "in_treatmentbank_list": 7065,
+    "names": 7077,
+    "names_in_xr_merged_datasets": 6751,
+    "treatmentbank_only": 3888,
+    "usages": 7123
   },
   "d1": {
-    "calibrated": false,
-    "difference": -0.0368,
+    "calibrated": true,
+    "difference": 0.0,
     "releases": 14,
     "skill_317037": 20765,
-    "sql_317037": 20000
+    "sql_317037": 20765
   }
 }

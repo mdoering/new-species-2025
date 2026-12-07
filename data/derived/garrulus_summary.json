@@ -1,0 +1,26 @@
+{
+  "current_xr": "317037",
+  "journals_with_issn_garrulus": 263,
+  "journals_with_issn_garrulus_only": 130,
+  "journals_with_issn_lower_bound": 471,
+  "journals_with_issn_ours": 341,
+  "names_by_class": {
+    "in the 2025 union": 2125,
+    "in the XR, 2024": 4,
+    "in the XR, 2025 but not counted": 32,
+    "in the XR, 2026": 47,
+    "in the XR, no year": 204,
+    "in the XR, older name": 437,
+    "in the XR, recombination": 102,
+    "not in the XR": 27,
+    "not in the XR, abbreviated genus": 23
+  },
+  "names_on_plazi_list": 1450,
+  "queried": "2026-12-07",
+  "spnov_journals": 263,
+  "spnov_names": 3001,
+  "spnov_works": 1350,
+  "works": 322275,
+  "works_2025": 43549,
+  "works_2025_with_acts": 1579
+}

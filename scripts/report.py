@@ -58,7 +58,8 @@ def main():
   code_rows = tsv(os.path.join(d, "breakdown_code.tsv"))
   plazi = tsv(os.path.join(d, "plazi_2025_names.tsv"))
   lag = tsv(os.path.join(data, "raw", "clb", "d1_lag_curve.tsv"))
-  gar = tsv(os.path.join(data, "raw", "garrulus", "c1_summary.tsv"))
+  gar = js(os.path.join(d, "garrulus_summary.json"))
+  gar = gar if gar and "spnov_names" in gar else None
   journals = tsv(os.path.join(d, "journals_2025.tsv"))
   chk = js(os.path.join(d, "clb_checks.json")) or {}
 
@@ -94,7 +95,10 @@ def main():
                  f"{n(sum(rj['species_without_reference'].values()))} COL species without any reference; "
                  f"{n(rj['journals_plazi_processed'])} of the journals have 2025 articles in TreatmentBank"
                  if rj else "pending (Crossref lookup)")
-  gar_txt = (f"Garrulus, provisional: {n(gar[0]['journals'])} journals with a new-species act in 2025"
+  floor = gar["journals_with_issn_lower_bound"] if gar else None
+  gar_txt = (f"Merging by ISSN our {n(gar['journals_with_issn_ours'])} journals that have one with the "
+             f"{n(gar['journals_with_issn_garrulus'])} journals in which Garrulus found a new species of 2025 gives at least "
+             f"{n(floor)} distinct journals ({n(gar['journals_with_issn_garrulus_only'])} only from Garrulus)"
              if gar else "Garrulus count pending (sql/c_garrulus_spnov_2025.sql)")
 
   claims = [
@@ -122,8 +126,8 @@ def main():
      f"{n(int(grp['fungi']['col']) - int(grp['fungi']['col_via_plazi']))} of COL's came in through Plazi articles. "
      f"COL itself has {n(grp['prokaryotes']['col'])} prokaryotes of 2025."),
     ("6", "More than 1,000 journals, 136 processed by Plazi", ">1,000 / 136",
-     f"{n(journals_total) if journals_total else '–'} / {n(tb['species_journals'])}",
-     "136 → 135; >1,000 " + ("unconfirmed" if journals_total and journals_total < 1000 else "pending"),
+     (f"≥{n(floor)}" if floor else n(journals_total) if journals_total else "–") + f" / {n(tb['species_journals'])}",
+     "136 → 135; >1,000 " + ("not shown" if floor and floor < 1000 else "unconfirmed" if journals_total and journals_total < 1000 else "pending"),
      f"{tb['species_journals']} journal titles in TreatmentBank's 2025 sp. nov. articles. All 2025 species: "
      f"{journal_txt}. {gar_txt}."),
     ("7", "Refs 1–2 give 16,000–18,000 species a year", "16,000–18,000", ">16,000 (peak 17,044 in 2020)",
@@ -195,8 +199,9 @@ def main():
                   f'<s style="left:{100 * b / top:.2f}%" title="species of 2024 {b:,}"></s></span>'
                   f'<span class="val">{a:,}<small>2024: {b:,}</small></span></div>')
     if cal.get("calibrated"):
-      note = (f"The query reproduces the skill's count for 317037 to within 1% ({n(cal['sql_317037'])} against "
-              f"{n(cal['skill_317037'])}).")
+      note = (f"The query applies the skill's rules in SQL; for 317037 it gives {n(cal['sql_317037'])}, " +
+              ("exactly the skill's count." if cal["sql_317037"] == cal["skill_317037"] else
+               f"within 1% of the skill's {n(cal['skill_317037'])}."))
     else:
       note = (f"<b>Provisional.</b> For 317037 the query gives {n(cal['sql_317037'])}, {abs(cal['difference']) * 100:.1f}% "
               f"below the skill's {n(cal['skill_317037'])}: CLB keeps a reference's year only when its CSL date is set, and "
@@ -239,6 +244,29 @@ def main():
   else:
     clb_html = "<p class=pending>Pending: <code>sql/b1</code>–<code>b3</code>.</p>"
 
+  if gar:
+    gl = {"in the 2025 union": "among the year's species (COL or Plazi)", "in the XR, older name": "older names in COL",
+          "in the XR, no year": "in COL without a year", "in the XR, recombination": "in COL as a recombination",
+          "in the XR, 2026": "in COL dated 2026", "in the XR, 2025 but not counted": "in COL dated 2025, not counted",
+          "in the XR, 2024": "in COL dated 2024", "not in the XR": "not in COL",
+          "not in the XR, abbreviated genus": "not in COL, genus abbreviated"}
+    gar_html = (f"<p>Garrulus reads new literature for nomenclatural acts. So far it has checked "
+                f"{n(gar['works_2025_with_acts'])} of its {n(gar['works_2025'])} works of 2025 for acts, and its detection "
+                f"has not yet been assessed, so these figures are provisional. It finds {n(gar['spnov_names'])} names with a "
+                f"new-species act in {n(gar['spnov_works'])} works and {n(gar['spnov_journals'])} journals. Most are among "
+                f"the year's species, but {n(gar['names_by_class'].get('in the XR, older name', 0))} are older names: "
+                f"for now it is a check on the journal count, not a count of species.</p>"
+                "<div class=scroll><table class=stack><thead><tr><th>Garrulus name</th><th class=num>names</th></tr></thead><tbody>" +
+                "".join(f"<tr><td>{e(gl.get(k, k))}</td><td class=num>{v:,}</td></tr>" for k, v in gar["names_by_class"].items()) +
+                "</tbody></table></div>")
+  else:
+    gar_html = "<p class=pending>Pending: <code>sql/c_garrulus_spnov_2025.sql</code>.</p>"
+
+  first = lag[0] if lag else None
+  lag_sentence = (f"<blockquote>In {e(first['alias'])}, released in October 2025, COL already listed "
+                  f"{n(first['species_2025'])} species described that year; a year later it lists {n(col)}.</blockquote>"
+                  if first and cal.get("calibrated") else "")
+
   todo = []
   if not cal.get("calibrated"):
     todo.append("a calibrated run of the lag curve (<code>sql/d1_lag_curve.sql</code>)")
@@ -266,7 +294,7 @@ def main():
     no_gbif=n(no_gbif), no_gbif_pct=pct(no_gbif, pnames), no_gbif_in_col=n(no_gbif_in_col), no_gbif_only=n(no_gbif_only),
     art_total=n(art_total), art_nogbif=n(art_nogbif), older=n(older), older_noauth=n(older_noauth),
     lag_med=f"{lagq['median']:.0f}", lag_q1=f"{lagq['q1']:.0f}", lag_q3=f"{lagq['q3']:.0f}", lag_n=n(lagq["n"]),
-    lag=lag_html, clb=clb_html, still=still, journals=jt, journal_txt=e(journal_txt), gar_txt=e(gar_txt),
+    lag=lag_html, clb=clb_html, garrulus=gar_html, lag_sentence=lag_sentence, still=still, journals=jt, journal_txt=e(journal_txt), gar_txt=e(gar_txt),
     acc=n(sens["accepted_only"]["species"]), plus=n(sens["plus_recombined"]["species"]),
     tb_journals=n(tb["species_journals"]), prok=n(grp["prokaryotes"]["col"]),
     fungi_share=share("fungi"), ins=share("insects"), ara=share("arachnids"), mol=share("molluscs"),

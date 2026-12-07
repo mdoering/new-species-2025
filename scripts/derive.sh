@@ -22,5 +22,6 @@ python3 -I scripts/refs_journals.py --names $D/col_2025_names.tsv --union $D/uni
   --crossref $R/crossref/works.jsonl.gz --out $D > /dev/null
 python3 -I scripts/sensitivity.py --coldp-zip "$COLDP" --names $D/col_2025_names.tsv --out $D > /dev/null
 python3 -I scripts/clb_checks.py --raw $R --derived $D > /dev/null
+python3 -I scripts/garrulus_compare.py --raw $R --derived $D --coldp-zip "$COLDP" > /dev/null
 python3 -I scripts/report.py data report/index.html
 echo "derived files and report rebuilt"
