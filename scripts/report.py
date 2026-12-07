@@ -206,7 +206,7 @@ def main():
       rows.append(f'<div class="row lagrow"><span class="lab">{e(r["alias"])}<small>{e(r["issued"])}</small></span>'
                   f'<span class="bar lagbar"><span class="bar" style="width:{100 * a / top:.2f}%">'
                   f'<i class="c" style="flex:{a - m}" title="base release {a - m:,}"></i>'
-                  f'<i class="b" style="flex:{m}" title="merged into the XR {m:,}"></i></span>'
+                  f'<i class="m" style="flex:{m}" title="merged into the XR {m:,}"></i></span>'
                   f'<s style="left:{100 * b / top:.2f}%" title="species of 2024 {b:,}"></s></span>'
                   f'<span class="val">{a:,}<small>2024: {b:,}</small></span></div>')
     if cal.get("calibrated"):
@@ -219,7 +219,7 @@ def main():
               f"the skill also reads the year from the citation text, which dates most of the missing botanical names. "
               f"The query now does the same and needs one more run.") if "sql_317037" in cal else ""
     lag_html = (f'<h3>2025 species in each monthly XR</h3><p class=legend><span><i class="c"></i>base release</span>'
-                f'<span><i class="b"></i>merged into the XR</span><span><i class="tick"></i>species of 2024, same rules</span></p>'
+                f'<span><i class="m"></i>merged into the XR</span><span><i class="tick"></i>species of 2024, same rules</span></p>'
                 f'<div class="lag">{"".join(rows)}</div><p class=note>{note}</p>')
   else:
     lag_html = ("<p class=pending>Pending: <code>sql/d1_lag_curve.sql</code> counts the 2025 species in each monthly XR from "
