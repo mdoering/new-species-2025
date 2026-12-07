@@ -21,6 +21,10 @@ Every Plazi species name falls in exactly one class, tried in this order:
   col_spelling         same genus, the epithet differs only in its Latin ending
   col_match            the CLB match API on 317037 finds it (variant spellings, authorship), see the match type
   not_in_col           none of these: Plazi only
+A reviewed verdict (--review, data/review/plazi_older_names_review.tsv, from reading every treatment) then refines
+col_other_year: col_misdated (a 2025 species a COL source gives an older year), homonym (a 2025 species whose name
+an older species already has: becomes not_in_col) or, for TreatmentBank errors and unclear cases, a detail.
+The union holds every COL 2025 name, the Plazi-only names and the col_misdated names.
 Each COL 2025 name gets a path into COL: plazi (its source dataset is in the Plazi installation), base (a curated
 checklist of the base release) or xr_other (another source the XR merges, e.g. ZooBank).
 
@@ -175,6 +179,7 @@ def main():
   ap.add_argument("--gbif", required=True)
   ap.add_argument("--clb", required=True)
   ap.add_argument("--out", required=True)
+  ap.add_argument("--review", help="reviewed verdicts for col_other_year names (canonical, colID, verdict, note)")
   args = ap.parse_args()
 
   vocab = {g["name"]: g for g in json.load(open(os.path.join(args.clb, "vocab_taxgroup.json"), encoding="utf-8"))}
@@ -222,6 +227,9 @@ def main():
     if u:
       col25_canon[f"{u['genus']} {u['epithet']}"].append(u)
 
+  review = {}
+  if args.review:
+    review = {(r["canonical"], r["colID"]): (r["verdict"], r["note"]) for r in read_tsv(args.review)}
   match_cache = {}
   mpath = os.path.join(args.clb, "match_317037.jsonl.gz")
   if os.path.exists(mpath):
@@ -292,6 +300,14 @@ def main():
           detail = f"{m['r'].get('type')}"
     if cls is None:
       cls = "not_in_col"
+    if cls == "col_other_year" and (canon, cu["ID"]) in review:
+      verdict, note = review.pop((canon, cu["ID"]))
+      if verdict == "col_misdated":
+        cls, detail = "col_misdated", note
+      elif verdict == "homonym":
+        cls, detail, cu = "not_in_col", "homonym of an older name: " + note, None
+      else:
+        detail = verdict + ": " + note
     grp, code, route = place(p, cu, genus_family, higher, vocab)
     art_keys = [k for k in (p["articleClbKeys"] or "").split(";") if k]
     gbif_keys = [k for k in (p["articleGbifKeys"] or "").split(";") if k]
@@ -333,9 +349,11 @@ def main():
                   "plaziTreatment": "", "inPlazi": "yes" if r["ID"] in plazi_by_col else "",
                   "path": path_by_id[r["ID"]]["path"], "taxGroup": r["taxGroup"], "code": r["code"],
                   "journal": r["referenceContainerTitle"], "issn": r["referenceIssn"], "doi": r["referenceDoi"]})
+  if review:
+    raise SystemExit(f"{len(review)} reviewed names no longer classed col_other_year: {sorted(review)[:5]}")
   for r in out_rows:
-    if r["class"] == "not_in_col":
-      union.append({"origin": "Plazi only", "name": r["canonical"], "authorship": r["authority"], "colID": "",
+    if r["class"] in ("not_in_col", "col_misdated"):
+      union.append({"origin": "Plazi only" if r["class"] == "not_in_col" else "COL misdated", "name": r["canonical"], "authorship": r["authority"], "colID": "",
                     "plaziTreatment": r["firstTreatment"], "inPlazi": "yes", "path": "", "taxGroup": r["taxGroup"],
                     "code": r["code"], "journal": r["journals"], "issn": r["issns"], "doi": r["articleDois"]})
   write_tsv(os.path.join(args.out, "union_2025_names.tsv"),
@@ -343,6 +361,10 @@ def main():
              "journal", "issn", "doi"], sorted(union, key=lambda r: (r["origin"], r["name"], r["authorship"], r["colID"])))
 
   classes = Counter(r["class"] for r in out_rows)
+  reviewed = Counter("col_misdated" if r["class"] == "col_misdated" else
+                     "homonym" if r["detail"].startswith("homonym") else r["detail"].split(":")[0]
+                     for r in out_rows if r["class"] == "col_misdated" or r["detail"].startswith("homonym")
+                     or (r["class"] == "col_other_year" and r["detail"]))
   summary = {
     "col_2025": len(col25),
     "col_2025_by_path": dict(sorted(Counter(p["path"] for p in paths).items())),
@@ -350,6 +372,7 @@ def main():
     "plazi_species_names": len(out_rows),
     "plazi_by_class": dict(classes.most_common()),
     "plazi_not_in_col": classes["not_in_col"],
+    "reviewed_older_names": dict(sorted(reviewed.items())),
     "union": len(union),
     "plazi_reach": dict(Counter(r["reach"] for r in out_rows).most_common()),
     "plazi_not_in_col_by_reach": dict(Counter(r["reach"] for r in out_rows if r["class"] == "not_in_col").most_common()),

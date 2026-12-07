@@ -19,7 +19,7 @@ TreatmentBank, how much of that arrived through TreatmentBank, and how is it spr
 | GBIF | Plazi HTTP installation `7ce8aef1-9e92-11dc-8740-b8a03c50a999`, 62,324 datasets, fetched 2026-12-04 15:05 UTC | `data/raw/gbif/` |
 | Crossref | works API, fetched 2026-12-04 | journal and ISSN of every DOI (`data/raw/crossref/`) |
 | species-descriptions skill | ChecklistBank backend commit `122e8a205` (`.claude/skills/species-descriptions/`) | copied as `scripts/species_descriptions.py` |
-| Garrulus, CLB database | queries in `sql/`, results to come in `data/raw/garrulus/` and `data/raw/clb/` | run by the ChecklistBank team |
+| Garrulus, CLB database | queries in `sql/`, results in `data/raw/garrulus/` and `data/raw/clb/` | run by the ChecklistBank team, 2026-12-04 to 2026-12-07 |
 
 **"Plazi"** means every dataset GBIF's Plazi installation hosts, whoever publishes it (Plazi.org, European Journal of
 Taxonomy, ZooKeys, PhytoKeys, MycoKeys, Zoosystema and 27 more), not the Plazi.org publisher alone.
@@ -39,7 +39,12 @@ per genus + species epithet.
 
 **Reconciliation** (`scripts/reconcile.py`): each Plazi name is compared with all of COL26.11 XR: among COL's 2025
 species; in COL with another year; in another genus (already recombined); a Latin ending variant; found by the CLB
-match API; or not in COL. The **union** is every COL 2025 species plus the Plazi names not in COL at all.
+match API; or not in COL. The 229 Plazi names COL holds with an older year were checked by reading each treatment;
+the verdicts are a hand-made input, `data/review/plazi_older_names_review.tsv`: 200 old names TreatmentBank tags
+"sp. nov." because of an "n. sp." in quoted older text (reported as
+[plazi/community#591](https://github.com/plazi/community/issues/591)), 22 species of 2025 that a COL source dates
+earlier, 3 species of 2025 whose names older species already hold (counted as not in COL) and 4 unclear. The
+**union** is every COL 2025 species, the Plazi names not in COL at all and the 22 misdated ones.
 
 **Path into COL**: a COL 2025 name came *via Plazi* when the dataset it was taken from (`sourceID`) is in the Plazi
 installation; *via the base release* when a curated checklist of the base release holds it (the XR merges onto the
@@ -76,12 +81,14 @@ ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
 | range under other rules | `data/derived/sensitivity.tsv`, `data/derived/recombined_2025.tsv` |
 | Plazi new species of 2025 | `data/derived/plazi_tb_species.tsv`, `plazi_tb_treatments.tsv`, `plazi_tb_summary.json` |
 | Plazi names not in COL, union | `data/derived/plazi_2025_names.tsv`, `union_2025_names.tsv`, `reconcile_summary.json` |
+| Plazi names COL holds with an older year, reviewed | `data/review/plazi_older_names_review.tsv`, `data/derived/plazi_older_names.tsv` |
 | path into COL (via Plazi, base, other) | `data/derived/col_2025_paths.tsv` |
 | reach of TreatmentBank articles (GBIF, CLB, XR) | `data/derived/plazi_tb_articles.tsv`, `reconcile_summary.json` (`articles_reach`) |
 | shares per group and code | `data/derived/breakdown_main.tsv`, `breakdown_taxgroup.tsv`, `breakdown_code.tsv`, `breakdown_taxgroup_code.tsv` |
 | journals and publications | `data/derived/journals_2025.tsv`, `references_2025.tsv`, `refs_journals_summary.json` |
-| lag curve | `sql/d1_lag_curve.sql` → `data/raw/clb/d1_lag_curve.tsv` |
-| Garrulus (provisional) | `sql/c_garrulus_spnov_2025.sql` → `data/raw/garrulus/` |
+| CLB's copy of the Plazi datasets | `sql/b1`–`b3` → `data/raw/clb/b*.tsv`, `data/derived/clb_checks.json` |
+| lag curve | `sql/d1_lag_curve.sql` → `data/raw/clb/d1_lag_curve.tsv`, `data/derived/clb_checks.json` |
+| Garrulus (provisional), journal floor by ISSN | `sql/c_garrulus_spnov_2025.sql` → `data/raw/garrulus/`, `data/derived/garrulus_summary.json` |
 | the verification report | `report/index.html` |
 
 ## Licence

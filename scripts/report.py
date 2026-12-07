@@ -65,8 +65,15 @@ def main():
 
   total = next(r for r in main_rows if r["group"] == "total")
   col, union, ponly = int(total["col"]), int(total["union"]), int(total["plazi_only"])
+  mis = int(total["col_misdated"])
   both, col_plazi = int(total["col_and_plazi"]), int(total["col_via_plazi"])
-  listed = both + ponly
+  listed = both + ponly + mis
+  rv = rc.get("reviewed_older_names", {})
+  tb_err, hom, unc, reviewed = (rv.get("treatmentbank_error", 0), rv.get("homonym", 0), rv.get("unclear", 0),
+                                sum(rv.values()))
+  tb_err_cat = sum(1 for r in plazi if r["class"] == "col_other_year" and r["detail"].startswith("treatmentbank_error")
+                   and r["articleDois"] in ("10.11646/zootaxa.5606.1.1", "10.5852/ejt.2025.1032.3137"))
+  mis_rows = [r for r in plazi if r["class"] == "col_misdated"]
   classes = rc["plazi_by_class"]
   pnames = rc["plazi_species_names"]
   not_2025 = pnames - classes.get("col_2025", 0)
@@ -86,7 +93,7 @@ def main():
 
   def share(g):
     r = grp[g]
-    return pct(int(r["col_and_plazi"]) + int(r["plazi_only"]), int(r["union"]))
+    return pct(int(r["col_and_plazi"]) + int(r["plazi_only"]) + int(r["col_misdated"]), int(r["union"]))
 
   journals_total = rj["journals"] if rj else None
   journal_txt = (f"{n(rj['journals'])} journals identified ({n(rj['journals_identified_without_citation_parsing'])} "
@@ -109,16 +116,19 @@ def main():
      f"(adding {n(int(sens['plus_recombined']['species']) - col)} species COL has only in a later combination)."),
     ("2", "Plazi species not in COL", "1,462", n(ponly),
      "Correct to " + n(ponly),
-     f"Absent from all of 317037 after exact, Latin-ending, other-genus and CLB-match checks. {n(not_2025)} Plazi "
-     f"names are outside COL's 2025 count, but {n(older)} of these are older names TreatmentBank marks sp. nov. "
-     f"in error and the rest are in COL with another year, genus or spelling."),
+     f"Absent from all of 317037 after exact, Latin-ending, other-genus and CLB-match checks, plus {hom} new species "
+     f"whose names older species already hold. Of the other Plazi names outside COL's 2025 count, {n(tb_err)} are old "
+     f"species TreatmentBank tags sp. nov. in error, {mis} are 2025 species COL misdates and the rest are in COL with "
+     f"another year, genus or spelling."),
     ("3", "Total species of 2025", "21,528", n(union), "Correct to " + n(union),
-     f"{n(col)} in COL + {n(ponly)} Plazi only."),
+     f"{n(col)} in COL + {n(ponly)} Plazi only + {mis} species of 2025 that COL's sources date earlier, found by "
+     f"reading the treatments."),
     ("4", "Reached GBIF via TreatmentBank", "10,951", n(with_gbif), "Reword",
      f"10,951 is TreatmentBank's own total: distinct species names marked “sp. nov.” in 2025 articles "
      f"(reproduced exactly: {n(tb['species_names_strict'])}). Only {n(with_gbif)} names "
      f"({pct(with_gbif, pnames)}) come from articles with a GBIF dataset; {n(no_gbif)} did not pass Plazi's QC to "
-     f"GBIF. {n(merged)} are in article datasets the XR merges."),
+     f"GBIF. {n(merged)} are in article datasets the XR merges. About {n(tb_err)} of the 10,951 are old species tagged new "
+     f"from quoted citations or type labels (plazi/community#591)."),
     ("5", "Plazi covers ~60% of insects and arachnids, 26% of molluscs, almost no bacteria", "60 / 26 / ~0",
      f"{share('insects')} / {share('arachnids')} / {share('molluscs')} / {share('prokaryotes')}", "Confirmed",
      f"Share of the union TreatmentBank lists (insects / arachnids / molluscs / prokaryotes). Fungi "
@@ -145,14 +155,14 @@ def main():
     if g not in grp:
       continue
     r = grp[g]
-    u, b, p = int(r["union"]), int(r["col_and_plazi"]), int(r["plazi_only"])
+    u, b, p = int(r["union"]), int(r["col_and_plazi"]), int(r["plazi_only"]) + int(r["col_misdated"])
     c = u - b - p
     w = 100 * u / biggest
     bars.append(
       f'<div class="row"><span class="lab">{e(GROUP_LABEL.get(g, g))}</span>'
       f'<span class="bar" style="width:{w:.2f}%">'
       f'<i class="c" style="flex:{c}" title="COL only {c:,}"></i><i class="b" style="flex:{b}" title="both {b:,}"></i>'
-      f'<i class="p" style="flex:{p}" title="Plazi only {p:,}"></i></span>'
+      f'<i class="p" style="flex:{p}" title="only through Plazi {p:,}"></i></span>'
       f'<span class="val">{u:,}<small>{share(g)}</small></span></div>')
 
   funnel = [
@@ -170,7 +180,8 @@ def main():
                  f"<td class=num>{n(r['plazi_only'])}</td><td class=num>{n(r['union'])}</td>"
                  f"<td class=num>{float(r['plazi_share']) * 100:.0f}%</td></tr>" for r in code_rows)
   cls_label = {"col_2025": "among COL's 2025 species", "not_in_col": "not in COL", "col_other_year":
-               "in COL with an older year (Plazi tagging error)", "col_2024": "in COL dated 2024 (online first)",
+               "in COL with an older year: old name tagged new, or unclear (reviewed)",
+               "col_misdated": "a 2025 species a COL source dates earlier (reviewed)", "col_2024": "in COL dated 2024 (online first)",
                "col_2026": "in COL dated 2026", "col_other_genus": "in COL in another genus",
                "col_no_year": "in COL without a year", "col_spelling": "in COL, other Latin ending",
                "col_match": "found by the CLB match API", "col_2025_uncounted": "in COL 2025, not an original combination"}
@@ -289,7 +300,9 @@ def main():
     claims="".join(f"<tr><td class=num>{a}</td><td>{e(b)}</td><td class=num>{e(c)}</td><td class=num><b>{e(dd)}</b></td>"
                    f"<td class=verdict>{e(v)}</td><td>{e(w)}</td></tr>" for a, b, c, dd, v, w in claims),
     bars="".join(bars), funnel=frows, sens=srows, codes=crow, classes=clrows,
-    ex_only=ex("not_in_col"), ex_older=ex("col_other_year"), ex_2024=ex("col_2024"),
+    ex_only=ex("not_in_col"), ex_older=ex("col_other_year"), ex_2024=ex("col_2024"), ex_mis=ex("col_misdated"),
+    extra=n(ponly + mis), mis=n(mis), tb_err=n(tb_err), tb_err_cat=n(tb_err_cat), hom=n(hom), unc=n(unc),
+    reviewed=n(reviewed), mis_src=e(", ".join(sorted({r["detail"].split("; ")[-1].split(" gives")[0] for r in mis_rows}))),
     col_plazi=n(col_plazi), col_plazi_pct=pct(col_plazi, col), both=n(both),
     no_gbif=n(no_gbif), no_gbif_pct=pct(no_gbif, pnames), no_gbif_in_col=n(no_gbif_in_col), no_gbif_only=n(no_gbif_only),
     art_total=n(art_total), art_nogbif=n(art_nogbif), older=n(older), older_noauth=n(older_noauth),

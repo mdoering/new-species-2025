@@ -14,14 +14,14 @@ R=data/raw
 python3 -I scripts/tb_derive.py $R/tb $D > /dev/null
 python3 -I scripts/reconcile.py --coldp-zip "$COLDP" --col-names $D/col_2025_names.tsv \
   --tb-species $D/plazi_tb_species.tsv --tb-articles $D/plazi_tb_articles.tsv \
-  --gbif $R/gbif/plazi_installation_datasets.tsv.gz --clb $R/clb --out $D > /dev/null
+  --gbif $R/gbif/plazi_installation_datasets.tsv.gz --clb $R/clb --review data/review/plazi_older_names_review.tsv --out $D > /dev/null
 python3 -I scripts/breakdown.py --union $D/union_2025_names.tsv --plazi $D/plazi_2025_names.tsv \
   --vocab $R/clb/vocab_taxgroup.json --out $D
 python3 -I scripts/refs_journals.py --names $D/col_2025_names.tsv --union $D/union_2025_names.tsv \
   --plazi $D/plazi_2025_names.tsv --tb-articles $D/plazi_tb_articles.tsv \
   --crossref $R/crossref/works.jsonl.gz --out $D > /dev/null
 python3 -I scripts/sensitivity.py --coldp-zip "$COLDP" --names $D/col_2025_names.tsv --out $D > /dev/null
-python3 -I scripts/older_names.py $D/plazi_2025_names.tsv $D/plazi_older_names.tsv
+python3 -I scripts/older_names.py $D/plazi_2025_names.tsv data/review/plazi_older_names_review.tsv $D/plazi_older_names.tsv
 python3 -I scripts/clb_checks.py --raw $R --derived $D > /dev/null
 python3 -I scripts/garrulus_compare.py --raw $R --derived $D --coldp-zip "$COLDP" > /dev/null
 python3 -I scripts/report.py data report/index.html

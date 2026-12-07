@@ -16,8 +16,10 @@ Columns:
   plazi               Plazi (TreatmentBank) new species names of 2025, all classes
   plazi_in_col_2025   ... among COL's 2025 species
   plazi_only          ... not in COL at all
-  union               col + plazi_only, the headline total
-  plazi_share         share of the union that TreatmentBank lists: (COL names Plazi also has + plazi_only) / union
+  col_misdated        ... in COL, but with an older year a COL source got wrong (reviewed, see reconcile.py)
+  union               col + plazi_only + col_misdated, the headline total
+  plazi_share         share of the union that TreatmentBank lists: (COL names Plazi also has + plazi_only +
+                      col_misdated) / union
   journals            distinct journals of the union's names (ISSN, else normalised title)
 Standard library only.
 """
@@ -78,7 +80,7 @@ def main():
   union = read_tsv(args.union)
   plazi = read_tsv(args.plazi)
   cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "col_and_plazi", "plazi", "plazi_in_col_2025", "plazi_only",
-          "union", "plazi_share", "journals"]
+          "col_misdated", "union", "plazi_share", "journals"]
 
   def tally(key_fn, keys):
     t = defaultdict(Counter)
@@ -90,6 +92,8 @@ def main():
         if r["origin"] == "COL":
           c["col"] += 1
           c["col_via_" + r["path"]] += 1
+        elif r["origin"] == "COL misdated":
+          c["col_misdated"] += 1
         if r["inPlazi"] == "yes":
           c["plazi_listed"] += 1
           if r["origin"] == "COL":
