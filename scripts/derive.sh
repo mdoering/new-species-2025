@@ -21,6 +21,7 @@ python3 -I scripts/refs_journals.py --names $D/col_2025_names.tsv --union $D/uni
   --plazi $D/plazi_2025_names.tsv --tb-articles $D/plazi_tb_articles.tsv \
   --crossref $R/crossref/works.jsonl.gz --out $D > /dev/null
 python3 -I scripts/sensitivity.py --coldp-zip "$COLDP" --names $D/col_2025_names.tsv --out $D > /dev/null
+python3 -I scripts/older_names.py $D/plazi_2025_names.tsv $D/plazi_older_names.tsv
 python3 -I scripts/clb_checks.py --raw $R --derived $D > /dev/null
 python3 -I scripts/garrulus_compare.py --raw $R --derived $D --coldp-zip "$COLDP" > /dev/null
 python3 -I scripts/report.py data report/index.html
