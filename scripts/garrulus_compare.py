@@ -3,12 +3,13 @@
 Compares Garrulus' provisional list of 2025 new species (sql/c_garrulus_spnov_2025.sql) with COL and Plazi, and
 uses Garrulus' journals for a firm lower bound on the number of journals that published a 2025 species.
 
-  python3 -I scripts/garrulus_compare.py --raw data/raw --derived data/derived --coldp-zip clb-exports/....zip
+  python3 -I scripts/garrulus_compare.py --raw data/raw --derived data/derived --lists data/lists \
+      --coldp-zip clb-exports/....zip
 
 Names: each Garrulus name is placed by its XR match (usage_id, a COL26.11 XR id) or, without one, by name: in COL's
 2025 count, elsewhere in the XR (the export says with which year), or not in the XR.
 Journals: two ISSNs are one journal when a Crossref record lists both. The lower bound counts the distinct journals
-with an ISSN among ours (journals_2025.tsv) and Garrulus' (c3_journals.tsv); journals known by title only are left
+with an ISSN among ours (data/lists/journals_2025.tsv) and Garrulus' (c3_journals.tsv); journals known by title only are left
 out, so it cannot double count a journal under two spellings.
 Writes data/derived/garrulus_summary.json. Missing Garrulus files make it write {"status": "pending"}. Standard library.
 """
@@ -75,6 +76,7 @@ def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   ap.add_argument("--raw", required=True)
   ap.add_argument("--derived", required=True)
+  ap.add_argument("--lists", required=True, help="output folder of scripts/lists.py")
   ap.add_argument("--coldp-zip", required=True)
   args = ap.parse_args()
   gd = os.path.join(args.raw, "garrulus")
@@ -113,8 +115,11 @@ def main():
       w = json.loads(line)
       if w.get("found"):
         issns.join(list(w.get("issn") or []) + [t.get("value") for t in w.get("issnTypes") or []])
-  ours = {issns.find(r["key"][5:].upper()) for r in tsv(os.path.join(args.derived, "journals_2025.tsv"))
-          if r["key"].startswith("issn:")}
+  ours_rows = [r["issn"].upper().split(";") for r in tsv(os.path.join(args.lists, "journals_2025.tsv"))
+               if r["type"] != "monograph" and r["issn"]]
+  for row in ours_rows:
+    issns.join(row)
+  ours = {issns.find(row[0]) for row in ours_rows}
   theirs = {issns.find(r["issn_l"].upper()) for r in c3 if r["issn_l"]}
   state = c0[0]
   summary = {

@@ -1,0 +1,23 @@
+{
+ "species": 21616,
+ "species_with_citation": 21285,
+ "species_with_doi": 11766,
+ "species_with_journal": 21220,
+ "citation_from": {
+  "COL": 18278,
+  "COL remarks (LPSN, effective publication)": 1139,
+  "Crossref": 869,
+  "COL; DOI from TreatmentBank": 774,
+  "none": 331,
+  "TreatmentBank (authority and journal only)": 197,
+  "COL; DOI from citation": 28
+ },
+ "entries": 851,
+ "entries_by_type": {
+  "journal": 819,
+  "monograph": 28,
+  "series": 4
+ },
+ "journals_with_issn": 743,
+ "journals_without_issn": 80
+}

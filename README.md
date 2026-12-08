@@ -18,6 +18,7 @@ TreatmentBank, how much of that arrived through TreatmentBank, and how is it spr
 | Plazi TreatmentBank | statistics API `https://tb.plazi.org/GgServer/{srsStats,dioStats}/stats`, fetched 2026-12-04 15:04 UTC | every query URL with its fetch time is in `data/raw/tb/queries.tsv` |
 | GBIF | Plazi HTTP installation `7ce8aef1-9e92-11dc-8740-b8a03c50a999`, 62,324 datasets, fetched 2026-12-04 15:05 UTC | `data/raw/gbif/` |
 | Crossref | works API, fetched 2026-12-04 | journal and ISSN of every DOI (`data/raw/crossref/`) |
+| Crossref, IPNI, Wikidata, NLM | Crossref works and journal register, IPNI search API, Wikidata SPARQL endpoint, NLM `J_Medline.txt`, fetched 2026-12-08 | full publication records and journal ISSNs for the species and journal lists (`data/raw/lists/`) |
 | species-descriptions skill | ChecklistBank backend commit `122e8a205` (`.claude/skills/species-descriptions/`) | copied as `scripts/species_descriptions.py` |
 | Garrulus, CLB database | queries in `sql/`, results in `data/raw/garrulus/` and `data/raw/clb/` | run by the ChecklistBank team, 2026-12-04 to 2026-12-07 |
 
@@ -60,6 +61,9 @@ python3 -I scripts/clb_fetch.py data/raw/clb --release 317037 --gbif data/raw/gb
 curl -s https://api.checklistbank.org/vocab/taxgroup -o data/raw/clb/vocab_taxgroup.json
 python3 -I scripts/clb_match.py data/derived/plazi_match_requests.tsv data/raw/clb/match_317037.jsonl.gz
 python3 -I scripts/crossref_fetch.py data/derived/col_2025_names.tsv data/derived/plazi_tb_articles.tsv data/raw/crossref/works.jsonl.gz
+python3 -I scripts/lists_fetch.py --names data/derived/col_2025_names.tsv --union data/derived/union_2025_names.tsv \
+  --plazi data/derived/plazi_2025_names.tsv --journals data/lists/journals_2025.tsv \
+  --review data/review/journal_review.tsv --out data/raw/lists
 # COL counts with the skill (reads the export zip; asks the CLB API for vocabularies)
 sh scripts/skill_runs.sh
 # everything in data/derived from data/raw and the export, offline and deterministic
@@ -68,6 +72,8 @@ sh scripts/derive.sh
 
 All scripts are Python 3 standard library only (tested with 3.13), run with `python3 -I`, paths as arguments.
 `clb_match.py` needs `plazi_match_requests.tsv` from a first `reconcile.py` run; a rerun with the cache answers them.
+`lists_fetch.py` searches the journal registers for the titles a previous `lists.py` run left without ISSN; with the
+committed caches it fetches nothing and `derive.sh` rebuilds the lists as they are.
 
 The SQL in `sql/` runs in `psql` 14 or later from the repository root (it writes with `COPY … TO STDOUT \g file`):
 `00_load_plazi_keys.sql` first, then `b1`–`b3` in the same session on ChecklistBank, `d1_lag_curve.sql` on
@@ -85,11 +91,33 @@ ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
 | path into COL (via Plazi, base, other) | `data/derived/col_2025_paths.tsv` |
 | reach of TreatmentBank articles (GBIF, CLB, XR) | `data/derived/plazi_tb_articles.tsv`, `reconcile_summary.json` (`articles_reach`) |
 | shares per group and code | `data/derived/breakdown_main.tsv`, `breakdown_taxgroup.tsv`, `breakdown_code.tsv`, `breakdown_taxgroup_code.tsv` |
-| journals and publications | `data/derived/journals_2025.tsv`, `references_2025.tsv`, `refs_journals_summary.json` |
+| journals and publications | `data/lists/journals_2025.tsv`, `data/lists/lists_summary.json`; first pass: `data/derived/journals_first_pass_2025.tsv`, `references_2025.tsv`, `refs_journals_summary.json` |
 | CLB's copy of the Plazi datasets | `sql/b1`–`b3` → `data/raw/clb/b*.tsv`, `data/derived/clb_checks.json` |
 | lag curve | `sql/d1_lag_curve.sql` → `data/raw/clb/d1_lag_curve.tsv`, `data/derived/clb_checks.json` |
 | Garrulus (provisional), journal floor by ISSN | `sql/c_garrulus_spnov_2025.sql` → `data/raw/garrulus/`, `data/derived/garrulus_summary.json` |
 | the verification report | `report/index.html` |
+
+## Species and journal lists
+
+`scripts/lists.py` writes two lists for the Correspondence, both in alphabetical order, to `data/lists/`:
+
+- **`species_2025.tsv`**: one row per species of the union (21,616): name, authorship, origin (COL, Plazi only, COL
+  misdated), taxonomic group, COL's kingdom, phylum, class, order and family (TreatmentBank's for the Plazi-only
+  names), COL ID and ChecklistBank URL, TreatmentBank treatment ID and URL, the citation of the original description,
+  its DOI and the `journalID` of the journal or book it appeared in. The citation is COL's; else the effective
+  publication LPSN gives in COL's remarks; else one formatted from Crossref by DOI; else TreatmentBank's authority and
+  journal. `citationFrom` says which.
+- **`journals_2025.tsv`**: one row per journal, series or monograph: `journalID` (the print ISSN, else another ISSN
+  of the journal, `ISBN …` for books, or `X-` and eight hex digits of the SHA-1 of the normalised title when there is
+  neither), title, type, all ISSNs, ISBN, publisher, the number of species, publications and Plazi species, whether
+  TreatmentBank processes it, how the journal was identified, and the other spellings that were merged into it.
+
+Journals are identified by ISSN wherever one is known: Crossref's record of the DOI, COL's reference, TreatmentBank's
+article, IPNI's publication record for botanical abbreviations, NLM's list for PubMed abbreviations, Crossref's journal
+register and Wikidata for titles (an exact title or abbreviation match only). Without ISSN, the title is parsed from
+the citation. Spellings that no rule resolves were reviewed by hand: `data/review/journal_review.tsv` maps each
+variant to its title and type (`journal`, `series`, `monograph`, `drop` for a string that names no journal, `noissn`
+for a title a register matched wrongly).
 
 ## Licence
 

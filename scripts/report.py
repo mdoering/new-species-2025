@@ -52,7 +52,7 @@ def main():
   d = os.path.join(data, "derived")
   tb = js(os.path.join(d, "plazi_tb_summary.json"))
   rc = js(os.path.join(d, "reconcile_summary.json"))
-  rj = js(os.path.join(d, "refs_journals_summary.json"))
+  ls = js(os.path.join(data, "lists", "lists_summary.json"))
   sens = {r["variant"]: r for r in tsv(os.path.join(d, "sensitivity.tsv"))}
   main_rows = tsv(os.path.join(d, "breakdown_main.tsv"))
   code_rows = tsv(os.path.join(d, "breakdown_code.tsv"))
@@ -60,7 +60,7 @@ def main():
   lag = tsv(os.path.join(data, "raw", "clb", "d1_lag_curve.tsv"))
   gar = js(os.path.join(d, "garrulus_summary.json"))
   gar = gar if gar and "spnov_names" in gar else None
-  journals = tsv(os.path.join(d, "journals_2025.tsv"))
+  journals = tsv(os.path.join(data, "lists", "journals_2025.tsv")) or []
   chk = js(os.path.join(d, "clb_checks.json")) or {}
 
   total = next(r for r in main_rows if r["group"] == "total")
@@ -95,13 +95,15 @@ def main():
     r = grp[g]
     return pct(int(r["col_and_plazi"]) + int(r["plazi_only"]) + int(r["col_misdated"]), int(r["union"]))
 
-  journals_total = rj["journals"] if rj else None
-  journal_txt = (f"{n(rj['journals'])} journals identified ({n(rj['journals_identified_without_citation_parsing'])} "
-                 f"without parsing citations, {n(rj['journals_by_issn'])} by ISSN), plus "
-                 f"{n(rj['journal_identified_by'].get('none', 0))} publications whose journal is unknown and "
-                 f"{n(sum(rj['species_without_reference'].values()))} COL species without any reference; "
-                 f"{n(rj['journals_plazi_processed'])} of the journals have 2025 articles in TreatmentBank"
-                 if rj else "pending (Crossref lookup)")
+  serial = [r for r in journals if r["type"] != "monograph"]
+  journals_total = len(serial) or None
+  jtype = ls["entries_by_type"] if ls else {}
+  journal_txt = (f"{n(ls['species_with_journal'])} of the {n(ls['species'])} species have their journal or book "
+                 f"identified: {n(jtype.get('journal', 0))} journals and {n(jtype.get('series', 0))} book series "
+                 f"({n(ls['journals_with_issn'])} with an ISSN), plus {n(jtype.get('monograph', 0))} monographs. "
+                 f"{n(sum(1 for r in serial if r['treatmentBankJournal']))} of the journals have 2025 articles in "
+                 f"TreatmentBank"
+                 if ls else "pending (scripts/lists.py)")
   floor = gar["journals_with_issn_lower_bound"] if gar else None
   gar_txt = (f"Merging by ISSN our {n(gar['journals_with_issn_ours'])} journals that have one with the "
              f"{n(gar['journals_with_issn_garrulus'])} journals in which Garrulus found a new species of 2025 gives at least "
@@ -289,10 +291,11 @@ def main():
     "Package: data, scripts and queries in the <code>new-species-2025</code> repository, prepared for Zenodo.</p>"
 
   jt = ""
-  if journals:
-    jt = "<table><thead><tr><th>journal</th><th class=num>species</th><th class=num>in COL</th><th>TreatmentBank</th></tr></thead><tbody>" + \
-      "".join(f"<tr><td>{e(r['journal'])}</td><td class=num>{n(r['species'])}</td><td class=num>{n(r['inCol'])}</td>"
-              f"<td>{'yes' if r['plaziProcessed'] else ''}</td></tr>" for r in journals[:15]) + "</tbody></table>"
+  if serial:
+    top = sorted(serial, key=lambda r: (-int(r["species"]), r["title"]))[:15]
+    jt = "<table><thead><tr><th>journal</th><th class=num>species</th><th class=num>in TreatmentBank</th><th>TreatmentBank journal</th></tr></thead><tbody>" + \
+      "".join(f"<tr><td>{e(r['title'])}</td><td class=num>{n(r['species'])}</td><td class=num>{n(r['plaziSpecies'])}</td>"
+              f"<td>{'yes' if r['treatmentBankJournal'] else ''}</td></tr>" for r in top) + "</tbody></table>"
 
   page = string.Template(TEMPLATE).substitute(
     col=n(col), union=n(union), ponly=n(ponly), listed_pct=pct(listed, union), listed=n(listed),

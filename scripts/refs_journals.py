@@ -9,7 +9,9 @@ Publications and journals of the 2025 species (union of COL and Plazi).
 references_2025.tsv  one row per publication describing at least one 2025 species of the union. Identity: the DOI,
                      else the normalised citation of COL's reference, else the Plazi article. Columns: key, citation,
                      doi, journal, issn, type, species, inCol, plaziListed, plaziArticle, colReferenceIDs.
-journals_2025.tsv    one row per journal: ISSN-L where Crossref gives it, else the first ISSN, else the normalised
+journals_first_pass_2025.tsv
+                     a first pass, superseded by data/lists/journals_2025.tsv (scripts/lists.py), kept for
+                     comparison. One row per journal: ISSN-L where Crossref gives it, else the first ISSN, else the normalised
                      title. Columns: journal, issn, publications, species, inCol, plaziListed, plaziProcessed (the
                      journal has 2025 articles in TreatmentBank), identifiedBy. Books, chapters and monographs
                      are not journals and are kept as type 'monograph'.
@@ -223,7 +225,7 @@ def main():
                  "inCol": j["inCol"], "plaziListed": j["plaziListed"], "plaziProcessed": "yes" if processed else "",
                  "identifiedBy": ";".join(r for r, _ in j["routes"].most_common()), "key": key})
   rows.sort(key=lambda r: (-r["species"], r["key"]))
-  with open(os.path.join(args.out, "journals_2025.tsv"), "w", encoding="utf-8") as f:
+  with open(os.path.join(args.out, "journals_first_pass_2025.tsv"), "w", encoding="utf-8") as f:
     cols = ["journal", "issn", "publications", "species", "inCol", "plaziListed", "plaziProcessed", "identifiedBy", "key"]
     f.write("\t".join(cols) + "\n")
     for r in rows:
