@@ -117,7 +117,9 @@ article, IPNI's publication record for botanical abbreviations, NLM's list for P
 register and Wikidata for titles (an exact title or abbreviation match only). Without ISSN, the title is parsed from
 the citation. Spellings that no rule resolves were reviewed by hand: `data/review/journal_review.tsv` maps each
 variant to its title and type (`journal`, `series`, `monograph`, `drop` for a string that names no journal, `noissn`
-for a title a register matched wrongly).
+for a title a register matched wrongly), and optionally to its ISSNs, the first being the journal's ID, for titles several
+journals share ("Conservation", "Ephemera", "Microbe"). A known title is read from a citation only where it starts after
+punctuation, so "Journal of Insect Diversity" is not taken for "Diversity".
 
 ## Licence
 

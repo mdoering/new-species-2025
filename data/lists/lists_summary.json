@@ -12,12 +12,12 @@
   "TreatmentBank (authority and journal only)": 197,
   "COL; DOI from citation": 28
  },
- "entries": 851,
+ "entries": 859,
  "entries_by_type": {
-  "journal": 819,
+  "journal": 827,
   "monograph": 28,
   "series": 4
  },
- "journals_with_issn": 743,
- "journals_without_issn": 80
+ "journals_with_issn": 738,
+ "journals_without_issn": 93
 }

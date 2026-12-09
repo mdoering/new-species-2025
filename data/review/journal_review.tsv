@@ -1,81 +1,89 @@
-variant	type	title	note
-Acta Paleontologica Polonica	journal	Acta Palaeontologica Polonica	misspelt
-Anais Acad. Brasil. Ci	journal	Anais da Academia Brasileira de Ciências	botanical abbreviation
-Annales Zoologici (Warszawa)	journal	Annales Zoologici	place
-Annales Zoologici Fennicae	journal	Annales Zoologici Fennici	misspelt
-Annals of the Upper Silesian Museum (Entomology)	journal	Annals of the Upper Silesian Museum in Bytom, Entomology	variant
-Annals of the Upper Silesian Museum in Bytom, Entomology	journal	Annals of the Upper Silesian Museum in Bytom, Entomology	keep the place: it names the journal
-Ber. Bayer. Bot. Ges	journal	Berichte der Bayerischen Botanischen Gesellschaft	botanical abbreviation
-Boletin de la Sociedad Entomologia de Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa	misspelt
-Boletin de la Sociedad Entomologica Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa	variant
-Bot. Stud. (Taipei)	journal	Botanical Studies	botanical abbreviation
-Bot. Zhurn. (Moscow & Leningrad)	journal	Botanicheskii Zhurnal	botanical abbreviation
-Brazil. J. Bot	journal	Brazilian Journal of Botany	botanical abbreviation
-Bull. Brit. Iris Soc. Spec. Group, Summer	journal	Bulletin of the British Iris Society Species Group	botanical abbreviation; "Summer" is the issue
-Bull. Soc. Herp. France	journal	Bulletin de la Société Herpétologique de France	abbreviation
-Carnets Geol	journal	Carnets de Géologie	abbreviation
-Checklist of Vascular Plants of East Asia	monograph	Checklist of Vascular Plants of East Asia	book
-Conservation (Basel)	journal	Conservation	PubMed style place
-Curr. Sci. (Belgium)	journal	Current Science (Belgium)	not the Indian Current Science
-Description of a new mythicomyiid species (Diptera: Mythicomyiidae: Glabellulinae) from southern Iran. zoology in the Middle East	journal	Zoology in the Middle East	article title before the journal
-Dipterists Digest Second Series	journal	Dipterists Digest	series of the same journal
-Entomologische Zeitschrift (Schwanfeld)	journal	Entomologische Zeitschrift	place
-Eucalypts W. Austral. Goldfields	monograph	Eucalypts of the Western Australian Goldfields	book, IPNI abbreviation
-Feddes Repertorium. Zeitschrift für Botanische Taxonomie und Geobotanik	journal	Feddes Repertorium	subtitle
-Fl. Afrique Centr., Orobanch	series	Flore d'Afrique Centrale	flora series; Orobanchaceae is the part
-Flora of Iraq	series	Flora of Iraq	flora series
-Flora of Kashmir Himalaya	monograph	Flora of Kashmir Himalaya	book
-Frontiers Pl. Sci. (Lausanne)	journal	Frontiers in Plant Science	botanical abbreviation
-Genes, MDPI	journal	Genes	publisher
-Gondwanan Research	journal	Gondwana Research	misspelt
-Gulinqing Karst Trop. Rain Forest Dynamic Plot	monograph	Gulinqing Karst Tropical Rain Forest Dynamic Plot	book, IPNI abbreviation
-Hort	journal	Horticulturae	"Hort. 11(8)-908": MDPI Horticulturae volume 11 article 908
-Humanity space – International Almanac	journal	Humanity Space. International Almanac	variant
-Indago, Natural Sciences	journal	Indago	section
-Insect Fauna of Korea	series	Insect Fauna of Korea	monograph series of the National Institute of Biological Resources
-Insect Fauna of Korea, Volume 12 Number 34, Weevils VII, Arthropoda: Insecta: Coleoptera: Curculionidae: Scolytinae: Scolytitae. the National Institute of Biological Resources	series	Insect Fauna of Korea	volume of the series
-Int Biodeter Biodegr	journal	International Biodeterioration & Biodegradation	abbreviation
-Int. J. Pl. Biol	journal	International Journal of Plant Biology	botanical abbreviation
-Int. J. Res. Innov. Appl. Sci	journal	International Journal of Research and Innovation in Applied Science	botanical abbreviation
-International Almanac	journal	Humanity Space. International Almanac	variant
-J. Amer. Bamboo Soc	journal	Journal of the American Bamboo Society	botanical abbreviation
-J. Hardy Orchid Soc	journal	Journal of the Hardy Orchid Society	botanical abbreviation
-J. Pl. Sci. Res	journal	Journal of Plant Science Research	botanical abbreviation
-Jahresh. Naturk. Württemberg	journal	Jahreshefte der Gesellschaft für Naturkunde in Württemberg	botanical abbreviation
-Journal of emmerging Technologies and innovative research	journal	Journal of Emerging Technologies and Innovative Research	misspelt
-Journal of Marine Biology Association of the United Kingdom	journal	Journal of the Marine Biological Association of the United Kingdom	misspelt
-Kakteen und Andere Sukkulenten	journal	Kakteen und andere Sukkulenten	capitals
-Kogane, Tokyo	journal	Kogane	place
-Korean J Microbiol	journal	Korean Journal of Microbiology	PubMed style abbreviation
-Le Genre Rubus dans le Valois	monograph	Le Genre Rubus dans le Valois	book
-Liu, G.P., Wang, F., Xiao, G.Q. & Yu, Y.X., Investigation of New Species of Hematophagous Midges in China	monograph	Investigation of New Species of Hematophagous Midges in China	book with chapters; editors dropped
-Monografies de la Socetat d'Història Natural de les Balears	series	Monografies de la Societat d'Història Natural de les Balears	misspelt
-New World Camponotus	monograph	New World Camponotus. Volume 2: Subgenus Myrmaphaenus, Part 1	book, LAP Lambert Academic Publishing
-Notes, synonymie et description d’une nouvelle espèce d’Eupterotidae du genre Murphyana Bouyer	drop		article title; the citation names no journal
-Novosti Sist. Vyssh. Rast	journal	Novosti Sistematiki Vysshikh Rastenii	botanical abbreviation
-Onychium Supplement	journal	Onychium	supplement of the same journal
-Orchids Vietnam Color Graphics	monograph	Orchids of Vietnam Color Graphics	book
-Palaeontographica, Abteilung A-Palaozoologie-Stratigraphie	journal	Palaeontographica Abteilung A	variant
-Palaeontographica, Abteilung A: Palaeozoologie-Stratigraphie	journal	Palaeontographica Abteilung A	variant
-Palaeworld	journal	Palaeoworld	misspelt
-Public Library of Science, ONE	journal	PLOS ONE	publisher spelt out
-Reinwadtia	journal	Reinwardtia	misspelt
-Resimli Türkiye Florası (Illustrated Flora of Turkey)	series	Resimli Türkiye Florası	flora series
-Review of the subfamily Myrmicinae except the genera Temnothorax and Tetramorium	monograph	A monographic review of ants of Greece (Hymenoptera: Formicidae), Vol. 2	book
-Revista Forestal del Peru	journal	Revista Forestal del Perú	accent
-SALAMANDRA - German Journal of Herpetology	journal	Salamandra	subtitle
-Spixiana ‒ Zeitschrift für Zoologie	journal	Spixiana	subtitle
-Studi e Ricerche - Associazione Amici del Museo - Museo Civico "G. Zannato", Montecchio Maggiore (Vicenza)	journal	Studi e Ricerche – Associazione Amici del Museo – Museo Civico G. Zannato	variant
-Studi e Ricerche. Associazione Amici del Museo. Museo Civico “G. Zannato”	journal	Studi e Ricerche – Associazione Amici del Museo – Museo Civico G. Zannato	variant
-Studies and Reports of District Museum Prague–East, Taxonomical Series	journal	Studies and Reports, Taxonomical Series	full name of the same journal
-Systematic Enyomology	journal	Systematic Entomology	misspelt
-Telopea: Journal of Plant Systematics	journal	Telopea	subtitle
-The Journal of the Bombay Natural History Society	journal	Journal of the Bombay Natural History Society	article
-The recent Colloniidae, with a study of the Colloniidae collected by various expeditions of the Muséum national d’Histoire naturelle, Paris, volume II. Harxheim: ConchBooks. 90 pp	monograph	The recent Colloniidae, volume II	book; publisher dropped
-Topolski, J. S. H. Occurrence of featherwing beetles (Coleoptera: Ptiliidae) on polypore fungi (Basidiomycota: Agaricomycetes) from Costa Rica and a new species of Cylindrosella	drop		an article without journal
-Tropical Natural History Supplement	journal	Tropical Natural History	supplement of the same journal
-Venus. Journal of the Malacological Society of Japan	journal	Venus	subtitle
-Zoologicheskii Zhurnal	journal	Zoologicheskii Zhurnal	transliteration
-Zoologichesky Zhurnal	journal	Zoologicheskii Zhurnal	transliteration
-Zoologičeskij žurnal	journal	Zoologicheskii Zhurnal	transliteration
-Zoosystematics Rossica	journal	Zoosystematica Rossica	misspelt
+variant	type	title	issn	note
+Acta Paleontologica Polonica	journal	Acta Palaeontologica Polonica		misspelt
+Anais Acad. Brasil. Ci	journal	Anais da Academia Brasileira de Ciências		botanical abbreviation
+Annales Zoologici (Warszawa)	journal	Annales Zoologici		place
+Annales Zoologici Fennicae	journal	Annales Zoologici Fennici		misspelt
+Annals of the Upper Silesian Museum (Entomology)	journal	Annals of the Upper Silesian Museum in Bytom, Entomology		variant
+Annals of the Upper Silesian Museum in Bytom, Entomology	journal	Annals of the Upper Silesian Museum in Bytom, Entomology		keep the place: it names the journal
+Ber. Bayer. Bot. Ges	journal	Berichte der Bayerischen Botanischen Gesellschaft		botanical abbreviation
+Boletin de la Sociedad Entomologia de Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa		misspelt
+Boletin de la Sociedad Entomologica Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa		variant
+Bot. Mag.	journal	Curtis's Botanical Magazine	1355-4905;1467-8748	Kew's botanical abbreviation; not the Tokyo Botanical Magazine 0006-808X
+Bot. Stud. (Taipei)	journal	Botanical Studies		botanical abbreviation
+Bot. Zhurn. (Moscow & Leningrad)	journal	Botanicheskii Zhurnal		botanical abbreviation
+Brazil. J. Bot	journal	Brazilian Journal of Botany		botanical abbreviation
+Brazilian Journal of Biology	journal	Brazilian Journal of Biology	1519-6984;1678-4375	not in the registers searched; not Journal of Biology
+Bull. Brit. Iris Soc. Spec. Group, Summer	journal	Bulletin of the British Iris Society Species Group		botanical abbreviation; "Summer" is the issue
+Bull. Soc. Herp. France	journal	Bulletin de la Société Herpétologique de France		abbreviation
+Carnets Geol	journal	Carnets de Géologie		abbreviation
+Checklist of Vascular Plants of East Asia	monograph	Checklist of Vascular Plants of East Asia		book
+Conservation (Basel)	journal	Conservation	2673-7159	PubMed style place; MDPI, not Conservation in Practice 1539-6827
+Curr. Sci. (Belgium)	journal	Current Science (Belgium)		not the Indian Current Science
+Description of a new mythicomyiid species (Diptera: Mythicomyiidae: Glabellulinae) from southern Iran. zoology in the Middle East	journal	Zoology in the Middle East		article title before the journal
+Dipterists Digest Second Series	journal	Dipterists Digest		series of the same journal
+Ecology and Diversity	journal	Ecology and Diversity		Higher Education Press; otherwise read as two authors
+Entomologische Zeitschrift (Schwanfeld)	journal	Entomologische Zeitschrift		place
+Ephemera	journal	Ephemera	3077-8549	Opie-benthos, France (ISSN Portal: Ephemera (Guyancourt. En ligne)); not Ephemera: Theory and Politics in Organization 1473-2866
+Eucalypts W. Austral. Goldfields	monograph	Eucalypts of the Western Australian Goldfields		book, IPNI abbreviation
+Feddes Repertorium. Zeitschrift für Botanische Taxonomie und Geobotanik	journal	Feddes Repertorium		subtitle
+Fl. Afrique Centr., Orobanch	series	Flore d'Afrique Centrale		flora series; Orobanchaceae is the part
+Flora of Iraq	series	Flora of Iraq		flora series
+Flora of Kashmir Himalaya	monograph	Flora of Kashmir Himalaya		book
+Frontiers Pl. Sci. (Lausanne)	journal	Frontiers in Plant Science		botanical abbreviation
+Genes, MDPI	journal	Genes		publisher
+Gondwanan Research	journal	Gondwana Research		misspelt
+Gulinqing Karst Trop. Rain Forest Dynamic Plot	monograph	Gulinqing Karst Tropical Rain Forest Dynamic Plot		book, IPNI abbreviation
+Hort	journal	Horticulturae		"Hort. 11(8)-908": MDPI Horticulturae volume 11 article 908
+Humanity space – International Almanac	journal	Humanity Space. International Almanac		variant
+Indago, Natural Sciences	journal	Indago		section
+Insect Fauna of Korea	series	Insect Fauna of Korea		monograph series of the National Institute of Biological Resources
+Insect Fauna of Korea, Volume 12 Number 34, Weevils VII, Arthropoda: Insecta: Coleoptera: Curculionidae: Scolytinae: Scolytitae. the National Institute of Biological Resources	series	Insect Fauna of Korea		volume of the series
+Int Biodeter Biodegr	journal	International Biodeterioration & Biodegradation		abbreviation
+Int. J. Pl. Biol	journal	International Journal of Plant Biology		botanical abbreviation
+Int. J. Res. Innov. Appl. Sci	journal	International Journal of Research and Innovation in Applied Science		botanical abbreviation
+International Almanac	journal	Humanity Space. International Almanac		variant
+J. Amer. Bamboo Soc	journal	Journal of the American Bamboo Society		botanical abbreviation
+J. Hardy Orchid Soc	journal	Journal of the Hardy Orchid Society		botanical abbreviation
+J. Pl. Sci. Res	journal	Journal of Plant Science Research		botanical abbreviation
+Jahresh. Naturk. Württemberg	journal	Jahreshefte der Gesellschaft für Naturkunde in Württemberg		botanical abbreviation
+Journal of emmerging Technologies and innovative research	journal	Journal of Emerging Technologies and Innovative Research		misspelt
+Journal of ichtyology, Springer Nature	journal	Journal of Ichthyology	0032-9452;1555-6425	misspelt, publisher appended
+Journal of Marine Biology Association of the United Kingdom	journal	Journal of the Marine Biological Association of the United Kingdom		misspelt
+Journal of the International Heteropterists’ Society (JIHS)	journal	Journal of the International Heteropterists' Society	3021-1182	abbreviation in parentheses
+Kakteen und Andere Sukkulenten	journal	Kakteen und andere Sukkulenten		capitals
+Kogane, Tokyo	journal	Kogane		place
+Korean J Microbiol	journal	Korean Journal of Microbiology		PubMed style abbreviation
+Le Genre Rubus dans le Valois	monograph	Le Genre Rubus dans le Valois		book
+Liu, G.P., Wang, F., Xiao, G.Q. & Yu, Y.X., Investigation of New Species of Hematophagous Midges in China	monograph	Investigation of New Species of Hematophagous Midges in China		book with chapters; editors dropped
+Microbe	journal	The Microbe	2950-1946	Elsevier, PubMed abbreviation; not ASM's Microbe Magazine 1558-7452, ceased 2016
+Monografies de la Socetat d'Història Natural de les Balears	series	Monografies de la Societat d'Història Natural de les Balears		misspelt
+New World Camponotus	monograph	New World Camponotus. Volume 2: Subgenus Myrmaphaenus, Part 1		book, LAP Lambert Academic Publishing
+Notes, synonymie et description d’une nouvelle espèce d’Eupterotidae du genre Murphyana Bouyer	drop			article title; the citation names no journal
+Novosti Sist. Vyssh. Rast	journal	Novosti Sistematiki Vysshikh Rastenii		botanical abbreviation
+Onychium Supplement	journal	Onychium		supplement of the same journal
+Orchids Vietnam Color Graphics	monograph	Orchids of Vietnam Color Graphics		book
+Palaeontographica, Abteilung A-Palaozoologie-Stratigraphie	journal	Palaeontographica Abteilung A		variant
+Palaeontographica, Abteilung A: Palaeozoologie-Stratigraphie	journal	Palaeontographica Abteilung A		variant
+Palaeworld	journal	Palaeoworld		misspelt
+Public Library of Science, ONE	journal	PLOS ONE		publisher spelt out
+Reinwadtia	journal	Reinwardtia		misspelt
+Resimli Türkiye Florası (Illustrated Flora of Turkey)	series	Resimli Türkiye Florası		flora series
+Review of the subfamily Myrmicinae except the genera Temnothorax and Tetramorium	monograph	A monographic review of ants of Greece (Hymenoptera: Formicidae), Vol. 2		book
+Revista Forestal del Peru	journal	Revista Forestal del Perú		accent
+SALAMANDRA - German Journal of Herpetology	journal	Salamandra		subtitle
+Spixiana ‒ Zeitschrift für Zoologie	journal	Spixiana		subtitle
+Studi e Ricerche - Associazione Amici del Museo - Museo Civico "G. Zannato", Montecchio Maggiore (Vicenza)	journal	Studi e Ricerche – Associazione Amici del Museo – Museo Civico G. Zannato		variant
+Studi e Ricerche. Associazione Amici del Museo. Museo Civico “G. Zannato”	journal	Studi e Ricerche – Associazione Amici del Museo – Museo Civico G. Zannato		variant
+Studies and Reports of District Museum Prague–East, Taxonomical Series	journal	Studies and Reports, Taxonomical Series		full name of the same journal
+Studies in Neotropical Fauna and Environment	journal	Studies on Neotropical Fauna and Environment	0165-0521	misspelt
+Systematic Enyomology	journal	Systematic Entomology		misspelt
+Telopea: Journal of Plant Systematics	journal	Telopea		subtitle
+The Journal of the Bombay Natural History Society	journal	Journal of the Bombay Natural History Society		article
+The recent Colloniidae, with a study of the Colloniidae collected by various expeditions of the Muséum national d’Histoire naturelle, Paris, volume II. Harxheim: ConchBooks. 90 pp	monograph	The recent Colloniidae, volume II		book; publisher dropped
+Topolski, J. S. H. Occurrence of featherwing beetles (Coleoptera: Ptiliidae) on polypore fungi (Basidiomycota: Agaricomycetes) from Costa Rica and a new species of Cylindrosella	drop			an article without journal
+Tropical Natural History Supplement	journal	Tropical Natural History		supplement of the same journal
+Venus. Journal of the Malacological Society of Japan	journal	Venus		subtitle
+Zoologicheskii Zhurnal	journal	Zoologicheskii Zhurnal		transliteration
+Zoologichesky Zhurnal	journal	Zoologicheskii Zhurnal		transliteration
+Zoologičeskij žurnal	journal	Zoologicheskii Zhurnal		transliteration
+Zoosystematics Rossica	journal	Zoosystematica Rossica		misspelt

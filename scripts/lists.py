@@ -19,7 +19,8 @@ Journal of a species' publication, first that applies: Crossref's record of its 
 ISSN; the TreatmentBank article; the citation, read against every known title and abbreviation (Crossref,
 COL, TreatmentBank, IPNI, Garrulus); the citation's own journal segment. Container titles lose a trailing
 volume and pages ("Kogane, Tokyo 28:1-9"). Titles that stay ambiguous were reviewed by hand: the review file maps
-a normalised variant to its type and proper title, which is then resolved like any other title. Standard library.
+a normalised variant to its type and proper title, which is then resolved like any other title, or to the ISSNs it
+names for a title several journals share. Standard library.
 """
 import argparse
 import csv
@@ -169,6 +170,11 @@ def norm_issn(i):
   return i if re.fullmatch(r"\d{4}-\d{3}[\dX]", i) else ""
 
 
+def review_issns(r):
+  """The ISSNs a review row names in its optional issn column, ';'-separated."""
+  return [i for i in (norm_issn(x) for x in (r.get("issn") or "").split(";")) if i]
+
+
 def strip_tail(cit):
   """Drops URLs, DOIs and 'Available at' notes from the end of a citation."""
   c = re.sub(r"\s*(?:\bAvailable (?:at|from)\b|\bURL\b:?|https?://|\bdoi:\s*10\.|\bDOI:?\s*10\.|\b10\.\d{4,9}/)\S*.*$", "",
@@ -271,6 +277,8 @@ def citation_journal(cit, aliases):
     cand = " ".join(words[-n:])
     if re.search(r"(?<![A-Za-z])[a-z]{5,}\.\s", cand):
       break  # across the end of a sentence: "... eight new species. Diversity"
+    if n < len(words) and not re.search(r"[.,;:)\]]$", words[-n - 1]):
+      continue  # a title starts after punctuation, not inside a longer one: "... Fauna and Environment"
     k = norm_title(cand)
     if k in aliases and len(k) >= 4:
       return cand.strip(" .,;:"), "known title in citation", ""
@@ -415,6 +423,13 @@ def main():
     for t in r.get("issnTypes", []):
       if t.get("type") == "print" and norm_issn(t.get("value")):
         preferred[norm_issn(t["value"])] = True
+  # reviewed ISSNs: the first is the journal's ID
+  for r in review.values():
+    ii = review_issns(r)
+    for i in ii[1:]:
+      issns.union(ii[0], i)
+    if ii:
+      preferred[ii[0]] = True
 
   def gid(issn):
     """The journal ID of an ISSN: the print ISSN of its group, else the smallest."""
@@ -521,6 +536,12 @@ def main():
     if rv and rv["type"] != "noissn":
       if rv["type"] == "drop":
         return None
+      ii = review_issns(rv)
+      if ii:
+        # a title several journals share ("Conservation", "Ephemera"): the reviewer names the ISSN
+        j = jid_of_issn(ii[0])
+        all_issns[j] |= set(ii)
+        return j, rv["title"] or t, how + "; reviewed"
       r = resolve_title(rv["title"] or t, how + "; reviewed", rv["type"] or type_, rescue, False)
       if r and r[0] == art_key(rv["title"] or t) and (k in alias or k in nlm or k in ipni_full):
         # the reviewed title is unknown to the registers, the spelling it replaces is not
@@ -577,7 +598,7 @@ def main():
   for k, js in alias.items():
     full_titles[k[:1]].append((k, js.most_common(1)[0][0]))
 
-  known_titles = set(alias) | set(nlm) | set(ipni_full)
+  known_titles = set(alias) | set(nlm) | set(ipni_full) | {k for k, r in review.items() if r["type"] == "journal"}
   species_rows = []
   extra_ids = {u["colID"] for u in union if u["colID"] and (u["origin"] != "COL" or not names[u["colID"]]["referenceCitation"])}
   coldp = coldp_extra(args.coldp_zip, extra_ids)

@@ -62,7 +62,7 @@ X-4C83D4F2	Amphibians in Gaoligong Mountain	journal				3	1	0		citation segment
 0521-4726	Annales Musei historico-naturalis hungarici	journal	0521-4726;2786-1368		Magyar Termeszettudomanyi Muzeum	4	2	0		known title in citation;Crossref	
 0208-9068	Annales Societatis Geologorum Poloniae	journal	0208-9068		Polskie Towarzystwo Geologiczne - Polish Geological Society	1	1	0		Crossref	
 0003-4541	Annales Zoologici	journal	0003-4541;1734-1833		Museum and Institute of Zoology at the Polish Academy of Sciences	74	19	0		Crossref;known title in citation;citation segment	
-0003-455X	Annales Zoologici Fennici	journal	0003-455X		BioOne (Finnish Zoological and Botanical Publishing Board)	12	6	0		citation segment;known title in citation	
+0003-455X	Annales Zoologici Fennici	journal	0003-455X		BioOne (Finnish Zoological and Botanical Publishing Board)	12	6	0		known title in citation;citation segment	
 X-A728A40D	Annali del Museo Civico di Storia Naturale ‘Giacomo Doria’	journal				5	3	0		citation segment	
 0305-7364	Annals of Botany	journal	0305-7364		Oxford University Press	3	3	0		citation segment	
 0097-4463	Annals of the Carnegie Museum	journal	0097-4463			2	2	0		known title in citation	
@@ -70,7 +70,7 @@ X-A728A40D	Annali del Museo Civico di Storia Naturale ‘Giacomo Doria’	journa
 0026-6493	Annals of the Missouri Botanical Garden. St	journal	0026-6493			18	18	0		citation segment	Ann. Missouri Bot. Gard
 3061-0206	Annals of the Natural History Museum Vienna	journal	3061-0206		Pensoft Publishers	4	1	0		citation segment	
 0303-2515	Annals of the South African Museum Annale van die Suid-Afrikaanse Museum	journal	0303-2515		Biodiversity Heritage Library	1	1	0		known title in citation	Annals of the South African Museum
-X-15E5AA08	Annals of the Upper Silesian Museum in Bytom, Entomology	journal				2	2	0		citation segment	
+X-15E5AA08	Annals of the Upper Silesian Museum in Bytom, Entomology	journal				2	2	0		known title in citation	
 2347-565X	Annual Research & Review in Biology	journal	2347-565X		Sciencedomain International	1	1	0		Crossref	
 0954-1020	Antarctic Science	journal	0954-1020;1365-2079		Cambridge University Press (CUP)	2	1	2	yes	Crossref	
 2275-9298	Antenor	journal	2275-9298			33	8	0		known title in citation	
@@ -128,11 +128,9 @@ ISBN 9783725832958	Biodiversity and Conservation of Forests	monograph		978372583
 1594-7629	Biogeographia – The Journal of Integrative Biogeography	journal	1594-7629		eScholarship Publishing, University of California	3	1	0		citation segment	
 0006-3088	Biologia	journal	0006-3088;1336-9563		Springer Science and Business Media LLC	49	23	0		Crossref;citation segment;known title in citation	Biologia (Bratislava), Sect. Bot
 2334-6590	Biologia Serbica	journal	2334-6590			3	3	0		COL container;known title in citation	
-0006-3185	The Biological Bulletin	journal	0006-3185;1939-8697			1	1	0		known title in citation	
-1049-9644	Biological Control	journal	1049-9644		Elsevier BV	1	1	0		known title in citation	
 0024-4066	Biological Journal of the Linnean Society	journal	0024-4066;1095-8312		Oxford University Press (OUP)	1	1	0		Crossref	
 X-8F726201	Biologija Lietuvos mokslu akademija	journal				3	1	0		citation segment	
-2079-7737	Biology	journal	2079-7737		MDPI AG	12	11	0		known title in citation;Crossref	
+2079-7737	Biology	journal	2079-7737		MDPI AG	8	7	0		Crossref;known title in citation	
 1744-957X	Biology Letters	journal	1744-957X		The Royal Society	6	4	0		known title in citation;Crossref;citation segment	
 1179-7649	Bionomina	journal	1179-7649		Magnolia Press	1	1	0		COL container	
 0124-5376	Biota Colombiana	journal	0124-5376;2539-200X		Instituto de Investigacion de Recursos Biologicos Alexander von Humboldt (IAVH)	1	1	1	yes	COL container	
@@ -141,7 +139,7 @@ X-8F726201	Biologija Lietuvos mokslu akademija	journal				3	1	0		citation segmen
 2730-7182	BMC Ecology and Evolution	journal	2730-7182		Springer Science and Business Media LLC	4	3	0		citation segment;Crossref	
 1471-2180	BMC Microbiology	journal	1471-2180		Springer (Biomed Central Ltd.)	9	3	0		citation segment;known title in citation	BMC Microbiol
 0210-8984	Boletín de la Asociación española de Entomología	journal	0210-8984;2792-2456		Asociación Española de Entomología	4	2	0		Crossref;citation segment	Boletín de la Asociación Español de Entomologia
-X-537B167F	Boletín de la Sociedad Entomológica Aragonesa	journal				2	2	0		citation segment	
+X-537B167F	Boletín de la Sociedad Entomológica Aragonesa	journal				2	2	0		known title in citation	
 2393-6940	Boletín de la Sociedad Zoológica del Uruguay	journal	2393-6940		Boletin de la Sociedad Zoologica del Uruguay	1	1	0		Crossref	
 X-7B99FAEE	Boletín del Instituto Oceanográfico de Venezuela	journal				1	1	0		COL container	
 1405-1613	Boletín Nakari	journal	1405-1613			6	6	0		citation segment	Bol. Nakari
@@ -154,7 +152,6 @@ X-7B99FAEE	Boletín del Instituto Oceanográfico de Venezuela	journal				1	1	0		
 1437-4323	Botanica Marina	journal	1437-4323			2	2	2	yes	COL container;TreatmentBank	Botanica Marina (Warsaw, Poland)
 2226-4701	Botanica Pacifica	journal	2226-4701;2410-3713		Botanical Garden - Institute of the Far Eastern Branch of the RAS	1	1	0		Crossref	
 0024-4074	Botanical Journal of the Linnean Society	journal	0024-4074;1095-8339		Oxford University Press	31	30	0		citation segment	Botanical Journal of the Linnean Society. Linnean Society of London
-0006-808X	Botanical Magazine	journal	0006-808X			2	2	0		citation segment	
 1541-8626	Botanical Notes	journal	1541-8626			1	1	0		citation segment	Bot. Notes
 2007-4476	Botanical Sciences	journal	2007-4476			11	9	0		citation segment	Bot. Sci
 1999-3110	Botanical Studies	journal	1817-406X;1999-3110		Springer (Biomed Central Ltd.)	2	2	0		citation segment	
@@ -163,6 +160,7 @@ X-7B99FAEE	Boletín del Instituto Oceanográfico de Venezuela	journal				1	1	0		
 0211-7150	Botánica Macaronésica	journal	0211-7150			1	1	0		citation segment	Bot. Macaronés
 0265-086X	Bradleya	journal	0265-086X		BioOne (British Cactus and Succulent Society)	25	25	0		citation segment	
 1026-3632	Braueria	journal	1026-3632			3	2	0		known title in citation	
+1519-6984	Brazilian Journal of Biology	journal	1519-6984;1678-4375			1	1	0		known title in citation	
 1806-9959	Brazilian Journal of Botany	journal	0100-8404;1806-9959		Springer-Verlag	3	3	0		citation segment	
 0006-9698	Breviora	journal	0006-9698;1938-2979		Museum of Comparative Zoology, Harvard University	1	1	0		Crossref	
 2632-4970	British & Irish Botany	journal	2632-4970			7	7	0		citation segment	Brit. Irish Bot
@@ -183,6 +181,7 @@ X-7EBF995B	Bulletin of the British Iris Society Species Group	journal				4	4	0		
 0007-1595	Bulletin of the British Ornithologists' Club	journal	0007-1595;2513-9894		British Ornithologists' Club	2	2	1	yes	known title in citation	
 X-BE2341EF	Bulletin of the Center for Molluscan Studies (CMS), Institute of Invertebrate Research Hawaii (IIRH)	journal				1	1	0		COL container	
 2235-3992	Bulletin of the Cupressus Conservation Project	journal	2235-3992;2235-400X			2	2	0		citation segment	Bull. Cupressus Conservation Proj
+X-FE926246	Bulletin of the Florida Museum of Natural History	journal				10	1	0		citation segment	
 2245-7070	Bulletin of the Geological Society of Denmark	journal	2245-7070		Geological Society of Denmark	5	5	0		known title in citation;Crossref	
 2189-6720	Bulletin of the Kanagawa Prefectural Museum (Natural Science)	journal	2189-6720			34	2	34	yes	known title in citation;COL container	
 0385-0900	Bulletin of the Mizunami Fossil Museum	journal	0385-0900			15	6	0		COL container;known title in citation	
@@ -191,6 +190,7 @@ X-AC572B9B	Bulletin of the National Museum of Natural Sciences, ser. A	journal		
 1881-9060	Bulletin of the National Museum of Nature and Science, Series B (Botany)	journal	1881-9060			1	1	0		citation segment	Bull. Natl. Mus. Nat. Sci., Tokyo, B
 2434-091X	Bulletin of the National Museum of Nature and Science. Series A, Zoology	journal	2434-091X			1	1	1	yes	TreatmentBank	
 1820-9521	Bulletin of the Natural History Museum	journal	1820-9521;2406-1360		Centre for Evaluation in Education and Science (CEON/CEES)	1	1	0		Crossref	
+X-C2860CD0	Bulletin of the Osaka Museum of Natural History	journal				1	1	0		citation segment	
 2768-0819	Bulletin of the Society of Systematic Biologists	journal	2768-0819		The Ohio State University Libraries	12	2	0		Crossref;known title in citation	
 X-EAAE4708	Bulletin of the Tohoku University Museum	journal				2	2	0		COL container	
 1882-384X	Bulletin of the Toyama Science Museum	journal	1882-384X			2	2	0		known title in citation	
@@ -224,7 +224,9 @@ X-86F9AD28	Catharsius La Revue	journal				13	4	0		COL container;citation segment
 1376-5035	Cetoniimania	journal	1376-5035			8	6	0		COL container	
 0069-2379	Ceylon Journal of Science (Biological Sciences)	journal	0069-2379		Sri Lanka Journals Online	2	1	0		COL container	Ceylon Journal of Science
 X-25EC2B0E	Checklist of Vascular Plants of East Asia	monograph				2	2	0		citation segment	
+X-2FED4DD3	China Tropical Medicine	journal				4	2	0		citation segment	
 X-805E2F67	Chinese Frontier Health Quarantine	journal				3	1	0		citation segment	
+X-38FB5809	Chinese Journal of Biological Control	journal				1	1	0		citation segment	
 0172-1941	CHIRONOMUS Journal of Chironomidae Research	journal	0172-1941;2387-5372		Norwegian University of Science and Technology (NTNU) Library	5	3	4	yes	Crossref;known title in citation;citation segment	Chironomus
 1390-1516	Cinchonia	journal	1390-1516			1	1	0		citation segment	
 0748-3007	Cladistics	journal	0748-3007;1096-0031		Wiley	12	5	0		Crossref;citation segment;known title in citation	
@@ -236,7 +238,7 @@ X-7C0172AC	The Coleopterists Society Monographs, Patricia Vaurie Series	journal	
 2399-3642	Communications Biology	journal	2399-3642		Springer Science and Business Media LLC	1	1	0		Crossref	
 1777-571X	Comptes Rendus Palevol	journal	1777-571X		Museum National D'Histoire Naturelle	3	3	3	yes	Crossref	
 1869-5302	Conchylia	journal	1869-5302			35	17	0		COL container	
-1539-6827	Conservation	journal	1539-6827			4	4	0		citation segment	
+2673-7159	Conservation	journal	2673-7159			4	4	0		citation segment	
 0278-4343	Continental Shelf Research	journal	0278-4343		Elsevier BV	3	1	0		Crossref	
 0005-805X	Contributions to Entomology	journal	0005-805X;2511-6428		Pensoft Publishers	17	10	16	yes	Crossref;citation segment	
 1383-4517	Contributions to Zoology	journal	1383-4517;1875-9866		Walter de Gruyter GmbH	12	5	11	yes	Crossref	
@@ -253,19 +255,21 @@ X-7C0172AC	The Coleopterists Society Monographs, Patricia Vaurie Series	journal	
 0343-8651	Current Microbiology	journal	0343-8651		Springer-Verlag	100	87	0		known title in citation;citation segment	Curr Microbiol
 2666-5174	Current Research in Microbial Sciences	journal	2666-5174		Elsevier	27	3	0		citation segment;known title in citation	Curr Res Microb Sci
 2795-8639	Current Science (Belgium)	journal	2795-8639			1	1	0		citation segment	
+1355-4905	Curtis's Botanical Magazine	journal	1355-4905;1467-8748			2	2	0		citation segment	
 2101-0315	Cybium	journal	2101-0315			1	1	0	yes	known title in citation	
 0866-787X	Dalat University Journal of Science	journal	0866-787X			2	2	0		citation segment	Dalat Univ. J. Sci
 0011-6793	Darwiniana nueva serie	journal	0011-6793		Instituto de Botanica Darwinion (IBODA)	8	8	0		citation segment	Darwiniana
 0967-0637	Deep Sea Research Part I: Oceanographic Research Papers	journal	0967-0637		Elsevier BV	5	3	0		Crossref	
 0967-0645	Deep Sea Research Part II Topical Studies in Oceanography	journal	0967-0645		Elsevier	1	1	0		known title in citation	
 1435-1951	Deutsche Entomologische Zeitschrift	journal	1435-1951;1860-1324		Pensoft Publishers	74	24	74	yes	Crossref	
-0953-7260	Dipterists Digest	journal	0953-7260			5	5	0		citation segment	
-1424-2818	Diversity	journal	1424-2818		MDPI AG	81	27	0		known title in citation;Crossref;citation segment	
+0953-7260	Dipterists Digest	journal	0953-7260			5	5	0		citation segment;known title in citation	
+1424-2818	Diversity	journal	1424-2818		MDPI AG	44	25	0		Crossref;citation segment;known title in citation	
 X-4A07503A	The Diversity of Small Worlds	journal				1	1	0		COL container	
 0417-9927	Doriana	journal	0417-9927			2	2	0		known title in citation	
 X-55F753D6	Dortmunder Beiträge zur Landeskunde, Naturwissenschaftliche Mitteilungen	journal				2	1	0		citation segment	
 1405-4094	Dugesiana	journal	1405-4094;2007-9133		Universidad de Guadalajara	9	6	0		Crossref;known title in citation;citation segment	
 2337-0173	Ecologica Montenegrina	journal	2336-9744;2337-0173		Institute for Biodiversity and Ecology	237	70	215	yes	Crossref;known title in citation	
+X-0EACF7E1	Ecology and Diversity	journal				5	1	0		known title in citation	
 2045-7758	Ecology and Evolution	journal	2045-7758		Wiley	28	23	0		citation segment;known title in citation;Crossref;COL container	
 2957-4471	Ecology Journal	journal	2957-4471;2957-448X		Ecological Society of Bangladesh	1	1	0		Crossref	
 1225-7281	Economic and Environmental Geology	journal	1225-7281		The Korean Society of Economic and Environmental Geology	1	1	0		known title in citation	
@@ -284,19 +288,18 @@ X-6957C658	Entomo-satsphingia	journal				5	1	0		COL container
 0367-1445	Entomologicheskoe Obozrenie	journal	0367-1445			2	1	0		citation segment	
 0013-8835	Entomologische Blätter und Coleoptera	journal	0013-8835			16	3	0		known title in citation	
 0232-5535	Entomologische Nachrichten und Berichte	journal	0232-5535			10	4	0		known title in citation	
-0013-8843	Entomologische Zeitschrift	journal	0013-8843			6	3	0		known title in citation;COL container;citation segment	
+0013-8843	Entomologische Zeitschrift	journal	0013-8843			6	3	0		known title in citation;COL container	
 0013-886X	Entomologisk tidskrift / Entomologiska föreningen i Stockholm	journal	0013-886X		Biodiversity Heritage Library	6	2	0		citation segment	Entomologisk Tidskrift
 0013-8908	The Entomologist s monthly magazine	journal	0013-8908		Entomologist's Monthly Magazine Ltd.	9	8	0		known title in citation	
 0377-9335	ENTOMON	journal	0377-9335		Association for Advancement of Entomology	6	6	0		known title in citation;Crossref	
 1000-7482	Entomotaxonomia	journal	1000-7482			35	21	0		known title in citation;citation segment;COL container	
-0013-9157	Environment	journal	0013-9157			1	1	0		known title in citation	
 0160-4120	Environment International	journal	0160-4120;1873-6750			2	1	0		known title in citation	
 0378-1909	Environmental Biology of Fishes	journal	0378-1909;1573-5133		Springer Science and Business Media LLC	1	1	1	yes	Crossref	
 1226-9999	Environmental Biology Research	journal	1226-9999;2287-7851		Korean Society of Environmental Biology	8	3	0		Crossref	
 1462-2912	Environmental Microbiology	journal	1462-2912		Wiley (Blackwell Publishing)	1	1	0		known title in citation	Environ Microbiol
 1758-2229	Environmental Microbiology Reports	journal	1758-2229		Wiley	1	1	0		citation segment	
 2524-6372	Environmental Microbiome	journal	2524-6372		BioMed Central	1	1	0		citation segment	
-1473-2866	Ephemera	journal	1473-2866			9	8	0		known title in citation	
+3077-8549	Ephemera	journal	3077-8549			9	8	0		known title in citation	
 X-A260FB25	Erforschung Biologischer Ressourcen der Mongolei	journal				7	1	0		citation segment	
 X-EC40E8FD	Eucalypts of the Western Australian Goldfields	monograph				3	3	0		citation segment	
 1746-5397	Euphorbia World. Journal of the International Euphorbia Society	journal	1746-5397			6	6	0		citation segment	Euphorbia World
@@ -346,14 +349,15 @@ X-04CD3478	Folia Conchyliologica	journal				28	7	0		COL container;citation segme
 2296-7745	Frontiers in Marine Science	journal	2296-7745		Frontiers Media SA	8	5	0		citation segment;Crossref;known title in citation	Front Mar Sci
 1664-302X	Frontiers in Microbiology	journal	1664-302X		Frontiers Media SA	33	22	0		citation segment;known title in citation	Front Microbiol
 1664-462X	Frontiers in Plant Science	journal	1664-462X		Frontiers Media SA	3	2	0		citation segment	
-1878-6146	Fungal Biology	journal	1878-6146		Elsevier BV	5	5	0		citation segment;known title in citation	
+1878-6146	Fungal Biology	journal	1878-6146		Elsevier BV	4	4	0		citation segment	
 2589-3823	Fungal Systematics and Evolution	journal	2589-3823;2589-3831		Westerdijk Fungal Biodiversity Institute	9	6	0		citation segment;Crossref	
 2660-6534	Fungi Iberici	journal	2660-6534		Sociedad(e) Iberica de Micologia	1	1	0		citation segment	Fungi
 0015-542X	Földtani Közlöny	journal	0015-542X;2559-902X		Foldtani Kozlony	4	1	0		Crossref	
 2160-1836	G3 Genes Genomes Genetics	journal	2160-1836		Oxford University Press	5	1	0		citation segment	
 0374-7859	Gardens' Bulletin	journal	0374-7859		Singapore Botanic Gardens	18	18	0		citation segment	Gard. Bull. Singapore
 0717-6538	Gayana (Concepción)	journal	0717-6538		SciELO Agencia Nacional de Investigación y Desarrollo (ANID)	1	1	0		citation segment	Gayana
-2073-4425	Genes	journal	2073-4425		MDPI AG	1	1	0		citation segment	
+X-59C08583	Gazelle The Palestinian Biological Bulletin	journal				1	1	0		citation segment	
+2073-4425	Genes	journal	2073-4425		MDPI AG	1	1	0		known title in citation	
 0925-9864	Genetic Resources and Crop Evolution	journal	0925-9864		Springer Science+Business Media	1	1	0		citation segment	Gen. Res. Crop Evol
 X-75064536	Le Genre Rubus dans le Valois	monograph				3	2	0		citation segment	
 0016-6995	Geobios	journal	0016-6995		Elsevier BV	10	4	0		citation segment;known title in citation;Crossref	
@@ -387,9 +391,10 @@ X-72AD8AA1	Historica Naturalis Bulgarica	journal				1	1	0		citation segment
 0891-2963	Historical Biology	journal	0891-2963;1029-2381		Informa UK Limited	33	22	0		Crossref;known title in citation;citation segment	
 2079-178X	Hong Kong entomological bulletin	journal	2079-178X			9	1	0		known title in citation	
 2311-7524	Horticulturae	journal	2311-7524		MDPI AG	4	4	0		citation segment	
-X-576237FC	Humanity Space. International Almanac	journal				5	4	0		citation segment	
+X-576237FC	Humanity Space. International Almanac	journal				5	4	0		known title in citation;citation segment	
 0018-8158	Hydrobiologia	journal	0018-8158		Springer-Verlag	1	1	0		citation segment	
 0212-3010	Iberus	journal	0212-3010			7	7	0		COL container	
+X-1C72B1B3	IBIS International Journal of Avian Science	journal				1	1	0		citation segment	
 1042-0940	Ichnos	journal	1042-0940		Informa UK (Taylor & Francis)	3	3	0		citation segment;known title in citation	
 1341-8998	Ichthyological Research	journal	1341-8998;1616-3915		Springer Science and Business Media LLC	16	15	0		known title in citation;Crossref;citation segment	
 2766-1512	Ichthyology & Herpetology	journal	2766-1512;2766-1520		American Society of Ichthyologists and Herpetologists (ASIH)	19	15	3	yes	known title in citation;Crossref	
@@ -453,24 +458,25 @@ X-64E26DF8	Investigation of New Species of Hematophagous Midges in China	monogra
 2756-2581	Journal of Asian Ornithology	journal	2756-2581			1	1	0		known title in citation	
 0021-9193	Journal of Bacteriology	journal	0021-9193;1098-5530			1	1	0		citation segment	
 2457-0761	Journal of Biodiversity and Conservation	journal	2457-0761			15	12	0		citation segment	J. Biodivers. Conservation
-1478-5854	Journal of Biology	journal	1475-4924;1478-5854			1	1	0		known title in citation	
 0373-6687	Journal of Bryology	journal	0373-6687		Taylor & Francis	6	6	0		COL container	
 2755-3531	Journal of Conchology	journal	2755-3531		Conchological Society of Great Britain & Ireland	18	7	0		Crossref;citation segment	
 0278-0372	Journal of Crustacean Biology	journal	0278-0372;1937-240X		Oxford University Press (OUP)	22	15	0		Crossref;citation segment;known title in citation	
 0250-9768	JOURNAL OF ECONOMIC AND TAXONOMIC BOTANY	journal	0250-9768		Scientific Publishers (India)	2	2	0		citation segment	
-2349-5162	Journal of Emerging Technologies and Innovative Research	journal	2349-5162		IJ Research Organization	1	1	0		citation segment	
+2349-5162	Journal of Emerging Technologies and Innovative Research	journal	2349-5162		IJ Research Organization	1	1	0		known title in citation	
 2320-7078	Journal of Entomology and Zoology Studies	journal	2320-7078		AkiNik Publications	6	3	0		known title in citation	
 1066-5234	Journal of Eukaryotic Microbiology	journal	1066-5234;1550-7408		Wiley	4	3	0		citation segment;Crossref;known title in citation	
 0022-1112	Journal of Fish Biology	journal	0022-1112;1095-8649		Wiley	20	17	4	yes	Crossref;known title in citation;citation segment	
 1000-0615	JOURNAL OF FISHERIES OF CHINA	journal	1000-0615		China Science Publishing & Media Ltd.	2	1	0		COL container	
 0096-1191	Journal of Foraminiferal Research	journal	0096-1191;1943-264X		Cushman Foundation for Foraminiferal Research	5	4	0		Crossref	
+X-A9A2891A	Journal of Fungal Biology	journal				1	1	0		citation segment	
 0022-1260	The Journal of General and Applied Microbiology	journal	0022-1260;1349-8037			4	4	0		known title in citation;citation segment	
 0022-149X	Journal of Helminthology	journal	0022-149X;1475-2697		Cambridge University Press (CUP)	30	23	0		Crossref;known title in citation	
-0022-1511	Journal of Herpetology	journal	0022-1511;1937-2418			6	6	0		known title in citation	
 1070-9428	Journal of Hymenoptera Research	journal	1070-9428;1314-2607		Pensoft Publishers	51	26	49	yes	Crossref;citation segment	
 1698-6180	Journal of Iberian Geology	journal	1698-6180;1886-7995		Springer Science and Business Media LLC	2	2	0		known title in citation;Crossref	
+0032-9452	Journal of Ichthyology	journal	0032-9452;1555-6425			1	1	0		known title in citation	
 2538-1318	Journal of Insect Biodiversity	journal	2147-7612;2538-1318		Magnolia Press	58	39	0		known title in citation;citation segment;Crossref	
 1011-9035	Journal of Insect Biodiversity and Systematics	journal	1011-9035		Apex Publishing	13	9	5	yes	known title in citation;Crossref	
+X-AA9CB32E	Journal of Insect Diversity	journal				32	1	0		citation segment	
 1536-2442	Journal of Insect Science	journal	1536-2442		Oxford University Press (OUP)	2	1	0		Crossref	
 0022-2011	Journal of Invertebrate Pathology	journal	0022-2011		Elsevier BV	2	2	0		known title in citation;Crossref	
 0022-2062	Journal of Japanese Botany	journal	0022-2062			15	15	0		citation segment	
@@ -481,13 +487,13 @@ X-64E26DF8	Investigation of New Species of Hematophagous Midges in China	monogra
 2325-4467	Journal of Melittology	journal	2325-4467		The University of Kansas	4	2	4	yes	known title in citation	
 1225-8873	Journal of Microbiology (Seoul, Korea)	journal	1225-8873;1976-3794			38	31	0		known title in citation;citation segment	
 0260-1230	Journal of Molluscan Studies	journal	0260-1230;1464-3766		Oxford University Press (OUP)	8	2	0		Crossref;COL container	
-0022-2933	Journal of Natural History	journal	0022-2933;1464-5262		Informa UK Limited	119	70	105	yes	Crossref;known title in citation;citation segment;TreatmentBank	
-2640-396X	Journal of Nematology	journal	2640-396X		Walter de Gruyter GmbH	8	8	0		known title in citation;Crossref	
+0022-2933	Journal of Natural History	journal	0022-2933;1464-5262		Informa UK Limited	119	70	105	yes	Crossref;TreatmentBank;citation segment;known title in citation	
+2640-396X	Journal of Nematology	journal	2640-396X		Walter de Gruyter GmbH	7	7	0		known title in citation;Crossref	
 2096-5508	Journal of Oceanology and Limnology	journal	2096-5508;2523-3521		Springer Science and Business Media LLC	4	2	0		Crossref	
 1082-6467	Journal of Orthoptera Research	journal	1082-6467;1937-2426		Pensoft Publishers	13	7	8	yes	Crossref	
 2095-3836	Journal of Palaeogeography	journal	2095-3836		Elsevier BV	4	1	0		Crossref	
 2979-0867	Journal of Palaeosciences	journal	2979-0867		SAGE Publications	1	1	0		citation segment	
-0022-3360	Journal of Paleontology	journal	0022-3360;1937-2337		Cambridge University Press (CUP)	122	63	0		known title in citation;Crossref;citation segment	
+0022-3360	Journal of Paleontology	journal	0022-3360;1937-2337		Cambridge University Press (CUP)	121	62	0		known title in citation;Crossref;citation segment	
 0022-3395	Journal of Parasitology	journal	0022-3395;1937-2345		American Society of Parasitologists	40	19	0		Crossref;known title in citation;citation segment	
 2090-0023	Journal of Parasitology Research	journal	2090-0023;2090-0031			2	1	0		known title in citation	
 0970-2539	Journal of Plant Science Research	journal	0970-2539		Prints Publications Pvt Ltd	1	1	0		citation segment	
@@ -506,14 +512,15 @@ X-2911CFF9	Journal of Protistology	journal				1	1	0		citation segment
 2651-3579	Journal of the Entomological Research Society	journal	2651-3579		Gazi Entomological Research Society	2	2	0		known title in citation;COL container	
 0255-6014	Journal of the Experimental Forest of National Taiwan University	journal	0255-6014			1	1	0		COL container	
 X-5D2E69D6	Journal of the Hardy Orchid Society	journal				1	1	0		citation segment	
-3021-1182	Journal of the International Heteropterists' Society	journal	3021-1182		Magnolia Press	18	8	0		known title in citation;Crossref	(JIHS)
-X-00A2711D	Journal of the International Heteropterists’ Society (JIHS)	journal				3	1	0		citation segment	
+3021-1182	Journal of the International Heteropterists' Society	journal	3021-1182		Magnolia Press	21	9	0		known title in citation;Crossref;citation segment	
 0024-0966	The Journal of the Lepidopterists' Society	journal	0024-0966		Lepidopterists' Society	2	2	1	yes	Crossref	
-0025-3154	Journal of the Marine Biological Association of the United Kingdom	journal	0025-3154;1469-7769		Cambridge University Press (CUP)	18	11	0		Crossref;citation segment;known title in citation	
+0025-3154	Journal of the Marine Biological Association of the United Kingdom	journal	0025-3154;1469-7769		Cambridge University Press (CUP)	18	11	0		Crossref;known title in citation;citation segment	
 1937-7835	Journal of the Ocean Science Foundation	journal	1937-7835			8	7	0		known title in citation;COL container;citation segment	
 0552-9360	Journal of the Palaeontological Society of India	journal	0552-9360		SAGE Publications	1	1	0		citation segment	
 2279-882X	Journal of the Siena Academy of Sciences	journal	2279-882X		PAGEPress Publications	1	1	0		citation segment	
 0974-7893	Journal of Threatened Taxa	journal	0974-7893;0974-7907		Wildlife Information Liaison Development Society	5	4	0		known title in citation;citation segment	J. Threat. Taxa
+X-E574AF17	Journal of Tropical Biology	journal				2	2	0		citation segment	
+X-C92DD2BE	Journal of Vertebrate Biology	journal				2	2	0		citation segment	
 0272-4634	Journal of Vertebrate Paleontology	journal	0272-4634		Taylor & Francis	42	29	0		known title in citation;citation segment	
 0947-5745	Journal of Zoological Systematics and Evolutionary Research	journal	0947-5745;1439-0469		Wiley	17	7	0		Crossref;citation segment;known title in citation	
 0022-7846	Kakteen und andere Sukkulenten	journal	0022-7846			3	3	0		citation segment	
@@ -530,6 +537,7 @@ X-0143F314	Kleiner beitrag zur gattung Stauropides Hampson, 1908, und deren verb
 1409-3871	Lankesteriana	journal	1409-3871			5	5	0		citation segment	
 X-C4B03E63	Lavori-Società Veneziana di Scienze Naturali	journal				9	1	0		COL container;citation segment	
 X-B83F0D47	Lepidoptera Novae	journal				5	1	0		citation segment	
+X-F6A0DD36	Lepidoptera Science	journal				1	1	0		citation segment	
 2732-3854	Lepidopterologica Hungarica	journal	2732-3854		Lepidopterologica Hungarica	3	2	0		known title in citation	
 0024-2829	The Lichenologist	journal	0024-2829		Cambridge University Press	2	2	0		citation segment	
 2075-1729	Life (Basel, Switzerland)	journal	2075-1729			2	2	0		citation segment;known title in citation	
@@ -551,7 +559,6 @@ ISBN 9783031925122	Marine and brackish bryozoans from the Southern Bight of the 
 0377-8398	Marine Micropaleontology	journal	0377-8398		Elsevier BV	2	2	0		Crossref	
 2150-7511	mBio	journal	2150-7511			1	1	0		citation segment	
 0269-283X	Medical and Veterinary Entomology	journal	0269-283X;1365-2915		Wiley	2	1	0		Crossref	
-0025-7974	Medicine	journal	0025-7974;1536-5964			4	2	0		known title in citation	
 2603-9109	Mediterranean Botany	journal	2603-9109		Universidad Complutense de Madrid (Publisher)	1	1	0		citation segment	Medit. Bot
 1108-393X	Mediterranean Marine Science	journal	1108-393X;1791-6763		National Documentation Centre (EKT)	1	1	0		Crossref	
 2703-3082	Megataxa	journal	2703-3082;2703-3090		Magnolia Press	264	13	182	yes	Crossref;citation segment;known title in citation	
@@ -560,7 +567,7 @@ ISBN 9783031925122	Marine and brackish bryozoans from the Southern Bight of the 
 3021-1867	Mesozoic	journal	3021-1867		Magnolia Press (New Zealand)	3	3	0		citation segment;known title in citation	
 2307-5031	Metamorphosis	journal	2307-5031		African Journals Online (AJOL)	23	8	4	yes	Crossref;known title in citation;citation segment	
 X-A4741128	Micol. Marche	journal				2	2	0		citation segment	
-1558-7452	Microbe Magazine	journal	1558-7452		American Society for Microbiology	2	2	0		citation segment;known title in citation	Microbe
+2950-1946	The Microbe	journal	2950-1946			2	2	0		citation segment;known title in citation	
 0095-3628	Microbial Ecology	journal	0095-3628		Springer-Verlag	1	1	0		known title in citation	Microb Ecol
 2057-5858	Microbial Genomics	journal	2057-5858		Microbiology Society	2	1	0		known title in citation	Microb Genom
 0882-4010	Microbial Pathogenesis	journal	0882-4010		Elsevier BV	2	1	0		Crossref	
@@ -591,8 +598,7 @@ X-0CB5B144	Nachrichtenblatt der Ersten Vorarlberger Malakologischen Gesellschaft
 X-61C6BDDB	National Academy Science Letters	journal				1	1	0		citation segment	
 2095-5138	National Science Review	journal	2053-714X;2095-5138		Oxford University Press (OUP)	1	1	0		Crossref	
 1587-1908	Natura Somogyiensis	journal	1587-1908;2062-9990		Natura Somogyiensis	6	6	0		known title in citation;Crossref	
-0028-0712	Natural History	journal	0028-0712			11	2	0		known title in citation	
-0028-0836	Nature	journal	0028-0836;1476-4687		Springer Science and Business Media LLC	7	6	0	yes	known title in citation;Crossref;citation segment	
+0028-0836	Nature	journal	0028-0836;1476-4687		Springer Science and Business Media LLC	6	5	0	yes	Crossref;known title in citation;citation segment	
 2041-1723	Nature Communicatio	journal	2041-1723		Springer Science and Business Media LLC	24	4	0		known title in citation;Crossref;citation segment	Nat Commun
 2358-2936	Nauplius	journal	2358-2936		FapUNIFESP (SciELO)	3	2	3	yes	Crossref	
 0028-1344	The Nautilus	journal	0028-1344		Biodiversity Heritage Library	7	3	0		COL container	
@@ -649,7 +655,7 @@ X-4E06F50C	Orchids of Vietnam Color Graphics	monograph				6	6	0		citation segmen
 X-E93F4E75	Palaeontologia Sinica. Series B	journal				1	1	0		COL container	
 0031-0239	Palaeontology	journal	0031-0239		Wiley	5	4	0		known title in citation	
 1377-4654	Palaeontos	journal	1377-4654			16	1	0		COL container	
-1871-174X	Palaeoworld	journal	1871-174X		Elsevier BV	25	19	0		Crossref;citation segment;known title in citation	
+1871-174X	Palaeoworld	journal	1871-174X		Elsevier BV	25	19	0		Crossref;known title in citation;citation segment	
 2373-8189	PaleoBios	journal	2373-8189		California Digital Library (CDL)	7	2	2	yes	Crossref;COL container	
 0031-0301	Paleontological Journal	journal	0031-0301;1555-6174		Pleiades Publishing Ltd	5	5	0		Crossref	
 1342-8144	Paleontological Research	journal	1342-8144;1880-0068		The Paleontological Society of Japan	12	10	0		known title in citation;Crossref;citation segment	
@@ -745,12 +751,13 @@ X-1EBC45D8	Revue de Faunistique, Taxonomie et Systématique morphologique et mol
 X-F0148827	Russian Journal of Acarology	journal				2	1	0		citation segment	
 1026-2296	Russian Journal of Herpetology	journal	1026-2296		Folium Publishing House	3	2	0		COL container;known title in citation	
 1063-0740	Russian Journal of Marine Biology	journal	1063-0740;1608-3377		Pleiades Publishing Ltd	3	2	0		COL container;Crossref	
+X-19EE0AB5	Russian Journal of Nematology	journal				1	1	0		citation segment	
 1560-0912	Russian Journal of Zoology	journal	1560-0912			2	1	0		known title in citation	
 0136-0027	Ruthenica, Russian Malacological Journal	journal	0136-0027;2307-7336		A.N.Severtsov Institute of Ecology and Evolution RAS - IEE RAS	8	7	0	yes	Crossref	
-0036-3375	Salamandra	journal	0036-3375			4	3	0		citation segment;COL container	
+0036-3375	Salamandra	journal	0036-3375			10	9	0		known title in citation;citation segment;COL container	
 0128-5939	Sandakania	journal	0128-5939			14	14	0		citation segment	
 X-F3942439	Saturnafrica	journal				2	1	0		COL container	
-0036-8075	Science	journal	0036-8075;1095-9203		American Association for the Advancement of Science (AAAS)	43	5	0	yes	Crossref;known title in citation;citation segment	
+0036-8075	Science	journal	0036-8075;1095-9203		American Association for the Advancement of Science (AAAS)	41	3	0	yes	Crossref;known title in citation;citation segment	
 2375-2548	Science Advances	journal	2375-2548		American Association for the Advancement of Science (AAAS)	1	1	0		citation segment	
 2799-189X	Science and Engineering Journal	journal	2799-189X			1	1	0		citation segment	
 2095-9273	Science Bulletin	journal	2095-9273		Elsevier	1	1	0		citation segment	
@@ -777,17 +784,18 @@ X-F4BA7515	Soothsayer, Journal of Mantodea Research	journal				6	2	0		citation s
 2960-4087	STAPFIA	journal	2960-4087		De Gruyter Poland Sp. z o.o.	1	1	0		citation segment	
 X-A14C68FC	Studi e Ricerche – Associazione Amici del Museo – Museo Civico G. Zannato	journal				2	2	0		COL container	
 1803-1544	Studies and Reports, Taxonomical Series	journal	1803-1544			50	17	0		known title in citation;citation segment;COL container	
-0165-0521	Studies on Neotropical Fauna and Environment	journal	0165-0521;1744-5140		Informa UK Limited	2	2	0		known title in citation;Crossref	
+0165-0521	Studies on Neotropical Fauna and Environment	journal	0165-0521;1744-5140		Informa UK Limited	3	3	0		known title in citation;Crossref	
 1978-9807	Suara Serangga Papua	journal	1978-9807			2	1	0		known title in citation	
 1768-1448	Subterranean Biology	journal	1314-2615;1768-1448		Pensoft Publishers	23	12	23	yes	Crossref	
 1664-2376	Swiss Journal of Palaeontology	journal	1664-2376;1664-2384		Pensoft Publishers	24	19	18	yes	Crossref;citation segment;known title in citation	
+X-2015C768	Swiss Journal of Paleontology	journal				1	1	0		citation segment	
 0082-0598	Sydowia	journal	0082-0598			1	1	0		known title in citation	
 X-08B02235	Synopsis, classification and revision of molluscan turri-form conoidean fauna of the Hawaiian Islands, with the description of 89 new species and four new genera	monograph				89	1	0		citation, monograph	
 1362-1971	Systematic and Applied Acarology	journal	1362-1971;2056-6069		Systematic and Applied Acarology Society	9	7	0		known title in citation;citation segment;Crossref	
 0723-2020	Systematic and Applied Microbiology	journal	0723-2020		Elsevier	84	47	0		known title in citation;citation segment	Syst Appl Microbiol
 0363-6445	Systematic Botany	journal	0363-6445;1548-2324		American Society of Plant Taxonomists	13	13	2	yes	citation segment;COL container	
 0737-8211	Systematic Botany Monographs	journal	0737-8211		JSTOR	7	1	0		COL container	
-0307-6970	Systematic Entomology	journal	0307-6970;1365-3113		Wiley	12	6	0		Crossref;known title in citation;citation segment	
+0307-6970	Systematic Entomology	journal	0307-6970;1365-3113		Wiley	12	6	0		Crossref;known title in citation	
 0165-5752	Systematic Parasitology	journal	0165-5752;1573-5192		Springer Science and Business Media LLC	25	21	0		Crossref;known title in citation;citation segment	
 X-9CF8D274	Systematic study of the World Hylicinae (Hemiptera: Cicadellidae)	monograph				9	1	0		citation, monograph	
 1477-2000	Systematics and Biodiversity	journal	1477-2000;1478-0933		Informa UK Limited	34	16	0		Crossref;known title in citation	
@@ -809,7 +817,7 @@ X-9294B07A	Tombo	journal				1	1	0		citation segment
 0301-9187	Travaux de l`Institut de Spéologie "Émile Racovitza"	journal	0301-9187;2067-9033		Editura Academiei Române	2	1	0		Crossref	
 2521-9855	Tropical Biomedicine	journal	2521-9855		Malaysian Society of Parasitology and Tropical Medicine	1	1	0		known title in citation	
 1941-7659	Tropical Lepidoptera Research	journal	1941-7659			5	3	0		known title in citation	
-1513-9700	Tropical Natural History	journal	1513-9700;2586-9892		Office of Academic Resources, Chulalongkorn University	34	30	0		citation segment;Crossref;known title in citation	Trop. Nat. Hist. Suppl | Trop. Nat. Hist., Suppl
+1513-9700	Tropical Natural History	journal	1513-9700;2586-9892		Office of Academic Resources, Chulalongkorn University	34	30	0		known title in citation;Crossref;citation segment	Trop. Nat. Hist. Suppl | Trop. Nat. Hist., Suppl
 0394-6975	Tropical Zoology	journal	0394-6975;1970-9528		PAGEPress Publications	5	2	3	yes	Crossref	
 1560-7259	Turczaninowia	journal	1560-7259		Altay State University	10	10	0		citation segment	
 1300-008X	Turkish Journal of Botany	journal	1300-008X		Scientific and Technological Research Council of Turkey (TUBITAK)	4	4	0		citation segment	Turk. J. Bot
