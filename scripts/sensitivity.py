@@ -10,9 +10,13 @@ Variants:
   accepted_only         the skill with --accepted-only
   with_infraspecific    the skill with --rank species,infraspecific
   canonical_dedup       the headline names counted once per scientific name, ignoring authorship spelling
+  variant_dedup         ... and once per genus, epithet stem (Latin ending) and first author, ignoring subgenus:
+                        "Oligobregma weddelliense" and "weddelliensis", "Simulium (Nevermannia) kiliyurense" and
+                        "Simulium kiliyurense", spelling variants a source keeps as synonyms
+  extant_only           the headline without the names COL flags extinct (fossils; many fossils carry no flag)
   plus_recombined       the headline plus species of 2025 that COL only has in a later combination: bracketed
                         authorship with the year 2025, whose original combination is not among the counted names
-                        (same epithet stem and a shared author). The skill drops these by design.
+                        (same epithet stem, a shared author and the same family). The skill drops these by design.
 Writes sensitivity.tsv and recombined_2025.tsv (the names behind plus_recombined). Standard library only.
 """
 import argparse
@@ -38,6 +42,13 @@ def surnames(a):
   return {w.lower() for w in re.findall(r"[^\W\d_][^\s.]{2,}", s)}
 
 
+def variant_key(r):
+  """Genus, epithet stem and first author: one species under spelling variants of its name."""
+  parts = r["scientificName"].split()
+  first = re.match(r"\s*([^\W\d_][\w'-]+)", r["authorship"])
+  return parts[0], stem(parts[-1]), first.group(1).lower() if first else ""
+
+
 def skill_total(path):
   with open(path, encoding="utf-8") as f:
     for line in f:
@@ -60,7 +71,9 @@ def main():
   originals = {}
   for r in counted:
     ep = r["scientificName"].split()[-1]
-    originals.setdefault(stem(ep), []).append(surnames(r["authorship"]))
+    originals.setdefault(stem(ep), []).append((surnames(r["authorship"]), r["family"]))
+  counted_ids = {r["ID"] for r in counted}
+  extinct = set()
 
   rec, seen = [], set()
   with zipfile.ZipFile(args.coldp_zip) as zf:
@@ -75,6 +88,8 @@ def main():
     for row in reader:
       if g(row, "rank") != "species" or g(row, "status") not in STATUSES:
         continue
+      if g(row, "ID") in counted_ids and g(row, "extinct") == "true":
+        extinct.add(g(row, "ID"))
       auth = g(row, "authorship")
       by = g(row, "basionymAuthorshipYear")
       if not by and auth.startswith("("):
@@ -89,7 +104,7 @@ def main():
       seen.add(key)
       ep = g(row, "specificEpithet")
       basauth = surnames(g(row, "basionymAuthorship") or by)
-      has_original = any(basauth & a for a in originals.get(stem(ep), []))
+      has_original = any(basauth & a and fam == g(row, "family") for a, fam in originals.get(stem(ep), []))
       rec.append({"ID": g(row, "ID"), "scientificName": key[0], "authorship": auth, "status": g(row, "status"),
                   "taxGroup": g(row, "taxGroup"), "code": g(row, "code"), "sourceID": g(row, "sourceID"),
                   "merged": g(row, "merged"), "originalCounted": "yes" if has_original else ""})
@@ -108,6 +123,9 @@ def main():
     ("with_infraspecific", skill_total(os.path.join(args.skill, "with_infraspecific", "summary.txt")),
      "skill --rank species,infraspecific"),
     ("canonical_dedup", len({r["scientificName"] for r in counted}), "headline names once per scientific name"),
+    ("variant_dedup", len({variant_key(r) for r in counted}),
+     "headline names once per genus, epithet stem and first author (spelling variants kept as synonyms)"),
+    ("extant_only", headline - len(extinct), f"headline without the {len(extinct)} names COL flags extinct"),
     ("recombined_2025_all", len(rec), "species with a bracketed 2025 authorship (later combinations of 2025 species)"),
     ("plus_recombined", headline + extra,
      f"headline + {extra} bracketed 2025 species whose original combination is not counted"),

@@ -17,9 +17,10 @@ Columns:
   plazi_in_col_2025   ... among COL's 2025 species
   plazi_only          ... not in COL at all
   col_misdated        ... in COL, but with an older year a COL source got wrong (reviewed, see reconcile.py)
-  union               col + plazi_only + col_misdated, the headline total
+  col_undated         ... in COL without the year or authorship that would date it (reviewed)
+  union               col + plazi_only + col_misdated + col_undated, the headline total
   plazi_share         share of the union that TreatmentBank lists: (COL names Plazi also has + plazi_only +
-                      col_misdated) / union
+                      col_misdated + col_undated) / union
   journals            distinct journals of the union's names (ISSN, else normalised title)
 Standard library only.
 """
@@ -31,6 +32,8 @@ import re
 from collections import Counter, defaultdict
 
 csv.field_size_limit(2 ** 31 - 1)
+# taxGroup names of the export that the vocabulary (fetched later from the API) spells differently
+ALIASES = {"crustacean": "crustaceans"}
 MAIN = ["insects", "arachnids", "crustaceans", "otherarthropods", "molluscs", "chordates", "otheranimals",
         "plants", "fungi", "protists", "prokaryotes", "viruses"]
 
@@ -61,6 +64,7 @@ def main():
 
   def groups(g):
     """The group and its primary ancestors: a group column counts its subgroups."""
+    g = ALIASES.get(g, g)
     if not g or g not in vocab:
       return ["unknown"]
     out = [g]
@@ -79,8 +83,11 @@ def main():
 
   union = read_tsv(args.union)
   plazi = read_tsv(args.plazi)
+  stray = {ALIASES.get(r["taxGroup"], r["taxGroup"]) for r in union + plazi} - set(vocab) - {""}
+  if stray:
+    raise SystemExit(f"taxGroups missing from the vocabulary, add them to ALIASES: {sorted(stray)}")
   cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "col_and_plazi", "plazi", "plazi_in_col_2025", "plazi_only",
-          "col_misdated", "union", "plazi_share", "journals"]
+          "col_misdated", "col_undated", "union", "plazi_share", "journals"]
 
   def tally(key_fn, keys):
     t = defaultdict(Counter)
@@ -94,6 +101,8 @@ def main():
           c["col_via_" + r["path"]] += 1
         elif r["origin"] == "COL misdated":
           c["col_misdated"] += 1
+        elif r["origin"] == "COL undated":
+          c["col_undated"] += 1
         if r["inPlazi"] == "yes":
           c["plazi_listed"] += 1
           if r["origin"] == "COL":

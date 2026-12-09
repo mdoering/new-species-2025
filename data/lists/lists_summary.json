@@ -1,23 +1,25 @@
 {
- "species": 21616,
- "species_with_citation": 21285,
- "species_with_doi": 11766,
- "species_with_journal": 21220,
+ "species": 21617,
+ "species_with_citation": 21291,
+ "species_with_doi": 11774,
+ "species_with_journal": 21235,
  "citation_from": {
-  "COL": 18278,
-  "COL remarks (LPSN, effective publication)": 1139,
-  "Crossref": 869,
-  "COL; DOI from TreatmentBank": 774,
-  "none": 331,
-  "TreatmentBank (authority and journal only)": 197,
+  "COL": 18277,
+  "Crossref": 876,
+  "COL; DOI from TreatmentBank": 775,
+  "COL remarks (LPSN, effective publication)": 635,
+  "COL remarks (LPSN, effective publication before 2025, validly published in an IJSEM validation list)": 504,
+  "none": 326,
+  "TreatmentBank (authority and journal only)": 196,
   "COL; DOI from citation": 28
  },
- "entries": 859,
+ "entries": 826,
  "entries_by_type": {
-  "journal": 827,
-  "monograph": 28,
-  "series": 4
+  "journal": 785,
+  "monograph": 29,
+  "series": 12
  },
- "journals_with_issn": 738,
- "journals_without_issn": 93
+ "journals_with_issn": 741,
+ "journals_without_issn": 44,
+ "series_with_issn": 0
 }

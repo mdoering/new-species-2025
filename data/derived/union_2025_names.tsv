@@ -217,7 +217,7 @@ COL	Acropyga aranyani	Shakur, 2025	VCCLP			base	hymenoptera	zoological	Oriental 
 COL	Acrosorus pectinatus	Parris	64N5W			base	pteridophytes	botanical			
 COL	Acrossocheilus dabieensis	Chen & Zhao, 2025	V5PGW			base	chordates	zoological	Animals		10.3390/ani15050734
 COL	Acrotaphus guacas	Álvarez-Arellano, Palacios-Castro & Pádua, 2025	VBWX5		yes	xr_other	hymenoptera	zoological			10.11646/zootaxa.5719.2.6
-COL	Actaeodes obtusidentata	Takeda & Komatsu, 2025	V9VTN			base	crustacean	zoological	Bulletin of the National Museum of Natural Sciences, ser. A		
+COL	Actaeodes obtusidentata	Takeda & Komatsu, 2025	V9VTN		yes	base	crustacean	zoological	Bulletin of the National Museum of Natural Sciences, ser. A		
 COL	Acteon danicus	Govoni, 2025	V9SYP			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.412.01
 COL	Actinoalloteichus fjordicus	Nouioui et al., 2025	V4RN9			base	bacteria	bacterial			
 COL	Actinomycetospora termitidis	Supong et al., 2025	CRG8F			base	bacteria	bacterial			
@@ -391,7 +391,7 @@ COL	Aglaia bracteolata	Pannell	V5QCC			base	angiosperms	botanical
 COL	Aglaostigma hejunhuai	Liu, Li & MeiCai, 2025	VNVJC		yes	xr_other	hymenoptera	zoological			10.5852/ejt.2025.981.2809
 COL	Aglaostigma leucotarsalina	Liu, Li & MeiCai, 2025	VNVJB		yes	xr_other	hymenoptera	zoological			10.5852/ejt.2025.981.2809
 COL	Aglaostigma niuae	Liu, Li & MeiCai, 2025	VNVJ9		yes	xr_other	hymenoptera	zoological			10.5852/ejt.2025.981.2809
-COL	Aglaostigma tricoloricornis	Liu, Li & MeiCai, 2025	VNVJ8			xr_other	hymenoptera	zoological			10.5852/ejt.2025.981.2809
+COL	Aglaostigma tricoloricornis	Liu, Li & MeiCai, 2025	VNVJ8		yes	xr_other	hymenoptera	zoological			10.5852/ejt.2025.981.2809
 COL	Aglaothorax acrolophitus	Cole, Weissman & Lightfoot, 2025	V4Z4Z		yes	base	orthoptera	zoological			10.11646/zootaxa.5667.1.1
 COL	Aglaothorax amathitis	Cole, Weissman & Lightfoot, 2025	L2XGN		yes	base	orthoptera	zoological			10.11646/zootaxa.5667.1.1
 COL	Aglaothorax bufonoides	Cole, Weissman & Lightfoot, 2025	V4Z4F		yes	base	orthoptera	zoological			10.11646/zootaxa.5667.1.1
@@ -1160,7 +1160,7 @@ COL	Anisochoria bacchoides	Zhang, Cong, Shen, Song & Grishin, 2025	V4KY4		yes	xr
 COL	Anisochoria huanuca	Zhang, Cong, Shen, Song & Grishin, 2025	VRY82		yes	xr_other	lepidoptera	zoological			
 COL	Anisocyrta parallela	Zhu & Achterberg & Chen, 2025	V28DM		yes	plazi	hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5569.3.1
 COL	Anisocyrta rugosa	Zhu & Achterberg & Chen, 2025	V28DP		yes	plazi	hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5569.3.1
-COL	Anisomeles tamilnadensis	Ramas. & Bechu	V5NL2			base	angiosperms	botanical			
+COL	Anisomeles tamilnadensis	Ramas. & Bechu	V5NL2		yes	base	angiosperms	botanical			
 COL	Anisomysis srilankensis	Punchihewa, 2025	L2VVK			base	crustacean	zoological	Ceylon Journal of Science		10.4038/cjs.v54i3.8503
 COL	Anisopodus inopinatus	Vlasák & Santos-Silva, 2025	V44P7		yes	base	coleoptera	zoological			10.11646/zootaxa.5653.2.1
 COL	Anisopodus melinus	Vlasák & Santos-Silva, 2025	V44PC		yes	base	coleoptera	zoological			10.11646/zootaxa.5653.2.1
@@ -1846,7 +1846,7 @@ COL	Astathogephyra metis	Ikegami, Y. Takeda, Mutterlose & Iba, 2025	KZKSV			base
 COL	Astenus (Eurysunius) hatice	Anlaş, 2025	VRVYC			base	coleoptera	zoological			
 COL	Astenus (Eurysunius) koszela	Anlaş, 2025	VRW5W			base	coleoptera	zoological			
 COL	Astenus (Eurysunius) sinopensis	Anlaş, 2025	VRTHW			base	coleoptera	zoological			
-COL	Aster mayangheensis	Zhi Li	V3WM2			base	angiosperms	botanical			
+COL	Aster mayangheensis	Zhi Li	V3WM2		yes	base	angiosperms	botanical			
 COL	Aster tongrenensis	J.W.Xiao	VBMHB			base	angiosperms	botanical			
 COL	Aster xuelinii	Z.F.Bai	V54QG		yes	base	angiosperms	botanical			
 COL	Asterocheres angelicae	Bahiana, Farias, Neves & Johnsson, 2025	V8TG9		yes	base	crustacean	zoological	Zootaxa		10.11646/zootaxa.5696.2.2
@@ -2446,7 +2446,7 @@ COL	Bergeyella anatis	Liu et al., 2025	VBPLK			base	bacteria	bacterial
 COL	Bergia cuddalorensis	Soosairaj	KNM36		yes	base	angiosperms	botanical			
 COL	Berinda anlasi	Danışman, Yağmur, Coşar & Kaya, 2025	V437B		yes	base	arachnids	zoological			10.11646/zootaxa.5653.3.4
 COL	Berinda orgeli	Danışman, Yağmur, Coşar & Kaya, 2025	V437D		yes	base	arachnids	zoological			10.11646/zootaxa.5653.3.4
-COL	Berkeleyia condorensis	Blake & Ravara, in Blake & . al., 2025	V4XBM			base	otheranimals	zoological	Zootaxa		10.11646/zootaxa.5686.3.4
+COL	Berkeleyia condorensis	Blake & Ravara, in Blake & . al., 2025	V4XBM		yes	base	otheranimals	zoological	Zootaxa		10.11646/zootaxa.5686.3.4
 COL	Berkheya caffra	MacOwan	LL6W			xr_other	angiosperms	botanical			
 COL	Berlandina izzatullaevi	Shodmonov & Fomichev, 2025	VCBPL			base	arachnids	zoological			10.5281/zenodo.15188746
 COL	Berlandina jabborovi	Shodmonov & Fomichev, 2025	VC2Z2			base	arachnids	zoological			10.5281/zenodo.15188746
@@ -2461,7 +2461,7 @@ COL	Betta iaspis	Ding, Lei, Haryono, Shi & Zhang, 2025	V3PV2		yes	base	chordates
 COL	Betta mulyadii	Ding, Lei, Haryono, Shi & Zhang, 2025	V3PTZ		yes	base	chordates	zoological	ZooKeys		10.3897/zookeys.1238.142857
 COL	Bettongia haoucharae	Newman-Martin, Travouillon & Warburton, 2025	VQHG3		yes	xr_other	chordates	zoological			
 COL	Beudanticeras vinei	Jell & Cook, 2025	VRYCK			xr_other	othermolluscs	zoological			
-COL	Beukidercetis lissos	Heere, Wallaard & de Rijke & Jagt, 2025	VRSS3			xr_other	chordates	zoological			
+COL	Beukidercetis lissos	Heere, Wallaard & de Rijke & Jagt, 2025	VRSS3		yes	xr_other	chordates	zoological			
 COL	Bharatagrion keralense	Binoy & Sureshan, 2025	VPGRZ			base	hymenoptera	zoological			10.1007/s11230-025-10247-7
 COL	Bharetta hanne	Saldaitis, Ihle, Müller & Prozorov, 2025	KYZMN		yes	base	lepidoptera	zoological	Zootaxa		10.11646/zootaxa.5633.3.3
 COL	Bharetta sarah	Lien, Müller & Prozorov, 2025	KYZMM		yes	base	lepidoptera	zoological	Zootaxa		10.11646/zootaxa.5633.3.3
@@ -2805,7 +2805,7 @@ COL	Bucerocaputis kapinawa	Souza-Gonçalves, Lopes-Andrade & Grossi, 2025	VRBCQ	
 COL	Bucerocaputis timbira	Souza-Gonçalves, Lopes-Andrade & Grossi, 2025	VRBCR			xr_other	coleoptera	zoological			
 COL	Buchananella felis	Feyer et al., 2025	V4V84			base	bacteria	bacterial			
 COL	Buchnera butayei	De Wild. ex Eb.Fisch.	KZ59T		yes	base	angiosperms	botanical			
-COL	Buchnera kisimbae	Eb.Fisch. & Ilunga	V57PR			base	angiosperms	botanical			
+COL	Buchnera kisimbae	Eb.Fisch. & Ilunga	V57PR		yes	base	angiosperms	botanical			
 COL	Buchnera nudicaulis	Eb.Fisch.	KZJNJ		yes	base	angiosperms	botanical			
 COL	Buchnera schaijesii	Eb.Fisch.	KZJL4		yes	base	angiosperms	botanical			
 COL	Buckleytyphlops sincerus	Hoser, 2025	VRXZS			xr_other	chordates	zoological			
@@ -3607,7 +3607,7 @@ COL	Ceratostema limonensis	M.M.Jiménez & H.Garzón	V54QJ		yes	base	angiosperms	
 COL	Ceratostema medinae	A.Doucette, H.Medina & J.Portilla	KW2FH			base	angiosperms	botanical			
 COL	Ceratostema moronasantiagoensis	M.M.Jiménez & H.Garzón	V4K28		yes	base	angiosperms	botanical			
 COL	Ceratostema pepeportillae	A.Doucette & H.Medina	V97R7			base	angiosperms	botanical			
-COL	Ceratostema revolutum	M.M.Jiménez, H.Garzón & Iturralde	V4L68			base	angiosperms	botanical			
+COL	Ceratostema revolutum	M.M.Jiménez, H.Garzón & Iturralde	V4L68		yes	base	angiosperms	botanical			
 COL	Ceratostoma steiningeri	Harzhauser, Landau & Merle, 2025	CTM5Y			base	gastropods	zoological	Zootaxa		10.11646/zootaxa.5572.1.1
 COL	Ceratothoa nipaluna	Bruce, Smit & Hadfield, 2025	KZJ2J			base	crustacean	zoological	Marine Biology Research		10.1080/17451000.2025.2478874
 COL	Cerceris dodomaensis	Dollfuss, 2025	VQ24K		yes	base	hymenoptera	zoological			
@@ -3616,7 +3616,7 @@ COL	Cerceris karagwe	Dollfuss, 2025	VPW8F		yes	base	hymenoptera	zoological
 COL	Cerceris koforidua	Dollfuss, 2025	VPZNG		yes	base	hymenoptera	zoological			
 COL	Cerceris kombatensis	Dollfuss, 2025	VQ8LH		yes	base	hymenoptera	zoological			
 COL	Cerceris mauritania	Dollfuss, 2025	VQ3ZW		yes	base	hymenoptera	zoological			
-COL	Cerceris ockermuellereae	Dollfuss, 2025	VQ87T			base	hymenoptera	zoological			
+COL	Cerceris ockermuellereae	Dollfuss, 2025	VQ87T		yes	base	hymenoptera	zoological			
 COL	Cerceris paramackinnona	Dollfuss, 2025	VPZFK		yes	base	hymenoptera	zoological			
 COL	Cerceris paraptah	Dollfuss, 2025	VQ4Z5		yes	base	hymenoptera	zoological			
 COL	Cerceris parastraminea	Dollfuss, 2025	VPZNF		yes	base	hymenoptera	zoological			
@@ -6331,7 +6331,7 @@ COL	Empis (Enoplempis) blodgettensis	Sinclair, Brooks & Cumming, 2025	V2WTZ		yes
 COL	Empis (Enoplempis) bova	Sinclair, Brooks & Cumming, 2025	V2VSF		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) californica	Sinclair, Brooks & Cumming, 2025	V328N		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) cerina	Sinclair, Brooks & Cumming, 2025	V3393		yes	base	diptera	zoological			
-COL	Empis (Enoplempis) chilcotti	Sinclair, Brooks & Cumming, 2025	V2VLL			base	diptera	zoological			
+COL	Empis (Enoplempis) chilcotti	Sinclair, Brooks & Cumming, 2025	V2VLL		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) clava	Sinclair, Brooks & Cumming, 2025	V2ZVC			base	diptera	zoological			
 COL	Empis (Enoplempis) collinsi	Sinclair, Brooks & Cumming, 2025	V2XGK		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) contrasta	Sinclair, Brooks & Cumming, 2025	V2Z53		yes	base	diptera	zoological			
@@ -6369,7 +6369,7 @@ COL	Empis (Enoplempis) spiculata	Sinclair, Brooks & Cumming, 2025	V2X8C		yes	bas
 COL	Empis (Enoplempis) spokanensis	Sinclair, Brooks & Cumming, 2025	V2Y9P		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) subaeripes	Sinclair, Brooks & Cumming, 2025	V32GX		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) subcanaster	Sinclair, Brooks & Cumming, 2025	V33MS		yes	base	diptera	zoological			
-COL	Empis (Enoplempis) subgeneatus	Sinclair, Brooks & Cumming, 2025	V2Y34			base	diptera	zoological			
+COL	Empis (Enoplempis) subgeneatus	Sinclair, Brooks & Cumming, 2025	V2Y34		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) submanca	Sinclair, Brooks & Cumming, 2025	V2ZB8		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) susanae	Sinclair, Brooks & Cumming, 2025	V2XV5		yes	base	diptera	zoological			
 COL	Empis (Enoplempis) tripenicillata	Sinclair, Brooks & Cumming, 2025	V2WN8		yes	base	diptera	zoological			
@@ -8442,12 +8442,12 @@ COL	Herpetogramma nigripalpalis	Seizmair, 2025	VB222			xr_other	lepidoptera	zool
 COL	Herpetogramma undularis	Seizmair, 2025	VB224			xr_other	lepidoptera	zoological			10.4236/ae.2026.141001
 COL	Herpetogramma viraktamathi	S., S., Nagaraj, K., A. & P., 2025	VRGN4			xr_other	lepidoptera	zoological			
 COL	Herpetopoma haszprunari	Thach, 2025	V9979			base	gastropods	zoological			
-COL	Herpetospermum motuoense	Y.S.Chen & Bu Y.Zhang	KZGRB			base	angiosperms	botanical			
+COL	Herpetospermum motuoense	Y.S.Chen & Bu Y.Zhang	KZGRB		yes	base	angiosperms	botanical			
 COL	Herpyllobius chambardi	Suárez-Morales & Salazar-Vallejo, 2025	KTTQW		yes	base	crustacean	zoological	Journal of Natural History		10.1080/00222933.2025.2474196
 COL	Herpyllobius hourdezi	Suárez-Morales & Salazar-Vallejo, 2025	KTTQM		yes	base	crustacean	zoological	Journal of Natural History		10.1080/00222933.2025.2474196
 COL	Herpyllobius pabloi	Suárez-Morales & Salazar-Vallejo, 2025	KTTQQ		yes	base	crustacean	zoological	Journal of Natural History		10.1080/00222933.2025.2474196
 COL	Herpyllobius pleurotumoris	Salazar-Vallejo & Suárez-Morales, 2025	V9QMS			base	crustacean	zoological	Journal of the Marine Biological Association of the United Kingdom		10.1017/s0025315425100878
-COL	Hersiliola babilina	Hamid & Al-Khazali, 2025	VCB8L			base	arachnids	zoological			10.37828/em.2025.83.4
+COL	Hersiliola babilina	Hamid & Al-Khazali, 2025	VCB8L		yes	base	arachnids	zoological			10.37828/em.2025.83.4
 COL	Hersiliola korbi	Fomichev, 2025	VCCRB			base	arachnids	zoological			10.30963/aramit6902
 COL	Hesperantha novacampestris	J.C.Manning & Moolman	VPX8D			base	angiosperms	botanical			
 COL	Hesperiturris acuticosta	Garvie, 2025	VD24W			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.413.01
@@ -9244,10 +9244,10 @@ COL	Karnyothrips affinis	Okajima & Masumoto, 2025	VQ6DF		yes	base	otherinsects	z
 COL	Karnyothrips apoensis	Okajima & Masumoto, 2025	VQ6C9		yes	base	otherinsects	zoological			
 COL	Karnyothrips breviceps	Okajima & Masumoto, 2025	VQ9CS		yes	base	otherinsects	zoological			
 COL	Karnyothrips brevipilosus	Okajima & Masumoto, 2025	VPZNX		yes	base	otherinsects	zoological			
-COL	Karnyothrips capitus	Okajima & Masumoto, 2025	VQ6NC			base	otherinsects	zoological			
+COL	Karnyothrips capitus	Okajima & Masumoto, 2025	VQ6NC		yes	base	otherinsects	zoological			
 COL	Karnyothrips flavescens	Okajima & Masumoto, 2025	VPYZ5		yes	base	otherinsects	zoological			
 COL	Karnyothrips formosanus	Okajima & Masumoto, 2025	VQB35		yes	base	otherinsects	zoological			
-COL	Karnyothrips impallens	Okajima & Masumoto, 2025	VQ68V			base	otherinsects	zoological			
+COL	Karnyothrips impallens	Okajima & Masumoto, 2025	VQ68V		yes	base	otherinsects	zoological			
 COL	Karnyothrips infectus	Okajima & Masumoto, 2025	VQ2QK		yes	base	otherinsects	zoological			
 COL	Karnyothrips lalae	Okajima & Masumoto, 2025	VQ52Z		yes	base	otherinsects	zoological			
 COL	Karnyothrips longicaudatus	Okajima & Masumoto, 2025	VPXNQ			base	otherinsects	zoological			
@@ -9537,7 +9537,7 @@ COL	Lachnospira rogosae	Hitch et al., 2025	VBPKQ			base	bacteria	bacterial
 COL	Lacibacter aquaticus	Lee et al., 2025	VBRRV			base	bacteria	bacterial			
 COL	Lacibacter koreensis	Lee et al., 2025	VBQNS			base	bacteria	bacterial			
 COL	Lacinia pygmaea	Govoni, 2025	V9RBW			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.412.01
-COL	Lacistema morrocoense	J.M.Vélez & L.Marinho	KZGTV			base	angiosperms	botanical			
+COL	Lacistema morrocoense	J.M.Vélez & L.Marinho	KZGTV		yes	base	angiosperms	botanical			
 COL	Lackeya grandiflora	López-Rob., Fonseca-Cortés & L.P.Queiroz	V2PLQ			base	angiosperms	botanical			
 COL	Lacogromia cepelaki	Siemensma, Baković & Holzmann, 2025	V7FQR			base	protists	zoological	European Journal of Protistology, 101		10.1016/j.ejop.2025.126172
 COL	Lacrimispora sinapis	Ren et al., 2025	KTSYQ			base	bacteria	bacterial			
@@ -9645,7 +9645,7 @@ COL	Laternula vietnamense	Thach, 2025	V95XB			base	bivalves	zoological
 COL	Lathonura bekkerae	Dadykin & Pereboev, 2025	V4K7J		yes	xr_other	crustacean	zoological			10.3897/zookeys.1249.154922
 COL	Lathrobium marianoi	Magrini, Petruzziello & Bordoni, 2025	VRVN2			base	coleoptera	zoological			
 COL	Lathrobium oscum	Bordoni, Petruzziello & Magrini, 2025	VSCLM			base	coleoptera	zoological			
-COL	Lathrobium sapaense	Tokareva & Bekchiev, 2025	VB3FQ			base	coleoptera	zoological			10.11646/zootaxa.5725.2.7
+COL	Lathrobium sapaense	Tokareva & Bekchiev, 2025	VB3FQ		yes	base	coleoptera	zoological			10.11646/zootaxa.5725.2.7
 COL	Latigammaropsis oliveirai	Guedes-Silva, Souza-Filho & Tavares, 2025	V4LSG		yes	base	crustacean	zoological	Zootaxa		10.11646/zootaxa.5659.4.1
 COL	Latigammaropsis savioi	Guedes-Silva, Souza-Filho & Tavares, 2025	V4LSF		yes	base	crustacean	zoological	Zootaxa		10.11646/zootaxa.5659.4.1
 COL	Latirus brevilenis	Garvie, 2025	VCSHC			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.413.01
@@ -10282,7 +10282,7 @@ COL	Lotus brezalis	A.A.Weller	VPK9D		yes	xr_other	angiosperms	botanical
 COL	Lotus dunkelii	A.A.Weller	VPK9F		yes	xr_other	angiosperms	botanical			
 COL	Lotus frailensis	A.A.Weller	VPK99		yes	xr_other	angiosperms	botanical			
 COL	Lotus pseudodumetorum	A.A.Weller	VPK9B		yes	xr_other	angiosperms	botanical			
-COL	Lotus reyes-betancortii	A.A.Weller	VPK9C			xr_other	angiosperms	botanical			
+COL	Lotus reyes-betancortii	A.A.Weller	VPK9C		yes	xr_other	angiosperms	botanical			
 COL	Louisea cataracta	Mvogo Ndongo, von Rintelen, Clark & Cumberlidge, 2025	CVZ4Z		yes	base	crustacean	zoological	Zootaxa		10.11646/zootaxa.5590.1.6
 COL	Lowryorchestia riparicola	Myers, Park & Ball, 2025	V9VMP		yes	base	crustacean	zoological	Zootaxa		10.11646/zootaxa.5725.3.3
 COL	Loxosceles galianoa	Magalhaes, 2025	VC3KS			base	arachnids	zoological			10.1071/is24079
@@ -10590,7 +10590,7 @@ COL	Manilla palawanensis	Bordoni, 2025	VSDBL			base	coleoptera	zoological
 COL	Manis indoburmanica	Wangmo, Ghosh, Dolker, Joshi, Sharma & Thakur, 2025	KY4R6			base	chordates	zoological	Mammalian Biology, vol. 2025		10.1007/s42991-024-00475-7
 COL	Mannerheimia feldmanni	Shavrin, 2025	V2NVV		yes	base	coleoptera	zoological			10.11646/zootaxa.5601.1.8
 COL	Manota banzu	Amorim & Oliveira, 2025	VBWLY		yes	base	diptera	zoological			
-COL	Manota bukitttimah	Amorim & Oliveira, 2025	VBWLX			base	diptera	zoological			
+COL	Manota bukitttimah	Amorim & Oliveira, 2025	VBWLX		yes	base	diptera	zoological			
 COL	Manota chiamassie	Amorim & Oliveira, 2025	VBWM3		yes	base	diptera	zoological			
 COL	Manota danmaxi	Amorim & Oliveira, 2025	VBWLZ		yes	base	diptera	zoological			
 COL	Manota mahuan	Amorim & Oliveira, 2025	VBWM2		yes	base	diptera	zoological			
@@ -11616,7 +11616,7 @@ COL	Monobazus sahyadricus	Viraktamath, Webb & Yeshwanth, 2025	CTN3M		yes	base	he
 COL	Monobazus shrunga	Viraktamath, Webb & Yeshwanth, 2025	CTMZW		yes	base	hemiptera	zoological			10.11646/zootaxa.5567.1.1
 COL	Monobazus sikkimensis	Viraktamath, Webb & Yeshwanth, 2025	CTMZ7		yes	base	hemiptera	zoological			10.11646/zootaxa.5567.1.1
 COL	Monobazus sudindicus	Viraktamath, Webb & Yeshwanth, 2025	CTN4J		yes	base	hemiptera	zoological			10.11646/zootaxa.5567.1.1
-COL	Monoblemma cubaense	Martínez, 2025	V3PW9			base	arachnids	zoological			10.11646/zootaxa.5636.2.4
+COL	Monoblemma cubaense	Martínez, 2025	V3PW9		yes	base	arachnids	zoological			10.11646/zootaxa.5636.2.4
 COL	Monoceromyia ndidiae	Mengual, Hodecek, Dankowicz & Schusteff, 2025	V785L			base	diptera	zoological			
 COL	Monochroa monellii	Corley & Rosete, 2025	V9B8X		yes	base	lepidoptera	zoological	Nota Lepidopterologica		10.3897/nl.48.173830
 COL	Monoctonus genriki	Davidian & Belokobylskij, 2025	V8TCC		yes	xr_other	hymenoptera	zoological			10.11646/zootaxa.5696.4.7
@@ -12010,7 +12010,7 @@ COL	Neandrothrips spinipes	Okajima & Masumoto, 2025	VQ25H		yes	base	otherinsects
 COL	Neandrothrips subinermis	Okajima & Masumoto, 2025	VPZS4		yes	base	otherinsects	zoological			
 COL	Neandrothrips tabananensis	Okajima & Masumoto, 2025	VQ5X6		yes	base	otherinsects	zoological			
 COL	Neandrothrips taiwanus	Okajima & Masumoto, 2025	VPZ7C		yes	base	otherinsects	zoological			
-COL	Neandrothrips tonsai	Okajima & Masumoto, 2025	VPW6K			base	otherinsects	zoological			
+COL	Neandrothrips tonsai	Okajima & Masumoto, 2025	VPW6K		yes	base	otherinsects	zoological			
 COL	Neandrothrips uniconus	Okajima & Masumoto, 2025	VQ7W6		yes	base	otherinsects	zoological			
 COL	Neandrothrips uniformis	Okajima & Masumoto, 2025	VPX2G		yes	base	otherinsects	zoological			
 COL	Neandrothrips yangmingshanae	Okajima & Masumoto, 2025	VQ35X		yes	base	otherinsects	zoological			
@@ -12249,7 +12249,7 @@ COL	Nepaloblosyrus weigeli	Davidian, 2025	VC76B			base	coleoptera	zoological			1
 COL	Nepaloblosyrus weiperti	Davidian, 2025	VC39Q			base	coleoptera	zoological			10.1134/s0013873824050051
 COL	Nepenthes batik	G.Lim, Golos, Mey, Wistuba & A.S.Rob.	KVYH3			base	angiosperms	botanical			
 COL	Nepenthes higaonon	Lagunday & Amoroso	KVYDQ		yes	base	angiosperms	botanical			
-COL	Nepenthes maagnawensis	Lagunday & Amoroso	KVYK3			base	angiosperms	botanical			
+COL	Nepenthes maagnawensis	Lagunday & Amoroso	KVYK3		yes	base	angiosperms	botanical			
 COL	Nepenthes megastoma	A.S.Rob., R.Bustam. & Altomonte	V9RSF		yes	base	angiosperms	botanical			
 COL	Nepeta gossypina	A.Sultan, Jamzad & Amjad Khan	VQYVV			base	angiosperms	botanical			
 COL	Nepeta kalamica	A.Sultan, R.Amin & Amjad Khan	VQYVW			base	angiosperms	botanical			
@@ -14426,7 +14426,7 @@ COL	Petrocodon parviflorus	F.Wen & K.Tan	V4LV4		yes	base	angiosperms	botanical
 COL	Petrocodon zhonglii	X.Z.Shi, J.X.Fu & Li H.Yang	V5KH6			base	angiosperms	botanical			
 COL	Petrocosmea miechangensis	Sheng H.Tang & Cong R.Li	V8TJJ		yes	base	angiosperms	botanical			
 COL	Petrocosmea pengzhouensis	K.Huang & Z.X.Fu	V55BR		yes	base	angiosperms	botanical			
-COL	Petrodercetis bidirectis	Heere, Wallaard & de Rijke & Jagt, 2025	VRXV7			xr_other	chordates	zoological			
+COL	Petrodercetis bidirectis	Heere, Wallaard & de Rijke & Jagt, 2025	VRXV7		yes	xr_other	chordates	zoological			
 COL	Petrogale fasciststateorum	Hoser, 2025	V2WNT			xr_other	chordates	zoological			
 COL	Petrogale rosswellingtoni	Hoser, 2025	V2X7V			xr_other	chordates	zoological			
 COL	Petrolamium crnojevicii	Dragićević, Vuksanović & Surina	V34QP			base	angiosperms	botanical			
@@ -14994,7 +14994,7 @@ COL	Platyprosthiogyne gohsookhimae	Amorim & Oliveira, 2025	VBWJ6		yes	base	dipte
 COL	Platyprosthiogyne lynetteseahae	Amorim & Oliveira, 2025	VBWJ5		yes	base	diptera	zoological			
 COL	Platyprosthiogyne neilaae	Amorim & Oliveira, 2025	VBWJ7		yes	base	diptera	zoological			
 COL	Platyprosthiogyne phanwaithongae	Amorim & Oliveira, 2025	VBWJ3		yes	base	diptera	zoological			
-COL	Platyprosthiogyne rahimahi	Amorim & Oliveira, 2025	VBWJ4			base	diptera	zoological			
+COL	Platyprosthiogyne rahimahi	Amorim & Oliveira, 2025	VBWJ4		yes	base	diptera	zoological			
 COL	Platyprosthiogyne snehalethaae	Amorim & Oliveira, 2025	VBWJ8		yes	base	diptera	zoological			
 COL	Platypygus cangyuanensis	Lei & Li, 2025	V94P9			base	diptera	zoological			
 COL	Platypygus wenkaii	Lei & Li, 2025	V99R9			base	diptera	zoological			
@@ -15162,7 +15162,7 @@ COL	Polka commoni	De Prins, Sruoga & Zwick, 2025	VPCB9		yes	base	lepidoptera	zoo
 COL	Polyalthia acuminatissima	Wiya, Damth. & Chaowasku	V8TB9		yes	base	angiosperms	botanical			
 COL	Polyalthia chiangmaica	Wiya, Damth. & Chaowasku	V8TB8		yes	base	angiosperms	botanical			
 COL	Polyalthia esanensis	Wiya, Damth. & Chaowasku	V8TB7		yes	base	angiosperms	botanical			
-COL	Polyalthia khaosokensis	Bunchalee, Leerat. & Sinbumr.	CVXSK			base	angiosperms	botanical			
+COL	Polyalthia khaosokensis	Bunchalee, Leerat. & Sinbumr.	CVXSK		yes	base	angiosperms	botanical			
 COL	Polyalthia maxwelliana	Wiya, Chanthamrong & Chaowasku	V8TB6		yes	base	angiosperms	botanical			
 COL	Polyalthia miliusifolia	Wiya, Chanthamrong & Chaowasku	V8TBB		yes	base	angiosperms	botanical			
 COL	Polycarpaea borae	A.N.Chaudhari, M.T.Patil & Sindhu Arya	KVYFK		yes	base	angiosperms	botanical			
@@ -16771,7 +16771,7 @@ COL	Rutrizoma pisanii	Li, Leschen, Kolibáč, Engel, Zhang, Yu, Huang & Cai, 202
 COL	Rymosia teopohlengi	Amorim & Oliveira, 2025	VBWHP		yes	base	diptera	zoological			
 COL	Ryojius fanjingshanensis	Irfan, Zhang & Peng, 2025	CVY8D		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
 COL	Ryojius fodingshanensis	Irfan, Zhang & Peng, 2025	CVY2Z		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
-COL	Ryojius lianghekouensis	Irfan, Zhang & Peng, 2025	CVYBH			base	arachnids	zoological			10.11646/megataxa.15.1.1
+COL	Ryojius lianghekouensis	Irfan, Zhang & Peng, 2025	CVYBH		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
 COL	Rypellia gregori	Zielke, 2025	VCVS7			base	diptera	zoological			
 COL	Rypticus africanus	Araujo, Sampaio, Rocha & Ferreira, 2025	V5DQB			base	chordates	zoological	Journal of Fish Biology		10.1111/jfb.70132
 COL	Sabahanus ornamentus	Lu, Dietrich, Webb & Zhang, 2025	L2X58		yes	base	hemiptera	zoological			10.1093/zoolinnean/zlaf040
@@ -16837,7 +16837,7 @@ COL	Salix zhixiangiana	Z.F.Zhan & D.M.Zhang	KZGW2		yes	base	angiosperms	botanica
 COL	Salix × brumbackii	A.Haines	VBQK4			base	angiosperms	botanical			
 COL	Salmo epimolos	Stauffer, 2025	V7NP9			xr_other	chordates	zoological			
 COL	Salmo sengulae	Oral, Güçlü, Küçük, Kalaycı & Turan, 2025	VBLKX			base	chordates	zoological			
-COL	Salmoneus gimli	Ashrafi & Ďuriš, 2025	V2TZJ			xr_other	crustacean	zoological			10.11646/zootaxa.5609.3.6
+COL	Salmoneus gimli	Ashrafi & Ďuriš, 2025	V2TZJ		yes	xr_other	crustacean	zoological			10.11646/zootaxa.5609.3.6
 COL	Salmoneus karenae	Anker, Rodríguez-Flores & Nizinski, 2025	V9YJ2		yes	xr_other	crustacean	zoological			10.11646/zootaxa.5725.4.8
 COL	Salmoneus manningi	Anker & Scioli, 2025	V2F93		yes	xr_other	crustacean	zoological			10.11646/zootaxa.5583.1.8
 COL	Salmoneus profundus	Anker, 2025	V2MYS		yes	xr_other	crustacean	zoological			
@@ -17291,7 +17291,7 @@ COL	Scytalidium tongrenense	S. Q. Tong & Zhi. Y. Zhang, 2025	V8TTG		yes	plazi	as
 COL	Scytocera (Scytocera) musa	Tan & Rivera, 2025	L2XCD		yes	base	orthoptera	zoological			10.11646/zootaxa.5661.1.2
 COL	Scytodes coltrainei	Iost, Alayón & Rheims, 2025	VPZ2Y			base	arachnids	zoological			10.11646/zootaxa.5728.3.3
 COL	Scytodes coltranei	Iost, Alayón & Rheims, 2025	VCJ4N		yes	xr_other	arachnids	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5728.3.3
-COL	Scytodes harissoni	Iost, Alayón & Rheims, 2025	VCJ4M			base	arachnids	zoological			10.11646/zootaxa.5728.3.3
+COL	Scytodes harissoni	Iost, Alayón & Rheims, 2025	VCJ4M		yes	base	arachnids	zoological			10.11646/zootaxa.5728.3.3
 COL	Scytodes jimmorrisoni	Iost, Alayón & Rheims, 2025	VCJ4K		yes	base	arachnids	zoological			10.11646/zootaxa.5728.3.3
 COL	Scytodes joniae	Iost, Alayón & Rheims, 2025	VCJ4L		yes	base	arachnids	zoological			10.11646/zootaxa.5728.3.3
 COL	Scytodes mingusi	Iost, Alayón & Rheims, 2025	VCJ4J		yes	base	arachnids	zoological			10.11646/zootaxa.5728.3.3
@@ -17317,7 +17317,7 @@ COL	Sedum orientalichinense	Q.Fan & P.Li	KVYJL		yes	base	angiosperms	botanical
 COL	Sedum qingyuanense	X.W.Yi, Z.Y.Xie & Q.Fan	V9GBQ		yes	base	angiosperms	botanical			
 COL	Sedum shunhuangense	L.Wu & Z.L.Feng	V5KXP			base	angiosperms	botanical			
 COL	Sedum simingshanense	Yue L.Xu	CVWS3		yes	base	angiosperms	botanical			
-COL	Seepicola viridipluma	Rice, Tovar-Hernández, Ellison & Young, 2025	V2ZK4			xr_other	otheranimals	zoological			
+COL	Seepicola viridipluma	Rice, Tovar-Hernández, Ellison & Young, 2025	V2ZK4		yes	xr_other	otheranimals	zoological			
 COL	Segonzackomaius sursus	Kou, Chan & Li, 2025	V3C4N		yes	xr_other	crustacean	zoological			10.11646/zootaxa.5627.2.8
 COL	Seguenzia lahitetensis	Lozouet, 2025	L2WWW			base	gastropods	zoological	Cossmanniana		
 COL	Seguenzia macrodentata	Lozouet, 2025	L2WPQ			base	gastropods	zoological	Cossmanniana		
@@ -17424,7 +17424,7 @@ COL	Sfina nubicola	Vlasák & Santos-Silva, 2025	V44PB		yes	base	coleoptera	zoolo
 COL	Shaanxinus insectus	Irfan, Zhang & Peng, 2025	CVYB9		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
 COL	Shaanxinus longiembolus	Irfan, Zhang & Peng, 2025	CVY79		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
 COL	Shaanxinus ovatus	Irfan, Zhang & Peng, 2025	CVY8W		yes	base	arachnids	zoological			10.11646/megataxa.15.1.1
-COL	Shahrezanautilus ghaderi	D. Korn & Hairapetian, 2025	V64DR			base	othermolluscs	zoological	European Journal of Taxonomy		10.5852/ejt.2025.1019.3071
+COL	Shahrezanautilus ghaderi	D. Korn & Hairapetian, 2025	V64DR		yes	base	othermolluscs	zoological	European Journal of Taxonomy		10.5852/ejt.2025.1019.3071
 COL	Shahrezanautilus weyeri	D. Korn & Hairapetian, 2025	V64DS		yes	base	othermolluscs	zoological	European Journal of Taxonomy		10.5852/ejt.2025.1019.3071
 COL	Shakiremys colombiana	Cadena, Leal-Amaya, Vanegas, Vanegas & Serrano-Guevara, 2025	VRPHH			xr_other	chordates	zoological			
 COL	Shanaya abeeri	Rajgopal, Ramaiah, Rai, Dey, Singaravel & Meshram, 2025	KZGYK		yes	base	hemiptera	zoological			10.11646/zootaxa.5637.2.11
@@ -17495,7 +17495,7 @@ COL	Sigaretotrema vindobonense	Harzhauser, Landau & Guzhov, 2025	V7HJP		yes	base
 COL	Sigmesalia gnoma	Govoni, 2025	V9QP7			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.412.01
 COL	Sigmesalia palmerae	Govoni, 2025	V9WBZ			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.412.01
 COL	Sigmohymena sinica	Gao, Hou, Xue & Shao, 2025	VRVBM			xr_other	animals	zoological			
-COL	Silene aladagensis	Altınözlü, Aytaç & T.Ertuğrul	VBR2T			base	angiosperms	botanical			
+COL	Silene aladagensis	Altınözlü, Aytaç & T.Ertuğrul	VBR2T		yes	base	angiosperms	botanical			
 COL	Sillago persica	Barani, Alavi-Yeganeh & Ghanbarifardi, 2025	V648P		yes	base	chordates	zoological			10.3897/zookeys.1255.162247
 COL	Silpha (Silpha) chelinda	Sommer, Růžička & Barclay, 2025	VB3H3		yes	base	coleoptera	zoological			10.11646/zootaxa.5706.4.1
 COL	Silphiodaucus daucoides	Gonz.-Toral, Sanna, Nava, Fern.Prieto & Cires	V5PHY			base	angiosperms	botanical			
@@ -17602,7 +17602,7 @@ COL	Sinployea waipoua	Climo, Mahlfeld & Roscoe, 2025	VC5RS		yes	base	gastropods	
 COL	Sintula adullam	Tanasevitch, 2025	VC4NG			base	arachnids	zoological			10.15298/invertzool.22.3.09
 COL	Sintula matta	Tanasevitch, 2025	VBZVV			base	arachnids	zoological			10.15298/invertzool.22.3.09
 COL	Sinum magnificum	Harzhauser, Landau & Guzhov, 2025	V7F6C		yes	base	gastropods	zoological	Zootaxa		10.11646/zootaxa.5703.1.1
-COL	Siphlonurus orientalis	Qiang & Zhou, 2025	VBJGV			xr_other	otherinsects	zoological			10.11646/zootaxa.5711.1.1
+COL	Siphlonurus orientalis	Qiang & Zhou, 2025	VBJGV		yes	xr_other	otherinsects	zoological			10.11646/zootaxa.5711.1.1
 COL	Siphlonurus polyspineus	Qiang & Zhou, 2025	VB2TD		yes	xr_other	otherinsects	zoological			10.11646/zootaxa.5711.1.1
 COL	Siphonalia (Katherinalia) multiformis	Garvie, 2025	VCVHB			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.413.01
 COL	Siphonalia (Katherinalia) neptuniformis	Garvie, 2025	VCYYP			base	gastropods	zoological	Bulletins of American Paleontology		10.32857/bap.2025.413.01
@@ -18608,7 +18608,7 @@ COL	Swammerdamella venusta	Xiao, Hong, Li & Yang, 2025	V9WT8		yes	base	diptera	z
 COL	Swartzia neglecta	Torke, L.K.Ruíz, Idarraga & Mansano	VPKFK			base	angiosperms	botanical			
 COL	Swauka ypresiana	Archibald, Evans, Mathewes & Cannings, 2025	VRQ8K			xr_other	otherinsects	zoological			
 COL	Swertia muliensis	Qi Yu & L.S.Jiang	V9WPZ		yes	base	angiosperms	botanical			
-COL	Swertia nectariconnata	Harsh Singh, D.Lepcha, Hajong & A.Chettri	V99XD			base	angiosperms	botanical			
+COL	Swertia nectariconnata	Harsh Singh, D.Lepcha, Hajong & A.Chettri	V99XD		yes	base	angiosperms	botanical			
 COL	Swertia shiraiwamontana	Myot. & Yahara	V9X82			base	angiosperms	botanical			
 COL	Syagrus harenae	B.F.Sant'Anna-Santos	V2GQH		yes	base	angiosperms	botanical			
 COL	Sycon caissarum	Pereira, Azevedo, Hajdu, Cavalcanti & Klautau, 2025	V583Z		yes	base	otheranimals	zoological	Zootaxa		10.11646/zootaxa.5688.1.1
@@ -20088,7 +20088,7 @@ COL	Utricularia kumtensis	Kanoj, Patgar, Betageri & Katrah.	V5MY9		yes	base	angi
 COL	Uvariopsis niangadoumae	Couvreur & Dagallier	V4JX7		yes	base	angiosperms	botanical			
 COL	Uzelina (Uzelina) pterygoida	Wang & Zhang, 2025	VC6Z9			base	hemiptera	zoological			10.11680/entomotax.2025006
 COL	Vaccinium bidoupense	Smitinand ex Y.H.Tong, N.T.T.Huong & Tagane	V8SKJ		yes	base	angiosperms	botanical			
-COL	Vaccinium kilangense	Pelser & Barcelona	V7DPJ			base	angiosperms	botanical			
+COL	Vaccinium kilangense	Pelser & Barcelona	V7DPJ		yes	base	angiosperms	botanical			
 COL	Vaccinium longisetosum	X.C.Xie & Y.H.Tan	V58R9			base	angiosperms	botanical			
 COL	Vacerra cuza	Zhang, Cong, Shen, Song & Grishin, 2025	V4KY6			xr_other	lepidoptera	zoological			10.5281/zenodo.16642576
 COL	Vacerra helenae	Lemes, Casagrande & Mielke, 2025	VRY4J			xr_other	lepidoptera	zoological			
@@ -20228,7 +20228,7 @@ COL	Victorgorgia indica	Periasamy & Ingole, 2025	V4X5Q			base	otheranimals	zoolo
 COL	Victoriopisa mekongensis	Marin, Palatov & Nguyễn, 2025	VC2LT			base	crustacean	zoological	Systematics and Biodiversity		10.1080/14772000.2025.2593431
 COL	Vidalia itoi	Han & Ro, 2025	V9XB4			base	diptera	zoological			
 COL	Vidius calacato	Zhang, Cong, Shen, Song & Grishin, 2025	VRW2S		yes	xr_other	lepidoptera	zoological			
-COL	Vidius panamius	Zhang, Cong, Shen, Song & Grishin, 2025	VRT99			xr_other	lepidoptera	zoological			
+COL	Vidius panamius	Zhang, Cong, Shen, Song & Grishin, 2025	VRT99		yes	xr_other	lepidoptera	zoological			
 COL	Vietanna oresbia	Sanborn, 2025	L2VRG		yes	base	hemiptera	zoological			10.11646/megataxa.17.1.2
 COL	Vietothrips bicolor	Okajima & Masumoto, 2025	VB36V		yes	plazi	otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5726.1.1
 COL	Vigdisia praesidens	Agnarsson, Kuntner, Yu & Gregorič, 2025	VC94P			base	arachnids	zoological			10.1080/03014223.2024.2373185
@@ -20315,7 +20315,7 @@ COL	Vombisidris mangautol	General & Buenavente, 2025	VC9WJ		yes	base	hymenoptera
 COL	Vombisidris sabineschoppea	General & Buenavente, 2025	VC4H2		yes	base	hymenoptera	zoological	Halteres		10.5281/zenodo.18061143
 COL	Vombisidris sirindhornae	Jeenthong et al., 2025	VC2MH			base	hymenoptera	zoological	The ant genus Vombisidris Bolton, 1991 (Hymenoptera: Formicidae) in Thailand, with a description of a new species		
 COL	Vombisidris starri	General & Buenavente, 2025	VC5N3		yes	base	hymenoptera	zoological	Halteres		10.5281/zenodo.18061143
-COL	Vombisidris thompsoni	General & Buenavente, 2025	VC5GB			base	hymenoptera	zoological	Halteres		10.5281/zenodo.18061143
+COL	Vombisidris thompsoni	General & Buenavente, 2025	VC5GB		yes	base	hymenoptera	zoological	Halteres		10.5281/zenodo.18061143
 COL	Voorwindia consimilis	Amati & Renda, 2025	V94PB			base	gastropods	zoological	Bollettino Malacologico		10.53559/bollmalacol.2025.02
 COL	Voorwindia striatissima	Amati & Renda, 2025	V942V			base	gastropods	zoological	Bollettino Malacologico		10.53559/bollmalacol.2025.02
 COL	Voragocoris jarilsoni	Carvalho-Filho, Lima & Albuquerque, 2025	V38HV		yes	xr_other	hemiptera	zoological			10.11646/zootaxa.5618.3.9
@@ -20519,7 +20519,7 @@ COL	Xylophis chenkaruppan	Narayanan, Das, Ghosh, Palot, Umesh, Gower & Deepak, 2
 COL	Xymmer paniscus	Hamer et al., 2025	V3X4C		yes	base	hymenoptera	zoological	Zootaxa		10.11646/zootaxa.5647.5.7
 COL	Xymrod pilosa	Evenhuis, 2025	V5VJT			base	diptera	zoological			
 COL	Xyphandrothrips amamiannus	Okajima & Masumato, 2025	VPX2V			base	otherinsects	zoological			
-COL	Xyphandrothrips amamianus	Okajima & Masumoto, 2025	VPX2T			base	otherinsects	zoological			
+COL	Xyphandrothrips amamianus	Okajima & Masumoto, 2025	VPX2T		yes	base	otherinsects	zoological			
 COL	Xyphandrothrips cinctus	Okajima & Masumato, 2025	VQ72D			base	otherinsects	zoological			
 COL	Xyphandrothrips cinctus	Okajima & Masumoto, 2025	VQ72C		yes	base	otherinsects	zoological			
 COL	Xyphandrothrips conjunctus	Okajima & Masumato, 2025	VPWGF			base	otherinsects	zoological			
@@ -20786,11 +20786,25 @@ COL misdated	Omalium sectum			50613239FF866C49FF0AFCE2FBFCFC39	yes		coleoptera	z
 COL misdated	Omalium smetanai			50613239FFAD6C65FF0AFD12FE41FB51	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5588.4.1
 COL misdated	Omalium tibetanum			50613239FFAB6C68FF0AFB52FC6FFEB1	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5588.4.1
 COL misdated	Podocerus offucia			0525432E54115290A814C02C34AEB37D	yes		crustacean	zoological	ZooKeys		10.3897/zookeys.1234.145826
+COL undated	Camptomorpha hoffmani			C46D87F6BB570320878DB438FDCE698C	yes		otherarthropods	zoological	Arthropoda Selecta	0136-006X	10.15298/arthsel.34.1.01
+COL undated	Cytospora ampla	Ning Jiang		1865DC0CFFEE140F5651FC7F49EFFE8F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
+COL undated	Episinus anfu			F5978F3A3A125041ADA6699BB23A50DB	yes		arachnids		Biodiversity Data Journal		10.3897/BDJ.13.e144222
+COL undated	Episinus implicatus			5BDE36B835A55D2D9588E8BA2A9A0E10	yes		arachnids		Biodiversity Data Journal		10.3897/BDJ.13.e144222
+COL undated	Episinus pseudonubilus			E6C2CC1FFF00511AA1E4367D86E52E25	yes		arachnids		Biodiversity Data Journal		10.3897/BDJ.13.e144222
+COL undated	Exidia punctata	L. Wang & C.L. Zhao		03882D09121BBF5313C00F5B59EDF7F4	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.689.1.3
+COL undated	Justicia discolor	J. R. I. Wood & R. Villanueva		9D42381A8DEF5C96BDCA90776934C26E	yes		angiosperms	botanical	PhytoKeys		10.3897/phytokeys.258.144435
+COL undated	Lecanora prolificans	Ivanovich, Hollinger & Printzen		039387EFFFB4C16A338BF8CFFD39FCF0	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.695.1.1
+COL undated	Lepraria saliersiae	E. Tripp & J. Watts		03ED879C762A906E808341A37CCA951F	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.712.3.1
+COL undated	Neoantiste yintiaoling			A31C723935BA51378794D5E5DDFC43F4	yes		arachnids		Biodiversity Data Journal		10.3897/BDJ.13.e155306
+COL undated	Penthicus khorasanicus			B11AEC76FFA6825AFF0A267CFD2368A3	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5573.1.1
+COL undated	Pertusaria rayana	E. Tripp & J. Watts		03ED879C7627906A808347317B309423	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.712.3.1
+COL undated	Scaptonyx wangi			038287A68D1EFF8AFEEDA317FD72FB04	yes		chordates		Journal of Mammalogy	0022-2372	10.1093/jmammal/gyae142
 Plazi only	Absidia urquhartii	A. Idnurm		03CDF206797EFFB9FF77FF40FCDB1953	yes		otherfungi	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.687.1.1
 Plazi only	Acervus crepusculinus	Jia Y. Lin, Zhen-Chao Liu, Zhu L. Yang & Kun L. Yang		715C87CF9730FFC1FF4FF953E29DBD4D	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.1.6
 Plazi only	Acervus stellatus	Jia Y. Lin, Zhu L. Yang & Kun L. Yang		715C87CF973DFFCFFF4FFAC3E408BFD4	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.1.6
 Plazi only	Acompomintho carmanica	Ziegler		03E08782BB3F8D6238E6550EFC02F882	yes		diptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.031
 Plazi only	Acompomintho gavryushini	Ziegler		03E08782BB3D8D6E381F5511FD5AFEF4	yes		diptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.031
+Plazi only	Acrocalymma hibisci	G.O. Weerasinghe & K.D. Hyde		637D616DFF9AFFB857CDFF05FEC1FA26	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.714.2.4
 Plazi only	Acrophotopsis paratropicalis	Williams		97295B707600FFFCFF13FDA4E64BA695	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5702.1.1
 Plazi only	Acrophotopsis pumasunam	Williams		97295B707604FFF9FF13FF59E617A41D	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5702.1.1
 Plazi only	Actenonyx whitei	Larochelle and Lariviere		9E6A3229FFEB3C1DFF02FB8856DF80C9	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.5281/zenodo.20494348
@@ -20810,7 +20824,6 @@ Plazi only	Afromystax gibberosus			E91D87C0FF91DA4B38C67B27FD28DFFC	yes		hymenop
 Plazi only	Afromystax karuraensis			E91D87C0FF96DA4838C77EE5FC28DDA1	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382425
 Plazi only	Agaricus chuxiongensis	R.L. Zhao, R.X. Dong & B. Cao		F32FEA0B002CD97D74C3248EFBD4F838	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.722.1.5
 Plazi only	Agaricus yangjiangensis	R.L. Zhao, R.X. Dong & B. Cao		F32FEA0B002ED97374C3222FFB85FDEB	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.722.1.5
-Plazi only	Agraptocoris oncotyloides			3B42813AFF2CFF62FDC7221E676DF818	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Agrypnus buxaensis			03EA8F4FFFF1F91BFF0FFC41FAD4FA6D	yes		coleoptera	zoological	Records of the Zoological Survey of India	2581-8686	10.26515/rzsi/v125/i2/2025/172475
 Plazi only	Agrypnus crenulatus			03EA8F4FFFF8F911FF2AF8A0FD14FA66	yes		coleoptera	zoological	Records of the Zoological Survey of India	2581-8686	10.26515/rzsi/v125/i2/2025/172475
 Plazi only	Agrypnus indicus			03EA8F4FFFF3F91CFCF2FAF2FD92F898	yes		coleoptera	zoological	Records of the Zoological Survey of India	2581-8686	10.26515/rzsi/v125/i2/2025/172475
@@ -20819,17 +20832,13 @@ Plazi only	Agrypnus variegatus			03EA8F4FFFF6F912FCECFC91FF1DF881	yes		coleopter
 Plazi only	Alastor angulatus			190A0E05FFF7FFE6FF0AFB2C01EBC50A	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Alastor curvatus			190A0E05FFF4FFE3FF0AFC610623C302	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Alcidodes erosa	Mithun, Mahendiran & Pooja		913587B0FFC0FFD4FF0B738A8D5220E5	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5701.4.5
-Plazi only	Allodapus sibiricus			3B42813AFF35FF7CFD9E22DE623CFE3A	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Alycus utahensis			03C02B11FFE743100EEDF9B0FBF0835A	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
-Plazi only	Amblyomma margaritae			8263FE48FF4D429DFF23FF78FC48FE22	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
-Plazi only	Amblyomma monteiroae			8263FE48FF4B429BFF23FAF8FE30F9F8	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
-Plazi only	Amblyomma mudaliari			8263FE48FF554284FF23F8B8FAE9FEB6	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
 Plazi only	Americabaetis boquiensis	Salinas		03EFED02FFFEFFEFFC51F9A4FCCCFB4F	yes		otherinsects	zoological	Papéis Avulsos de Zoologia	1807-0205	10.11606/1807-0205/2025.65.012
 Plazi only	Amphialycus walteri			03C02B11FFF143000EEDFF11FCAA835A	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
+Plazi only	Amphibambusa guangxiensis	Z.Q. Yao, K. Habib & Q.R. Li		4F107711FFE7AE27FF50F9B52D02FC77	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.4.5
 Plazi only	Amphibulus arushaensis			03C7D651FFBAB10C3AAEFBCC25B3FA2E	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956074
 Plazi only	Amphisternus hamugaway			D86A34127706FF9426B0FDD2FDA442AD	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).014
 Plazi only	Andrena aequinoctialis			03F687F8B52DFFDEFF7D2BEF461EE03A	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20381765
-Plazi only	Angochitina longicollis			8E0B87875A2D2942FC983CACDEB2FB96	yes		animals	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00364-7
 Plazi only	Annulohypoxylon chuxiongense	H.M. Hu, K. Habib & Q.R. Li		03C16713FFEAFF83FCFBA635FF75F809	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.05
 Plazi only	Annulohypoxylon coniforme	H.M. Hu, K. Habib & Q.R. Li		03C16713FFEDFF80FF4AA7D5FE52FE49	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.05
 Plazi only	Annulohypoxylon cyclobalanopsidis-glaucae	Y.H. Pi, K. Habib & Q.R. Li		03C16713FFEEFF80FFBAA195FA07FD29	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.05
@@ -20869,7 +20878,6 @@ Plazi only	Aspergillus patriciawiltshireae	Rajeshk., Harik. & Visagie		039987A1A
 Plazi only	Aspidothorax hispanicus			039D7A6841551142FCF1F9EEE19AFAB9	yes		otherinsects	zoological	Acta Palaeontologica Polonica	1732-2421	10.4202/app.01203.2024
 Plazi only	Asterina chandrahasaii	P.D. Natekar, M.R. Bhise & S.V. Kambhar		038787FCFFFCFF98FF0DFE0DFAE9F7B8	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.1.7
 Plazi only	Asterina thitei	P.D. Natekar, M.R. Bhise & S.V. Kambhar		038787FCFFFFFF98FF0DFC50FB31FE10	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.1.7
-Plazi only	Atomoscelis brevicornis			3B42813AFF26FF69FDEB21666273FE2A	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Aucomantis aetherius			76708B38A771FF84F2C2FD50A8086126	yes		otherinsects	zoological	Russian Entomological Journal	0132-8069	10.15298/rusentj.34.3.09
 Plazi only	Aureonarius baimaensis	X. Guo, Y. Fang & Y. L. Feng		3C5312136F463878FF5787AB5E62EC9B	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.706.2.2
 Plazi only	Axiagastus chandrashekarai	Salini, Kment & Roca-Cusachs		1016F1242758FFDFFF5AF8CC4838043B	yes		hemiptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5603.1.1
@@ -20882,7 +20890,6 @@ Plazi only	Bambusicola gelatinosospora	Y. Feng, Z. Y. Liu & Jian K. Liu		35975FA
 Plazi only	Bambusicola pseudodimorphae	Y. Feng, Z. Y. Liu & Jian K. Liu		AB9367A415595985A9C9E75214A6AA8B	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.118.149455
 Plazi only	Baranisobas rufoventris			03FF87C0F95CFFA296E40A39FDEEA654	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382228
 Plazi only	Batrachospora caeruleae			472F0538E97CFF97D0ECF9E0FA48A4DD	yes		protists	botanical	International Journal for Parasitology: Parasites and Wildlife	2213-2244	10.1016/j.ijppaw.2024.101020
-Plazi only	Berkeleyia condoriensis	Blake & Ravara		D90A87FCFFA21D4EFF3E18FDFDBA728A	yes		otheranimals	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5686.3.4
 Plazi only	Bettiolomyces urediniophagus	Colman, H.C. Evans, J.P.M. Araujo & R.W. Barreto		03E35D6FFFFA5C25FC89A97A1927F8A1	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.07
 Plazi only	Bimichaelia logani			03C02B11FFC743350EEDFD34FA9582F2	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Bjerkandera lecomtei	Tomsovsky, V. Sabet, Welti, P.-A. Moreau & Dumez		039F87E6FF941170FF0DFC44FAC50A9E	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.1.7
@@ -20894,7 +20901,6 @@ Plazi only	Brasixenos mikati	Benda & Straka		03B80B58E553C67DFF29FB4CFE30A921	ye
 Plazi only	Brevipterus brachypterus			8508972EFFDCE402FF93F9B40B70FD3C	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).008
 Plazi only	Brevipterus brevialatus			8508972EFFDBE400FD5AFCB50A39FE69	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).008
 Plazi only	Brevipterus dimidiatus			8508972EFFD9E401FF5CFE6709F2FB8C	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).008
-Plazi only	Buchnera kisimbai	Eb.Fisch. & Ilunga		03EE87A1FFBAFF8FFF2E0AE35D1AFA24	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.714.1.5
 Plazi only	Buellia austroindica	R. Ngangom, Nayaka, Mohabe & A.M. Reddy		03858C7C0D41FFAF6BBBFBCE807A66AE	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.3.2
 Plazi only	Buellia subhemispherica	R. Ngangom & Nayaka		03858C7C0D43FFAF6BBBFDFC84A0619E	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.3.2
 Plazi only	Buellia vizagensis	R. Ngangom & Nayaka		03858C7C0D43FFAA6BBBF8EC86A765A2	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.3.2
@@ -20902,18 +20908,18 @@ Plazi only	Bylesia brachyscleromamorpha			03A63B1FA01E4C58C893E845FA37E72F	yes		
 Plazi only	Cacomorphocerus deformis			8508972EFFDEE405FD91FBC9092DFABF	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).008
 Plazi only	Cacotemnus succinophilus			039187894D1B88431880FF3A2FC5FB3D	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).006
 Plazi only	Calibruneius micros			5F37878DFFEBFFB294BA9178FE78FBC9	yes		hemiptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956692
-Plazi only	Calocoris variicornis			3B42813AFF9EFFD1FD9C202C651FFD6B	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Calycina botanica	L. Luo & K. D. Hyde		DFD5118446AB586D9A831DC6E85755C9	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.122.158883
 Plazi only	Calycina xishuangbanica	L. Luo & K. D. Hyde		0771CB1B4C82544085D5AEA93946412D	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.122.158883
+Plazi only	Camposporium aquaticum	L. L. Liu & Z. Y. Liu		B2DCD9963D7D5E2CB02D382C8DDA919D	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.113.140684
 Plazi only	Camptopoeum paruii	Patiny and Roberts		03C287E80639FFD5BCA0C97BA9ACA760	yes		hymenoptera	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2531159
 Plazi only	Candolleomyces albogranulosus	N. Fatima, Haqnawaz & Khalid		03E687B9FFD1902E30C3FC75FB68C6EA	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.3.1
 Plazi only	Candolleomyces gregalis	P.K. Nayana & C.K. Pradeep		03A78790FF8CFF9D14BCAD9AFF6B947D	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.1.3
 Plazi only	Candolleomyces pallidosquamulosus	P. Javeed & Kiran		03E687B9FFD0902E30C3F88EFDD1C36E	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.3.1
+Plazi only	Candolleomyces yunnanensis	D.G. Zheng. & Karun.		03E8E315930DFF8FFF43FCE71DADF7DD	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.3.3
 Plazi only	Cantharis carsteni			546587B5FFF4FF91FDC00308AB07C2BB	yes		gastropods	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).008
 Plazi only	Cantharis groehni			546587B5FFF6FF97FDC00386AA9BC0C6	yes		gastropods	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).008
 Plazi only	Centrichnus dentatus			B85087A1FFF5FFD4BD14CFA73135F94D	yes		animals	zoological	Acta Palaeontologica Polonica	1732-2421	10.4202/app.01222.2024
 Plazi only	Cerceris banguiensis	DOLLFUSS		103787F1AF2EFFA1FF17FD97FD10FDE1	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956756
-Plazi only	Cerceris ockermuellerae	DOLLFUSS		103787F1AF3DFFB6FF17FC06FE56FE62	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956756
 Plazi only	Ceutorhynchus armeniacus			03B92646CA38FFF9FED6FD1C0412D75E	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.019
 Plazi only	Ceutorhynchus crassulicola			03B92646CA3BFFFBFED7F96003C6D77E	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.019
 Plazi only	Ceutorhynchus davidorum			03B92646CA3CFFFDFED1FF7B0408D75E	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.019
@@ -20922,7 +20928,6 @@ Plazi only	Chambersius thyrsus	G.W.Saunders & Kraft		03CA87D83E58FFCCFF37FE43FDD
 Plazi only	Cheilotrichia mongolica			03BA87D7FFC5FFBDFC35F92BFB51FDA0	yes		diptera	zoological	Russian Entomological Journal	0132-8069	10.15298/rusentj.34.3.06
 Plazi only	Chioneozyma fusiformis	J.J. Feng & T. Zhang		941A2971FFEEAA589421FD2CFD85FCD3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Chioneozyma ovata	T. Zhang & J.J. Feng		941A2971FFEFAA5A9790FD0CFBDEFD53	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
-Plazi only	Chlamidatus kerzhneri			3B42813AFF18FF56FD93237062EDF90A	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Chlamydonella wangi			62038792717BFFDE9F044D58D37167CA	yes		protists	botanical	Zoological Journal of the Linnean Society	0024-4082	10.1093/zoolinnean/zlaf010
 Plazi only	Choroterpes klugei	Kubendran, Vasanth & Subramanian		863C3C638A6ABE5E227A2B649B3983B9	yes		otherinsects	zoological	Records of the Zoological Survey of India	2581-8686	10.26515/rzsi/v125/i1/2025/172818
 Plazi only	Choroterpes latus	Vasanth, Kubendran & Subramanian		863C3C638A6EBE56227A2C989A6B84DD	yes		otherinsects	zoological	Records of the Zoological Survey of India	2581-8686	10.26515/rzsi/v125/i1/2025/172818
@@ -20933,6 +20938,7 @@ Plazi only	Chrysobothris bajacalifornica	Westcott		03B74E7DFF89F2258D92FA37FD58F
 Plazi only	Chrysomila saintlucia	Konstantinov, Clark and Furth		A82F3B4CFF9A186512E7FCA1FDE7FC46	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.5281/zenodo.20494571
 Plazi only	Chunxiangus shii	Luo, Xiao et Luo		230487C49462FF86F2FAFEE0FB49F937	yes		otherinsects	zoological	Palaeontologia Electronica	1094-8074	10.26879/1568
 Plazi only	Cisaris carinatus			0C3587E856578106FF3CFEF1FB95F87C	yes		hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5683.4.7
+Plazi only	Cisaris robustus	Pham & Cao		0C3587E856558102FF3CFF02FE20FEEE	yes		hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5683.4.7
 Plazi only	Cisaris rugosus	Pham & Cao		0C3587E856538100FF3CFE23FBE6FF5F	yes		hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5683.4.7
 Plazi only	Cisaris tergalis	Pham & Cao		0C3587E85651810EFF3CFEB2FDF8FD0F	yes		hymenoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5683.4.7
 Plazi only	Cleidecosta hallwachsae	Johnson		03E3878EDC72B4404B96D6ADFA3AE0B1	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.64338/im.1116.fewep
@@ -20978,6 +20984,7 @@ Plazi only	Clivina hartmanni			03F487F97331FF8A53D4A3BAFC21FD52	yes		coleoptera	
 Plazi only	Clivina margineserrata			03F487F97337FF8C53D4A6C3FE43F80A	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Clivina neglecta			03F487F97322FF9153D4A739FE48F86D	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Clivina opacielytra			03F487F97302FFB753D4A19FFF1BF9B9	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
+Plazi only	Clivina paris			03F487F97312FFA553D4A68AFE00FA75	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Clivina passimpunctata			03F487F97334FF8D53D4A737FD50FA02	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Clivina punctaticollis			03F487F97324FF9C53D4A402FD3AFD36	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Clivina similata			03F487F97320FF9853D4A577FF0BFC5C	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
@@ -20986,10 +20993,13 @@ Plazi only	Clivina trapezicollaris			03F487F9731BFFA053D4A53FFAE5F842	yes		coleo
 Plazi only	Clivina tuberculifer			03F487F97304FFBD53D4A7ABFB04F92E	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5592.1.1
 Plazi only	Colletes niui	Rameshkumar and Sardar		03E3F43AFFD7FFE1112AF436F49FFDB0	yes		hymenoptera	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2497393
 Plazi only	Colletes sahariensis			EE429460702BFF8646BA99A4FBECFACA	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382532
+Plazi only	Collybiopsis beijingensis	R.L. Zhao & W.Q. Yang		03CC87BEF407C22997DEFF22C6C8AEE2	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.1.3
 Plazi only	Collybiopsis lignicola	R.L. Zhao & W.Q. Yang		03CC87BEF408C22B97DEFA04C224A992	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.1.3
+Plazi only	Coltricia hainanensis	Xin Zhang, G.Y. Zeng & Y.C. Dai		03B987E55255FF9BFF44FDDA685EFD3C	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.702.3.3
 Plazi only	Conidiobolus srinivasanii	K.S. Pawar, P.N. Singh, S.K. Singh		0390CB2EFFA5FFEBFF38FEE4FEA0B527	yes		otherfungi	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.682.2.3
 Plazi only	Conioscypha pruni	Y. C. Liao & Maharachch.		0386492CFFFB3F4D9AE5FF14295AFCF2	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.2.4
 Plazi only	Conocybe pakistanensis	W. Akram		FD7A87E1CE338C5D87E2FAE0FD1C0BD2	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.684.1.5
+Plazi only	Cordana puerensis	P. Chia, M.Y. Han & Tibpromma		039087E70636FF8C2C90E22A6F93FDC6	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.725.2.2
 Plazi only	Cortinarius acutipes	Bidaud & J.D. Reyes		9E434D6221132724CF79BFE6FB77DBAC	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.01
 Plazi only	Cortinarius cepiformis	Bidaud, Kleine & Bellanger		9E434D622115272FCC38BB26FB52D80C	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.01
 Plazi only	Cortinarius orientiprivignipallens	Y.W. Yang, Y. Zhang & Q. Zhao		03FF8794FFD1FFB250F4F9EDF0223FD0	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.734.1.6
@@ -21002,16 +21012,19 @@ Plazi only	Cryptocephalus bimaculatithoracalis	Duan, Wang & Zhou		039587A4FFF8FF
 Plazi only	Cryptocephalus langxianus	Duan, Wang & Zhou		039587A4FFFEFF97BD83F921FAD78ECB	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5653.4.5
 Plazi only	Cryptocephalus waterbergi			03A3DB28FFBDCF7CFF047ADB51A6FE54	yes		coleoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956084
 Plazi only	Cryptocephalus wenquanensis	Duan, Wang & Zhou		039587A4FFFDFF99BD83FCA5FF59896E	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5653.4.5
+Plazi only	Cryptocephalus zhangi	Duan, Wang & Zhou		039587A4FFF3FF9BBD83FA05FB688FEB	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5653.4.5
 Plazi only	Cryptocoryneum polyramosum	X.D. Liang. & Jian K. Liu		3F48879FFFCC513CFF3574CBFE598E5D	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.1.2
 Plazi only	Cryptosphaeria jizanensis	Abdel-Wahab & E.B.G. Jones		03E287D9FFB87718FF52A91FFEF6FCB0	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.4.2
 Plazi only	Cryptosphaeria maris-rubri	Abdel-Wahab & E.B.G. Jones		03E287D9FFBE771AFF52AFD5FBB8FC94	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.4.2
 Plazi only	Cudonia cangshanensis	K.Y. Niu, Z.L. Luo & S.M. Tang		03A25E48711A166CA49EFB60FBA9FDB7	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.3.4
 Plazi only	Cudonia mongolica	T. Bau & G. Burenbaatar		03ECDC4BFFD8FFCFFF37FAABFDB9FEC4	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.683.2.6
 Plazi only	Cunaxa arabica	Mirza, Kamran and Alatawi		03B71606FF9CFF93FEF9FB23FE7F5CCC	yes		arachnids	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2474740
+Plazi only	Cuphophyllus striatus	C.Q. Wang, W.X. Xia & Ming Zhang		0398DE6D810BFF86FF33F8B6F0BDFC7F	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.2.7
 Plazi only	Curvularia nanjingensis	Lin Huang, Jia-Mei Zhao & D. W. Li		32890A52C0D052BDB74E55FCCE196262	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.125.168614
 Plazi only	Cyclosma paragua			192E6D3A55B6FF1C32DEFA79FE646526	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Cylindera amayai			03DF87C9FFC3FF9548B9FF1B8ADAF7EB	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.011
 Plazi only	Cymbella erhaiensis	Y.-L. Li		8F493D6CFFF20345FF08B64D9B50FF59	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.683.2.5
+Plazi only	Cyphellophora guangxiensis	L.X. Mi, K.D. Hyde & D.M. Hu		C37AC9301C0BFFFEFF3EF934FE29D686	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.704.3.3
 Plazi only	Cyrteumenes deplanatus			190A0E05FFC7FFD6FF0AF8C50080C42A	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Cyrteumenes laevifrons			190A0E05FFC4FFD0FF0AFD800122C01E	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Cyrteumenes propodealis			190A0E05FFC0FFCCFF0AFE140004C7C6	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
@@ -21028,6 +21041,7 @@ Plazi only	Cytospora chaenomelicola	Ning Jiang		1865DC0CFFD414355590FD9F4F68FDEF
 Plazi only	Cytospora chungenii	Ning Jiang		1865DC0CFFDA143B5590FF1F4A88FDEF	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
 Plazi only	Cytospora crassa	Ning Jiang		1865DC0CFFDB14385560FDDF4EE1FECF	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
 Plazi only	Cytospora diminuta	Ning Jiang		1865DC0CFFD9143E5560FE3F4FACFF0F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
+Plazi only	Cytospora linzhiensis	Ning Jiang		1865DC0CFFC214235591FE3F4E36FF6F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
 Plazi only	Cytospora maydis	P.C. Ding, Madhushan & Maharachch.		927524024661FFCDA199F981FC8DFCD7	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.717.2.2
 Plazi only	Cytospora megaspora	Ning Jiang		1865DC0CFFC014215590FF1F4E1AFF2F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
 Plazi only	Cytospora neolhasaensis	Ning Jiang		1865DC0CFFC614265590F9BF4F3EFC8F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.10
@@ -21066,11 +21080,9 @@ Plazi only	Diploschistes infestans	Kantvilas		AD4F87ACFF80FFFAFF72FF315D0AA11E	y
 Plazi only	Dolicheremaeus gialaiensis			03FA2748BB1AFFEE38DDF997FE5DE3D7	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/nhbq-df9f
 Plazi only	Dolicheremaeus kbangensis			03FA2748BB1FFFE538DDF8B0FA08E1C3	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/nhbq-df9f
 Plazi only	Doliops marinae			9B368782FFD0FF91B06AFAF9FBB2FB9C	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).012
+Plazi only	Dothiorella macadamiae	X. Zhang & N. Suwannar.		E589579948FE59319CC5CA861302B00C	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.113.140031
 Plazi only	Dysmerus calicicornis			03CDBC091A46FF8FFF22FD21FF3F0530	yes		coleoptera	zoological	Papéis Avulsos de Zoologia	1807-0205	10.11606/1807-0205/2025.65.018
 Plazi only	Echinodenticula allantospora	Reblova		03EFC92CE37BC510112DF819D5D4FEAF	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.08
-Plazi only	Ectenellus tibialis	Reut.		3B42813AFF15FF5BFD8F259A65CBFA96	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
-Plazi only	Eisenackitina causiata			8E0B87875A372944FC983D0CDF8DFD37	yes		animals	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00364-7
-Plazi only	Eisenackitina rimosa			8E0B87875A282945FC983C8DD82AFCD7	yes		animals	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00364-7
 Plazi only	Encyonema capixabense	Marquardt, Morais & Zorzal-Almeida		03833A4A600D433BFF78FD08FBB4B7B9	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.708.1.7
 Plazi only	Encyonema liujiangensis	Y.-L. Li		03EB87ADAE12FF91FF5CFA3ACDE8FA4F	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.726.2.4
 Plazi only	Enoclerus necator	Rifkind		038187BA2164FFFBFF06432DFEEEFC3B	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.64338/im.1163.v7hl4
@@ -21079,6 +21091,7 @@ Plazi only	Epacanthaclisis darman	Zheng, Badano, U. Aspock, H. Aspock & Liu		03E
 Plazi only	Epacanthaclisis jiazhii	Zheng, U. Aspock, H. Aspock, Hayashi & Liu		03EB87D8FFD19C5B56FFFC2DFDEAF936	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
 Plazi only	Epacanthaclisis liuyingqiae	Zheng, Badano, U. Aspock, H. Aspock & Liu		03EB87D8FFEF9C6E56FFFD84FD93FCD6	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
 Plazi only	Epacanthaclisis longwai	Zheng, Hayashi & Liu		03EB87D8FFB19C3E56FFFB0CFB61F8A2	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
+Plazi only	Epacanthaclisis tuyuezhengi	Zheng & Liu		03EB87D8FFDB9C5256FFFD15FC63FDEA	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
 Plazi only	Epacanthaclisis victor	Badano, Zheng & Liu		03EB87D8FFE29C6F56FFFC08FDB1FD0E	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
 Plazi only	Epacanthaclisis wuchaoi	Zheng, Badano & Liu		03EB87D8FFC59C4B56FFFCD9FDE4FD92	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
 Plazi only	Epacanthaclisis xiaohongae	Zheng & Liu		03EB87D8FFC79C3656FFFDCCFEF4FD47	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5657.1.1
@@ -21098,7 +21111,6 @@ Plazi only	Epiphanis ute	Otto		03AE9843260A6769FF5FCD04FAEE8A75	yes		coleoptera	
 Plazi only	Epiphanis yayoi	Otto		03AE9843260B676EFF5FCA5CFABA8B1D	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.64338/im.1143.ar7mk
 Plazi only	Eremiomyces deodarae	Q. J. Wang & S. X. Jiang		03F3AA0CE01565498FE2FF5864AFFBA6	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.1.7
 Plazi only	Euceros flagellator			405D4B50FFBBFF82FAD29144FD35FCC3	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956101
-Plazi only	Eucharicoris pallidipennis	Reut.		3B42813AFF12FF5CFDFA237D6273F8F4	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Eucymatodera amatolae			03D17D1FB4540D18ADA4C63BFA97FB7C	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5686.3.5
 Plazi only	Eucymatodera dentata			03D17D1FB4550D1FADA4C795FEDCFBCC	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5686.3.5
 Plazi only	Eucymatodera obliquefasciata			03D17D1FB4520D1EADA4C725FB04FE28	yes		coleoptera	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5686.3.5
@@ -21135,23 +21147,24 @@ Plazi only	Gallio tholos			192E6D3A55D7FF7F32DEFD2CFB126291	yes		lepidoptera	zoo
 Plazi only	Gamszarella uredinophila	Colman, H.C. Evans, J.P.M. Araujo & R.W. Barreto		03E35D6FFFF85C27FF48AE1A189AFBE1	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.07
 Plazi only	Genolevuria ovata	T. Zhang & J.J. Feng		941A2971FFDFAA6B9790FB0CFC34FBB3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Geotrichum xishuangbannaensis	E.F. Yang		B32C87C0FFC3FFB2FF5AF91CFD4003FC	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.690.2.3
+Plazi only	Gerronema sinense	L. P. Tang, W. H. Zhang & G. L. Zhang		AA4CE4A682905850BAB5422563BFDDDE	yes		basidiomycetes	botanical	MycoKeys		10.3897/mycokeys.125.164001
+Plazi only	Gibellula liaoningensis	Z.L. Liu, D.P. Wei & T.C. Wen		7D2487B3FFC17F43FF7CFF32FB45F49B	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.702.1.3
 Plazi only	Glabromichaelia vazquezrojasi			03C02B11FFCD43360EEDFA43FBD68413	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Glaciozyma ellipsoidea	T. Zhang & J.J. Feng		941A2971FFE8AA5C9760F8ACFA9AF8D3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Glaciozyma elongata	J.J. Feng & T. Zhang		941A2971FFEBAA5C942EF88CFE05F8D3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Glenea paragrisea			9768604EC823FFFBE20F51F5FEE7FD26	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).001
 Plazi only	Gloeocystidiellum yaoshanense	Y.J. Zhu & C.L. Zhao		03D92258FFDFA865809AFF10FE535F13	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.725.1.2
+Plazi only	Gloeosoma cremeum	Y.G. Zhu & C.L. Zhao		731E87F6FFD8FFD349C3AE3FFBD8FEAC	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.736.3.5
 Plazi only	Gomphonema baishaensis	Y.-L. Li		76701D13FFCECB5BFF271A018F0F24B9	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.3.2
 Plazi only	Gomphonema lepskayae	Glushchenko, Mironov, Kezlya & Kulikovskiy		03E70B69EC509D49FF310BD7FB81589F	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.726.1.1
 Plazi only	Gomphosinica chongbayongcuoensis	Y.-L. Li		401A8780FFE2882255CAFA7EFA9B0F48	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.684.1.6
 Plazi only	Gomphosinica kangmaensis	Y.-L. Li		401A8780FFE7882555CAF89FFA6A00B7	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.684.1.6
-Plazi only	Graplhymenus basalis	Reut.		3B42813AFF75FF3BFDB126BF676DFBD5	yes		angiosperms	botanical	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Gusmaomyces asteriformis	A.P. Silva, J.S. Monteiro & R.F. Castaneda		03E587E3FFAC8A6F32B3F8DDFA21FBC8	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.733.2.5
 Plazi only	Gusmaomyces barbarensis	Sant.-Ferr., J.S. Monteiro & R.F. Castaneda		03E587E3FFA98A6D32B3FB1BFC57FB58	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.733.2.5
 Plazi only	Gymnopus pseudoandrosaceus	Chun Y. Deng, J.P. Li & Antonin		976A87AB0A7EFFB6FF0059CCFCBCF7E8	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.683.3.3
 Plazi only	Gymnopus violaceigregarius	A.B. Qasmi, A. Izhar, & Khalid		0067E73BFFCA967CD28346942C3EF905	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.3.4
 Plazi only	Gyrophanopsis changlinii	W.Y. Xiao & H.M. Zhou		074CA231FFB6FFCF0DA180BDFB2FF86C	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.3.1
 Plazi only	Gyroporus swaticus	Sana & Kiran		03E387C388213525FF20FCDA4252F797	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.2.2
-Plazi only	Haemaphysalis himalaya			8263FE48FFA14271FF23FBD0FBD8FAFD	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
 Plazi only	Halamphora cantonatiana	Pottiez, Bosak, Kanjer & Zidarova		03D4AD593E0BFFC6FF4CF8EBFA58F7C5	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.717.3.1
 Plazi only	Halamphora gaiseriana	Zidarova, Pottiez, M.de Haan & P.Ivanov		03D4AD593E06FFF3FF4CF9CEFADBFD40	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.717.3.1
 Plazi only	Halamphora hamiltoniana	Pottiez, Bosak, Kanjer & Zidarova		03D4AD593E08FFF8FF4CFC9EFF77FE30	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.717.3.1
@@ -21195,18 +21208,14 @@ Plazi only	Imeria nigriscuta			03BA3B47FFFC3956FF2BD2660D387BFE	yes		hymenoptera
 Plazi only	Imeria orientalis			03BA3B47FFE2394DFF2BD4430CF27975	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956980
 Plazi only	Inocybe qiluensis	Y.G. Fan, G.H. Liu, Y. Liu		9E3487AC76262B4F79E3F92DFF1F2E43	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.683.3.2
 Plazi only	Inosperma pakistanicum	Sana & Kiran		E6567E5DFFC04F09D6D2367FFEFCFEE0	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.690.1.6
-Plazi only	Iraina periplecta			847B87A1FF36CD8D43ADF323FD1CF9D5	yes		lepidoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5616.1.1
-Plazi only	Ixodes serrafreirei			8263FE48FF0042D0FF23FE58FADFFD59	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
-Plazi only	Ixodes uruguayensis			8263FE48FF2642F6FF23FD5CFAA1FC46	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
 Plazi only	Japewiella jingningensis	Y.T. Cai & Lu L. Zhang		FF3587BF9442F52FADFDBDBFFCE2FE6F	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.702.1.9
-Plazi only	Karnyothrips capitatus			1317878EFFB4FFE3D980FC03FC90E7C2	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5578.1.1
-Plazi only	Karnyothrips inpallens			1317878EFF8AFFD8D980FC70FD90E472	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5578.1.1
+Plazi only	Jennwenomyces guizhouensis	D. Xiong & Y.Y. Chen		03DB87BBFF966C78FF03FD2CFE25498E	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.694.1.3
+Plazi only	Junewangia guizhouensis	F. Gao, T.H. Tang & J. Ma		AA65135DFF95FFD3FF78FF6AFDC7FAF0	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.721.3.7
 Plazi only	Knufia elegansiana	Stoppiello & Coleine		03BA3C43FFF63B04FFF6FE9AFEB3FCAD	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.11
 Plazi only	Kurtzmanomyces lichenum	Turchetti & Muggia		03BA3C43FFF53B04FF06FF1BFB57F84D	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.11
 Plazi only	Lactarius battagramensis	Khan M.B., Fiaz & Khalid		03A8430BFF94464240B1F944FCF5F848	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.2.2
 Plazi only	Lactarius swaticus	Sana & Kiran		03BDEF4DFFD6D733FF3BAB87FA3BEFE0	yes		chordates	zoological	Phytotaxa	1179-3163	10.11646/phytotaxa.690.1.4
 Plazi only	Lactifluus khasianus	D. Chakr., A. Ghosh & D. Tudu		F56D8795154FFFA290CB6AFAFAC0F905	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.4.4
-Plazi only	Lambdachitina bipedata			8E0B87875A2C2940FF223CEDDEB3FCB7	yes		animals	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00364-7
 Plazi only	Laminamichaelia knowltoni			03C02B11FFAD435A0EEDFC03FB198216	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Lecanicillium hemileiae	Colman, H.C. Evans, J.P.M. Araujo & R.W. Barreto		03E35D6FFFFF5C2CFCF9A37A1F3AFAE1	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.07
 Plazi only	Lecanoropsis austrocascadensis	Hollinger & Ivanovich		039387EFFFADC160338BFA44FE6BFC06	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.695.1.1
@@ -21249,8 +21258,6 @@ Plazi only	Leptophloeus shoshone	Thomas and Schnepp		03F4763FE250A622BAE9F9A71DF
 Plazi only	Leucangium cascadiense	Lemmond & M.E. Sm.		191F879C9C47FF879B641C77A64B4F69	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.02
 Plazi only	Leucangium oneidaense	Lemmond, M.E. Sm. & DeSanto		191F879C9C41FF8598251E37A6364B89	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.02
 Plazi only	Leuceta conspicua			504AC11A9E3DC13BBDBDC701297D0FEC	yes		otheranimals	zoological	Zoological Journal of the Linnean Society	0024-4082	10.1093/zoolinnean/zlae041
-Plazi only	Leucopterum asanovae	Vinokurov		3B42813AFF08FF46FDF725376253FB2C	yes		angiosperms	botanical	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
-Plazi only	Leucopterum nanophyti	Vinokurov		3B42813AFF09FF47FDF523356255F942	yes		angiosperms	botanical	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Lichenopeltella sakhalinensis	Zhurb.		03ED87CB7032FFBAFF7FFB622A49A5A1	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.712.2.7
 Plazi only	Limacella urbana	L. Fan & H.M. Ji		038687B6A428FFFE4E99F6B9FB3AFBB4	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.714.3.3
 Plazi only	Lindra pindra			192E6D3A55B4FF1C32DEFE55FCAA621D	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
@@ -21260,7 +21267,6 @@ Plazi only	Litharchaeocystis centparatethianus	Ehrman		390C48005508BF0DFCC3B5A3A
 Plazi only	Lyomyces ruiliensis	Q.Q. Jiang & C.L. Zhao		113987F4670FFFFAFF3377B11DA09563	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.731.3.1
 Plazi only	Lyreneis undulata			03C48792FFDC67189BCE4A7BFAAF4D42	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.1.1
 Plazi only	Macrocheles karkomensis	Rueda-Ramirez & Krantz		03FA87E2E30D686DFE766EE5FC3DFC06	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/wc1d-p9la
-Plazi only	Malacocoris transbaicalicus			3B42813AFF3AFF74FD94262F65E9FC1C	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Malagassodynerus concolor			190A0E05FF8CFF98FF0AFD9606F5C206	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Malagassodynerus monstruosus			190A0E05FF8AFF95FF0AFB6D0153C5DE	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
 Plazi only	Malagassodynerus pulcher			190A0E05FF87FF96FF0AFBD500E8C6CA	yes		hymenoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5705.1.1
@@ -21315,18 +21321,19 @@ Plazi only	Minorpa xiaomizha			6658A86FFF842110FC18FDE5FA700B7F	yes		otherinsect
 Plazi only	Minorpa zhongling			6658A86FFF862113FEE6FADCFD460B3F	yes		otherinsects	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.029
 Plazi only	Moeris nana			192E6D3A55D6FF7F32DEFB46FBE166AF	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Myagrus telnovi			03F78A1D9D48A01BFDB330B7BC6CFAE9	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).016
+Plazi only	Mychonastes koreanus	H. Lee, T. Kim, & J. Ki		D14C8E3AFFEBFFB3FF3EFB7F32D7544A	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.693.4.1
 Plazi only	Mycobernardia tenuis	Y.L. Deng & C.L. Zhao		03F887E799420802FF2DF8D7FE3AF8FA	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.706.1.2
 Plazi only	Myotis guarani			B66AF64F78606E05FBD6F8F441F5F917	yes		chordates	zoological	Journal of Mammalogy	0022-2372	10.1093/jmammal/gyaf016
 Plazi only	Myriospora kunyuensis	J.X. Wang & L. Hu		03EC5341FB2DF04DFDF0E0276E24AB72	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.708.1.6
 Plazi only	Navicula fuxianensis	Y.-L. Li		038A8796F806EF54FF4543464467FED9	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.705.3.5
 Plazi only	Neactenonyx mcfarlani	Larochelle and Lariviere		9E6A3229FFE73C11FF02FC3653A68155	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.5281/zenodo.20494348
 Plazi only	Neactenonyx sharpi	Larochelle and Lariviere		9E6A3229FFE13C17FF02FC0653D4812C	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.5281/zenodo.20494348
-Plazi only	Neandrothrips tonesai			0A01879CD01E02275EC8D11888FCFD77	yes		otherinsects	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5608.1.1
 Plazi only	Neocamarosporium halocnemi	Safi & M. Mehrabi-Koushki		03952B22FF94FFEAFF34FF55FE33D803	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.2.1
 Plazi only	Neocamarosporium suaedae	Safi & M. Mehrabi-Koushki		03952B22FF9BFFEAFF34FC33FCFBDC1F	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.2.1
 Plazi only	Neocosmospora reticulatae	X.E. Xiao, H.Y. Li & Crous		891387F9F971202FBA8DFE8B466A65A5	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.12
 Plazi only	Neocosmospora unshiu	X.E. Xiao, H.Y. Li & Crous		891387F9F9732022BA8CF94B460160A5	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.12
 Plazi only	Neodeightonia guineensis	Y.R. Xiong, Manawas. & K.D. Hyde		4C4D87CFFF9693044EDAFB743CE5FE89	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.1.6
+Plazi only	Neomyrmecridium sichuanense	Y.P. Chen & Maharachch.		039B878C9902FFDF9BE3FF65493BFD92	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.2.1
 Plazi only	Neopyrenochaetopsis machili	Y.Z. He		038187E49862FFDF77DEA9D1FCE5FDA3	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.3.3
 Plazi only	Neoseiulella pentaporus	Doker, Robin and Kaur		03B487C76B68FFF7FE2CE667FC0DFBFD	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/wpop-gesj
 Plazi only	Nesosteropus breiti			E84BC33D225EFFBDFCF1FE01DC3DE096	yes		coleoptera	zoological	Fragmenta entomologica	2284-4880	10.13133/2284-4880/1730
@@ -21338,7 +21345,6 @@ Plazi only	Nipponocalisius niger			5F37878DFFEDFFB694BA966EFC85FE34	yes		hemipte
 Plazi only	Nitella hollerbachii	R. E. Romanov, V. Yu. Nikulin		9211C220FFD2FFF3D3FAFCE5FE5D073C	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.3.1
 Plazi only	Norestheria franconica			BC1A879EB722372EFC3CE8B3FD9DFC72	yes		crustacean	zoological	Palaeontologia Electronica	1094-8074	10.26879/1564
 Plazi only	Nupela mongolica			03ED2104FFD5FFDAC5E7FCBD42E11464	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.2.4
-Plazi only	Nyctidia moesta	Reut.		3B42813AFF03FF4EFDB8217D6510FE3C	yes		angiosperms	botanical	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Oberea cabrasae			85148052FFFB701E2DBAFCB4FD24E6C4	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(1).009
 Plazi only	Odontoalycus exoculo			03C02B11FFFE43080EEDFAB3FC628438	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Oecomys hiceae			A43787874B79FFC552DEFF32FE25F8EF	yes		chordates	zoological	American Museum Novitates	0003-0082	10.1206/4038.1
@@ -21356,6 +21362,7 @@ Plazi only	Osmylus flaviantennatus	Li, Zheng, Wang and Liu		03A987D1FFDE3A139F1E
 Plazi only	Osmylus gaoligongensis	Zheng, Li, Wang and Liu		03A987D1FFC23A169F120F96930AFA9D	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
 Plazi only	Osmylus qinlinganus	Li, Zheng, Wang and Liu		03A987D1FFC73A1B9F780CF79121FDD0	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
 Plazi only	Osmylus trituberatus	Li, Zheng, Wang and Liu		03A987D1FFC83A199F070DBF9337F9AA	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
+Plazi only	Osmylus verticalis	Li, Zheng, Wang and Liu		03A987D1FFCD3A1C9F690F969346FC19	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
 Plazi only	Osmylus wenii	Zheng, Li, Wang and Liu		03A987D1FFCF3A239F510CA490C0FE89	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
 Plazi only	Osmylus xiaohongae	Zheng, Li, Wang and Liu		03A987D1FFF03A219F070E55967EFA9C	yes		otherinsects	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2468673
 Plazi only	Pachygnathus americanus			03C02B11FFFA43070EEDFC2EFBB4845C	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
@@ -21370,7 +21377,6 @@ Plazi only	Parasouspohubia gorensis	Patgar, Betageri & Kotresha		776687ABE632FFB
 Plazi only	Parastethorus pinicola			E87887961A06EE08FE579C351827FEC2	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.021
 Plazi only	Parasynnemellisia khasiana	Pratibha, Bhat & Prabhug.		03AD8C3AFFDCB93F22AFA78C56C1FB3E	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.732.1.6
 Plazi only	Paratethyphoca libera			03B787FFFF9C6C0E61DFF980FC06F99F	yes		chordates	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00372-7
-Plazi only	Parectropa clethrata			847B87A1FF41CDFA43ADF57EFCAFFB05	yes		lepidoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5616.1.1
 Plazi only	Parevania flavofacies			891587AE8816FFB2EBA2FB657D5FFD50	yes		hymenoptera	zoological	Russian Entomological Journal	0132-8069	10.15298/rusentj.34.1.11
 Plazi only	Patelloida parva			367AF951FFE5FFEA6D63FD3F921FFCB0	yes		gastropods	zoological	Zoological Studies	1810-522X	10.6620/ZS.2025.64-26
 Plazi only	Peliosanthes pseudoreflexa	H. Z. Feng		D700997AFF91FF97ADACEE8BB373FD0A	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.2.6;10.11646/phytotaxa.701.3.9
@@ -21393,11 +21399,13 @@ Plazi only	Penthicus shokhini			B11AEC76FFCF8232FF0A24AFFAD96AC8	yes		coleoptera
 Plazi only	Penthicus telnovi			B11AEC76FFBE8243FF0A2548FD4A68FD	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5573.1.1
 Plazi only	Penthicus zarudnyi			B11AEC76FFBB824EFF0A26EBFE7D6A81	yes		coleoptera	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5573.1.1
 Plazi only	Perichares cosnipata	Suenia-Bastos, O. Mielke & Casagrande		0D3D1A24EB60FFA38F2D04C8FE7810F3	yes		lepidoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.015
+Plazi only	Periconia motuoensis	B.B. Sun, S.C. He & Q. Zhao		F22E84601757AF7DFF45B2DE3A84FBF7	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.693.2.2
 Plazi only	Petralycus obtusicornis			03C02B11FFA243460EEDF9FFFAC884CA	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Petrophila complexa	Stoppiello & Selbmann		03BA3C43FFF53B02FCC7FBBAFE94FE6D	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.11
 Plazi only	Phaeoclavulina aurantilaeta	P.T. Deng & P. Zhang		771E87A3FFB3FFB81D9F06BD71E0FB16	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.4.1
 Plazi only	Phaeocytostroma saprophyticum	P.C. Ding, Madhushan & Maharachch.		8A480A63FFA1FFCA7D949DECFD8BFD24	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.1.1
 Plazi only	Phaeoisaria parallela	Reblova		03EFC92CE367C5141293F9D9D406FC6F	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.08
+Plazi only	Phaeoisaria yadongensis	Y. Li, S.C. He, & Q. Zhao		03E708045F35FFDAFF4CBECCFE87FAC1	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.710.3.2
 Plazi only	Phaeotremella nansenii	T. Zhang & J.J. Feng		941A2971FFD1AA659790FEADFB8BFEB3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Phaeotremella polaris	T. Zhang & J.J. Feng		941A2971FFD2AA659760FF0DFDE7FED3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Phanerochaete flavissima	Y.C. Li & C.L. Zhao		3C5A87B1FF8EFFA477F8FB54FFE8EC74	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.2.3
@@ -21406,11 +21414,13 @@ Plazi only	Pheretima balerensis	Hong and James		65628C14FF965B323C6C01F2FCDDFA6F
 Plazi only	Phyllactinia passiflorae-adenopodae	R. Gregorio-Cipriano, D. Gonzalez & Ramos		03D687A5FFB3FFE2FF70FB2F9018FED0	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.2.8
 Plazi only	Phyllactinia sennae	R. Gregorio-Cipriano, Ramos & D. Gonzalez		03D687A5FFB5FFE1FF70F92F9236F828	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.2.8
 Plazi only	Phylloporia oropheae	Y.Y Shao, H.F. Zheng & F.C. Huang		03B387D7F116FFDBA4B4FB00749AFD34	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.693.3.3
+Plazi only	Phyllosticta rhododendri	M. Y. Zhang, Z. X. Zhang & X. G. Zhang		A7908DF2AEAB5FA7821D8A0588E45590	yes		ascomycetes	botanical	MycoKeys		10.3897/mycokeys.118.153609
 Plazi only	Physarum fragile	A. Vlasenko		03A22263FFBBE52AFF3BFAAC1719FEF9	yes		eukaryotes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.702.2.9
 Plazi only	Picolistrus flavoapicalis	Y. Yang & Miao		E4C0628662AC5BAB9BDD48336AFB92FD	yes		coleoptera	zoological	Biodiversity Data Journal		10.3897/BDJ.13.e156603
 Plazi only	Piskurozyma viscida	T. Zhang & J.J. Feng		941A2971FFD0AA629421FE6DFB97FBF3	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Plakoribates cernekensis			03A1B33FFFC42256EE99841992C2F1CD	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/cnt5-mgbd
 Plazi only	Planothidium paisiusii	Tseplik, Glushchenko, Maltsev, Genkal, Iurmanov & Kulikovskiy		91653536FFA2D156FF21F98EFCE9FE50	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.701.2.3
+Plazi only	Platygramme guizhouensis	Wei Wu, Shu H. Jiang & S.B. Fu		C43C534C0B44057CFF2DFF02FBEDA9BA	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.722.3.6
 Plazi only	Platylabops caucasicus	RIEDEL		03E5879EFFD4FFB0FF57FC2A82CA24D7	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.16956170
 Plazi only	Platymystax chingolaensis			E91D87C0FF9CDA5F38C67B71FC74DF99	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382425
 Plazi only	Platymystax glabrotibialis			E91D87C0FF82DA5A38C77D08FEF7DFF4	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382425
@@ -21432,12 +21442,12 @@ Plazi only	Pluteus ursulus	E.F. Malysheva		B1530138FFFE6F42FF27FAA96867F9B3	yes	
 Plazi only	Pluteus vanuatuensis			03AC8791FFA9591EFF7DFF5714C2FBE5	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.709.1.1
 Plazi only	Pluteus wahei			03AC8791FFA05926FF7DFE7412D0FEFA	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.709.1.1
 Plazi only	Polazzodus mihalyfii			03D1103DD935FF98FFC2FE81EFEACA2E	yes		chordates	zoological	Acta Palaeontologica Polonica	1732-2421	10.4202/app.01279.2025
-Plazi only	Polymerus ammosovi	Vinokurov		3B42813AFF50FF1FFD8C26A36305FB82	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Polyporus sinosquamosus	L. Zhuang, Y.C. Dai & K.Y. Luo		03E687E43771FFADFF4FFF6EFD8AFE62	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.1.8
 Plazi only	Pricozyma crymophila	T. Zhang & J.J. Feng		941A2971FFDEAA699760FF0DFBC2FB93	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
+Plazi only	Proliferodiscus ailaoensis	L. Luo & K.D. Hyde		1856879CFFFAFFA4F7D1FF66A0DD69EA	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.682.3.3
 Plazi only	Prostomis comvalensis			6B6087E1B46CFFAB9638FC91FD5FBB44	yes		coleoptera	zoological	Baltic Journal of Coleopterology	1407-8619	10.59893/bjc.25(2).006
 Plazi only	Proteaceaefolia araucoensis	R.J.Carp. & McLoughlin		0F7BEE76FFF9FF841109FC3BFA04FF55	yes		angiosperms	botanical	Australian Systematic Botany	1446-5701	10.1071/SB24033
-Plazi only	Psallus opacus	Reut.		3B42813AFF6EFF20FDA124DB622DF921	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
+Plazi only	Protomerulius wumengshanensis	Z.R. Gu, H.M. Zhou & C.L. Zhao		03E42C11EF137965FF41F8917CE56750	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.716.1.4
 Plazi only	Pseudanostirus nabozhenkorum			03A6E870FC1C5C70FE89BC32421F308E	yes		coleoptera	zoological	Russian Entomological Journal	0132-8069	10.15298/rusentj.34.3.07
 Plazi only	Pseudechiniscus rosinae			03F387F5AB3FFFDFFF0D60E2A291340B	yes		otheranimals	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5686.4.6
 Plazi only	Pseudeurotium lichenicum	Selbmann & Muggia		03BA3C43FFF33B03FF06FDDAFD1CFDCD	yes		ascomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.11
@@ -21464,6 +21474,7 @@ Plazi only	Quartusmichaelia lanceolata			03C02B11FFDA43290EEDFF11FE098312	yes		a
 Plazi only	Quartusmichaelia plumata			03C02B11FFDB43270EEDFB48FEA280DD	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5602.1.1
 Plazi only	Racta iria			192E6D3A5408FEA132DEFB2DFAB6672D	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Radulomyces tongbiguanensis	J.H. Dong & C.L. Zhao		03F28796B958FFDEFF28FF33FE4EFEF7	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.696.3.1
+Plazi only	Ramariopsis eburnea	J. L. Wei & T. Bau		691887A8FFD4FFC5FF19F8A32F86E21A	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.705.1.6
 Plazi only	Ramariopsis nivea	J. L. Wei & T. Bau		691887A8FFD2FFC4FF19FC472F08E1D8	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.705.1.6
 Plazi only	Reicheiodes kuankong			A44087B8FFE4D446FF4B3A66FDEFFC37	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.005
 Plazi only	Reicheiodes ursinus			A44087B8FFE5D446FF333A65FB41F817	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.005
@@ -21474,7 +21485,6 @@ Plazi only	Rhamphoriopsis uniseptata	C. Pitakpattanakul, M.Y. Han & Tibpromma		0
 Plazi only	Rhinibius narizinhoae	Bassini-Silva and Jacinavicius		0B7C87DFFFB5FFBE1DD1D4BA6A605D31	yes		arachnids	zoological	Journal of Natural History	1464-5262	10.1080/00222933.2025.2554186
 Plazi only	Rhinolophus webalai	Patterson, Dick, Bartonjo, and Demos		03B1096AFFF46927A8D74E8CFD68FCE7	yes		chordates	zoological	Journal of Mammalogy	0022-2372	10.1093/jmammal/gyae085
 Plazi only	Rhinoppia chuleuijungi			742A87CFBE0B432BB5DBFA9A16FDDA8D	yes		arachnids	zoological	Acarologia	2107-7207	10.24349/kt8v-mbl6
-Plazi only	Rhipicephalus phthirioides			8263FE48FF6C42BCFF23FBD0FC37FA99	yes		arachnids	zoological	Zootaxa	1175-5334	10.11646/zootaxa.5606.1.1
 Plazi only	Rhytidhysteron juglandis	Y. Zhang		03DE1744FFE7FFE4FF4EFC98769CBC43	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.705.1.2
 Plazi only	Rictichneumon armeniacus			03FF87C0F954FFAD96E40B6EFD3EA622	yes		hymenoptera	zoological	Linzer biologische Beiträge	0253-116X	10.5281/zenodo.20382228
 Plazi only	Ripartites subtropicus	Z.M. He & Y.Z. Yang		03997179FFC5FF9EC7DBFB23FDD3291F	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.705.1.4
@@ -21534,10 +21544,6 @@ Plazi only	Stenopsychodes unguibus			7C2387B89B7AFFFAFCB7FA4B970A61F3	yes		trich
 Plazi only	Stereum tongbiguanense	M. Chen & C.L. Zhao		8C7187B49410FF88E6BEE31D68ACF8C4	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.731.1.4
 Plazi only	Stethorus takakoae			E87887961A13EE1AFC359F2C1E8DFCC2	yes		coleoptera	zoological	Acta Entomologica Musei Nationalis Pragae	1804-6487	10.37520/aemnp.2025.021
 Plazi only	Stevenaltica parvarotunda	Bown, Clark and Konstantinov		03B66C44FFD12079FF2BFBB9FBBEFCD7	yes		coleoptera	zoological	Insecta Mundi	1942-1354	10.5281/zenodo.20336289
-Plazi only	Sthenarus interruptus	Reut.		3B42813AFF61FF2FFD96262F6232FC31	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
-Plazi only	Sthenarus niveoarcuatus	Reut.		3B42813AFF61FF2FFDE423266211F94A	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
-Plazi only	Sthenarus pallidipes	Reut.		3B42813AFF61FF10FD9F21DD6297FD54	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
-Plazi only	Sthenarus potanini	Reut.		3B42813AFF5EFF10FD8725C465EDFA9E	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Storchia brevisetosa			03F587A45F58FFA13B63FDC5FEE048A2	yes		arachnids	zoological	Acarological Studies	2667-5684	10.47121/acarolstud.1705723
 Plazi only	Strangospora himalayana	Vish. Kum., Upreti, Nayaka & Y.P. Sharma		03889413FFB4FE15FF0CF80AFE80B6E0	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.694.3.9
 Plazi only	Suillus kovalenkoi	Zvyagina & Sazanova		90101734FFEB2A76FF7B5F8882E8D0A1	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.702.3.1
@@ -21564,16 +21570,13 @@ Plazi only	Tonalteca adelaida	Cruz-Lopez		03C49E5BFFC3FE73005738A2FE3BB0C6	yes		
 Plazi only	Tongdulepis concavus			03A887937D16FFD2E191FBCBA8E0F8B2	yes		chordates	zoological	Swiss Journal of Palaeontology	1664-2384	10.1186/s13358-025-00349-6
 Plazi only	Topeliopsis obscura	Kantvilas		AD4F87ACFF88FFF5FF72FBFE5C93A6DB	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.2.1
 Plazi only	Topeliopsis scopulana	Kantvilas		AD4F87ACFF8EFFF5FF72FE4D5BAAA1AB	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.715.2.1
-Plazi only	Trachelonotus unifasciatus	Reut.		3B42813AFF2EFF60FDF6262F649BFC2D	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Trichia insularis	Bortnikov, S.L. Stephenson, Prikhodko & Novozh.		46788784AF0DFFCF4AEAFD0299B83288	yes		crustacean	zoological	Phytotaxa	1179-3163	10.11646/phytotaxa.698.1.5
 Plazi only	Trichia novozhilovii	A. Vlasenko		03AC87F6FF96871CFF3AFF18FF56B109	yes		eukaryotes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.722.2.4
 Plazi only	Trichoderma cavernicola	X.F. Liu, Karun. & Tibpromma		03BB2262FF8EFF92FF15E845FE4FFEFF	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.694.2.2
 Plazi only	Tricholosporum tamilnaduense	Kumar M, Agnes K. A & Nivetha M		03DCB5350721FFE4FF41F729FF38F94D	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.690.2.6
 Plazi only	Trichopezizella xizangensis	H.L. Su, Q. Zhao & K.D. Hyde		03B987F5FFB3FF6045E8FA497CF0B062	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.734.3.3
-Plazi only	Trigonotylus antennalis			3B42813AFFDEFF90FDFA262F6519FC56	yes		hemiptera	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1032.3137
 Plazi only	Trimma taipinensis			039B87C2FFA1B5400F9B95506FE2FCC3	yes		chordates	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5738.1.4
-Plazi only	Triplaris inflatocalyx	Brandbyge		1E4887E69854FFEB52840042FA9EF94B	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.2.1
-Plazi only	Triplaris megalocalyx	Dugand		1E4887E69855FFEA528406E2FBEEFE87	yes		angiosperms	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.700.2.1
+Plazi only	Triseptatospora fargesia	F.H. Wang & C.L. Yang		702187C0FFE3FFF3FF60FF2DB985FE7E	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.730.3.2
 Plazi only	Trispongiosus hui	Zhang, Yao, & Liu		03FD87F7FFE99007FC81FCD54AEBF999	yes		hemiptera	zoological	Acta Palaeontologica Polonica	1732-2421	10.4202/app.01225.2024
 Plazi only	Trochus parvus			03F4DC9CAE6E5DA5AB52C58DAE6E6757	yes		gastropods	zoological	ZooKeys		10.3897/zookeys.1264.167854
 Plazi only	Trypanosoma larimichthysi			03E760035168FFB4FFB2AAF7FBD2F86A	yes		protists	zoological	Parasite	1776-1042	10.1051/parasite/2024078
@@ -21592,13 +21595,12 @@ Plazi only	Typhoctes colombiensis	Brothers		A66E8797D172FFAFFF0AAEFB0C8AC344	yes
 Plazi only	Typhoctes jamaicensis	Brothers		A66E8797D174FFADFF0AAC060CB6C4C0	yes		animals	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5633.1.6
 Plazi only	Typhoctes tayronensis	Fernandez		A66E8797D170FFA8FF0AABCB0B80C6E9	yes		animals	zoological	Zootaxa	1175-5326	10.11646/zootaxa.5633.1.6
 Plazi only	Ulva carsoniae			F77287B4404EFFAFFC8BB4AFFE19FD7B	yes		algae	botanical	Botanica Marina	1437-4323	10.1515/bot-2025-0011
-Plazi only	Undefined-F undefined			03D4F01AFFBF9E7A3C35FB4AFEBDE06B	yes		othermolluscs	zoological	European Journal of Taxonomy	2118-9773	10.5852/ejt.2025.1018.3069
 Plazi only	Vandijckomycella cardariae	M. Karimi & M. Mehrabi-Koushki		039B87F7FFADBC30FF4413BDFA96EDE4	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.722.2.5
-Plazi only	Vinius panamius			192E6D3A55C0FF6932DEF954FCAA6058	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Virescentia dinghuensis	HAN & XIE		DA1E8783FF9C076EFF742898FDB7FB5F	yes		algae	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.718.1.4
 Plazi only	Virga marmolius			192E6D3A540FFEA432DEF92FFCCF6109	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Virga radiolius			192E6D3A540FFEA732DEFE59FD9F62AC	yes		lepidoptera	zoological	Insecta Mundi	1942-1354	
 Plazi only	Volvariella alba	Ijaz, Bilal & Jabeen		1951D216FFB16A76FF6E2B8FFADDFB9E	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.2.3
+Plazi only	Volvariella deceptiva	Consiglio & Sevcikova		A01487E4FFDEFFEFFF2EF9B5F7D6FB1E	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.680.1.1
 Plazi only	Volvariella izmirensis	Kaygusuz & Knudsen		A01487E4FFD5FFE9FF2EFF15F13FF8CE	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.680.1.1
 Plazi only	Volvariella nodosicystis			A01487E4FFAFFF91FF2EFC75F6F9FE26	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.680.1.1
 Plazi only	Volvariella pilosipilea			A01487E4FFADFF91FF2EFE35F7AFF9CA	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.680.1.1
@@ -21606,12 +21608,11 @@ Plazi only	Volvariella ranulicystis	Kaygusuz, J. L. Siquier, G. Ferisin		A01487E
 Plazi only	Volvariella roseostriata	Jabeen & Ijaz		1951D216FFB36A7AFF6E2F9CFDC0FE9C	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.691.2.3
 Plazi only	Volvopluteus deliciosus	Chuan H. Li & T.H. Li		8D0587F7FFEB2676A280FE21FBEEFDD7	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.683.3.6
 Plazi only	Volvopluteus striatellus	L. Fan & J.H. Li		C95DD66EFF97FFCC19C4FF3B1EC3FECA	yes		basidiomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.736.1.7
-Plazi only	Vombisdris thompsoni			29228790FFFA0B6E2CC1BA7FFDEBFD64	yes		hymenoptera	zoological	Halteres	2348-7372	10.5281/zenodo.18061143
 Plazi only	Waltergamsia xishuangbannaensis	R.F. Xu & Tibpromma		03BF102FFFA1266AF1A9E0E95293BEEA	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.682.2.2
 Plazi only	Xiangyanghongia terricola	T. Zhang & J.J. Feng		941A2971FFD1AA64942EFB8DFBC4FE10	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Xiuguozhangia sahyadriensis	Rajeshk., O.P. Sruthi, Reblova & R.F. Castaneda		9D72F01C00532F16FF396BEAA1A9F7F3	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.3.2
 Plazi only	Xuelongia filamentosa	T. Zhang & J.J. Feng		941A2971FFEBAA5F9790F9CDFB51F930	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03
 Plazi only	Xylaria sanmartinii	Raymundo, Sanchez-Flores, Mart.-Pineda & R. Valenz.		D93987CF5D46FFA6FF6C0332FE58FEF1	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.711.1.4
 Plazi only	Xylochrysis guttulata	Y. Xiao. & Jian K. Liu		9220D30B81573908FF6CE7F3BCC5FB94	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.698.1.4
-Plazi only	Xyphandrothripss amamianus			0A01879CD01402295EC8D5318E8CFD77	yes		angiosperms	botanical	Zootaxa	1175-5334	10.11646/zootaxa.5608.1.1
+Plazi only	Xylolentia bambusae	H.J. Zhao, W. Dong & K.D. Hyde		03939C3EFF81675E39C5F93218FE210F	yes		ascomycetes	botanical	Phytotaxa	1179-3163	10.11646/phytotaxa.681.2.6
 Plazi only	Yunzhangia cylindrica	T. Zhang & J.J. Feng		941A2971FFECAA579760FCADFF77FC53	yes		basidiomycetes	botanical	Persoonia	1878-9080	10.3114/persoonia.2025.55.03

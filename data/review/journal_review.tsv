@@ -4,7 +4,7 @@ Anais Acad. Brasil. Ci	journal	Anais da Academia Brasileira de Ciências		botani
 Annales Zoologici (Warszawa)	journal	Annales Zoologici		place
 Annales Zoologici Fennicae	journal	Annales Zoologici Fennici		misspelt
 Annals of the Upper Silesian Museum (Entomology)	journal	Annals of the Upper Silesian Museum in Bytom, Entomology		variant
-Annals of the Upper Silesian Museum in Bytom, Entomology	journal	Annals of the Upper Silesian Museum in Bytom, Entomology		keep the place: it names the journal
+Annals of the Upper Silesian Museum in Bytom, Entomology	journal	Annals of the Upper Silesian Museum in Bytom, Entomology	0867-1966;2544-039X	keep the place: it names the journal; ISSN: Wikidata Q21385099
 Ber. Bayer. Bot. Ges	journal	Berichte der Bayerischen Botanischen Gesellschaft		botanical abbreviation
 Boletin de la Sociedad Entomologia de Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa		misspelt
 Boletin de la Sociedad Entomologica Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa		variant
@@ -87,3 +87,57 @@ Zoologicheskii Zhurnal	journal	Zoologicheskii Zhurnal		transliteration
 Zoologichesky Zhurnal	journal	Zoologicheskii Zhurnal		transliteration
 Zoologičeskij žurnal	journal	Zoologicheskii Zhurnal		transliteration
 Zoosystematics Rossica	journal	Zoosystematica Rossica		misspelt
+doi:10.15298/rusentj	journal	Russian Entomological Journal	0132-8069	Crossref files the rusentj DOIs under Euroasian Entomological Journal (1684-4866); vol. 34 of 2025 is the Russian Entomological Journal's
+Revue de Faunistique, Taxonomie et Systématique morphologique et moléculaire	journal	Faunitaxys	2970-4960;2269-6016	Faunitaxys' subtitle, read as the title (DOIs 10.57800/faunitaxys)
+Journal of Insect Diversity	journal	Journal of Insect Biodiversity and Systematics	1011-9035	Disney 2025, 11(4): 911-963: no journal has this title; volume and pages fit JIBS (11(2): 437-453 in 2025, Crossref)
+J. Fungi	journal	Journal of Fungi	2309-608X	abbreviation, not an author initial before Fungi
+Swiss Journal of Paleontology	journal	Swiss Journal of Palaeontology	1664-2376;1664-2384	misspelt
+Historica Naturalis Bulgarica	journal	Historia naturalis bulgarica	2603-3186	misspelt
+Papeis Avulsos do Departamento de Zoologia, Secretaria da Agricultura, São Paulo	journal	Papéis Avulsos de Zoologia	0031-1049;1807-0205	former title, same ISSN
+Bulletin of the National Museum of Natural Sciences, ser. A	journal	Bulletin of the National Museum of Nature and Science. Series A, Zoology	2434-091X	misspelt; a Japanese crab (Ogasawara), so the Tokyo museum's bulletin
+Persoonia	journal	Persoonia - Molecular Phylogeny and Evolution of Fungi	0031-5850;1878-9080	print and online ISSN (Wikidata)
+Insecta Mundi	journal	Insecta Mundi	0749-6737;1942-1354;1942-1362	print and online ISSNs (Wikidata)
+Austral. Orchid Res	series	Australian Orchid Research		monograph series of the Australian Orchid Foundation; vol. 7 is one book
+New Taxa and New Names	series	New Taxa and New Names		S.S. Ying's own monograph series (vol. 8)
+Series Monographiae Ciliophorae	series	Series Monographiae Ciliophorae		monograph series
+The Coleopterists Society Monographs, Patricia Vaurie Series	series	The Coleopterists Society Monographs, Patricia Vaurie Series		monograph series
+Erforschung Biologischer Ressourcen der Mongolei	series	Erforschung Biologischer Ressourcen der Mongolei		monograph series
+Amphibians in Gaoligong Mountain	monograph	Amphibians in Gaoligong Mountain		a book
+Killi-Data Series	series	Killi-Data Series		monograph series
+Clio - Argonauta Monographs	series	Clio - Argonauta Monographs		monograph series
+Annals of the South African Museum	journal	Annals of the South African Museum	0303-2515	ISSN: Crossref journal register
+Atti Società italiana Scienze naturali Museo civico Storia naturale Milano	journal	Atti della Società italiana di scienze naturali e del Museo civico di storia naturale di Milano	0037-8844;2284-3663	ISSN: Crossref journal register, Wikidata
+Bulletin of the Florida Museum of Natural History	journal	Bulletin of the Florida Museum of Natural History	0071-6154;2373-9991	ISSN: Crossref journal register
+Entomologisk Tidskrift	journal	Entomologisk Tidskrift	0013-886X	ISSN: Crossref journal register, Wikidata
+Feddes Repertorium	journal	Feddes Repertorium	0014-8962;1522-239X	ISSN: Crossref journal register
+Integrative Systematics	journal	Integrative Systematics: Stuttgart Contributions to Natural History	2628-2380;2628-2429	ISSN: Crossref journal register, Wikidata
+Journal of the Asiatic Society of Bangladesh, Science	journal	Journal of the Asiatic Society of Bangladesh, Science	1016-6947;2408-8676	ISSN: Crossref journal register
+Journal of Vertebrate Biology	journal	Journal of Vertebrate Biology	2694-7684;1573-1189	ISSN: Crossref journal register
+Lundiana: International Journal of Biodiversity	journal	Lundiana: International Journal of Biodiversity	1676-6180;2675-5327	ISSN: Crossref journal register
+National Academy Science Letters	journal	National Academy Science Letters	0250-541X;2250-1754	ISSN: Crossref journal register
+Russian Journal of Nematology	journal	Russian Journal of Nematology	0869-6918;2949-1169	ISSN: Crossref journal register
+IBIS International Journal of Avian Science	journal	Ibis	0019-1019;1474-919X	ISSN: Wikidata Q1666662
+Cainozoic Research	journal	Cainozoic Research	1570-0399	ISSN: Wikidata Q21385493
+Russian Journal of Acarology	journal	Acarina (Russian Journal of Acarology)	0132-8077;2221-5115	ISSN: Wikidata Q21385722
+Boletín de la Sociedad Entomológica Aragonesa	journal	Boletín de la Sociedad Entomológica Aragonesa	1134-6094	ISSN: Wikidata Q21385850
+Bulletin de la Société Herpétologique de France	journal	Bulletin de la Société Herpétologique de France	0754-9962;2724-9557	ISSN: Wikidata Q54360034
+Butlletí de la Institució Catalana d’Història Natural	journal	Butlletí de la Institució Catalana d’Història Natural	1133-6889;2013-3987	ISSN: Wikidata Q109320391
+Bulletin of the Osaka Museum of Natural History	journal	Bulletin of the Osaka Museum of Natural History	0078-6675	ISSN: Wikidata Q21385090
+Annali del Museo Civico di Storia Naturale ‘Giacomo Doria’	journal	Annali del Museo Civico di Storia Naturale ‘Giacomo Doria’	0365-4389	ISSN: Wikidata Q21385141
+Bulletin de la Société Royale Belge d’Entomologie	journal	Bulletin de la Société Royale Belge d’Entomologie	1374-8297	ISSN: Wikidata Q21385263
+Catharsius La Revue	journal	Catharsius La Revue	2108-8365;3075-3104	ISSN: Wikidata Q78298548
+Revista gaditana de Entomología	journal	Revista gaditana de Entomología	2172-2595	ISSN: Wikidata Q89659535
+Gloria Maris	journal	Gloria Maris	0778-4767	ISSN: Wikidata Q21385039
+Boletín del Instituto Oceanográfico de Venezuela	journal	Boletín del Instituto Oceanográfico de Venezuela	0020-417X	ISSN: Wikidata Q21385437
+Lepidoptera Science	journal	Lepidoptera Science	0024-0974;1880-8077	ISSN: Wikidata Q21385526
+Biologija Lietuvos mokslu akademija	journal	Biologija	1392-0146;2029-0578	ISSN: Wikidata Q27714590
+Palaeontologia Sinica. Series B	journal	Palaeontologia Sinica, Series B	0375-0531	ISSN: Wikidata Q134357079
+Entomo-satsphingia	journal	Entomo-Satsphingia	1866-7384	ISSN: Wikidata Q1345027
+Orchidophile (Paris)	journal	L'Orchidophile	1249-7274	ISSN: Wikidata Q6459436
+Malacologia Mostra Mondiale	journal	Malacologia Mostra Mondiale	1121-1873	ISSN: Wikidata Q21385809
+Lepidoptera Novae	journal	Lepidoptera Novae	1941-1014	ISSN: Wikidata Q26221095
+Quaderno di Studi e Notizie di Storia Naturale della Romagna	journal	Quaderno di Studi e Notizie di Storia Naturale della Romagna	1123-6787	ISSN: Wikidata Q21385831
+New Mexico Museum of Natural History and Science, Bulletin	journal	New Mexico Museum of Natural History and Science Bulletin	1524-4156	ISSN: Wikidata Q100700986
+Instituto de Ecologia y Ciencias Ambientales	journal	Pan-American Journal of Aquatic Sciences	1809-9009	NLM lists the publisher as its title
+Life (Basel, Switzerland)	journal	Life	2075-1729	NLM adds the place
+ACTA ZOOLÓGICA MEXICANA	journal	Acta Zoológica Mexicana	0065-1737	capitals

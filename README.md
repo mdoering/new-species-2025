@@ -32,20 +32,33 @@ synonym and ambiguous synonym; original combinations only (no basionym authorshi
 basionym relation to another name); no replacement names; nomenclatural status not "not established",
 "manuscript" or "chresonym"; each scientific name + authorship once; year 2025, taken for zoological and other names
 from the authorship, for botanical names from the publication (reference issued, else the citation). The group is
-the `clb:taxGroup` ChecklistBank assigns.
+the `clb:taxGroup` ChecklistBank assigns. Fossils are counted (986 names are flagged extinct); the
+spread under other rules is in `data/derived/sensitivity.tsv`, among them one count per genus, epithet stem and first
+author (spelling variants that sources keep as synonyms) and one without the extinct names.
+`scripts/skill_runs.sh` also counts 2015–2025 with the same rules (`data/derived/skill/years_2015_2025`): COL holds
+17,905 to 24,314 species a year from 2015 to 2024, more than Li et al. 2025 count, as it includes synonyms,
+prokaryotes and fossils.
 
 **Plazi**: treatments in TreatmentBank articles of 2025 (`bib.year=2025`) whose taxonomic status is a spelling of
 "new species" (`sp. nov.` and 9 rare variants, `data/raw/tb/status_spellings.json`), at rank species, counted once
 per genus + species epithet.
 
 **Reconciliation** (`scripts/reconcile.py`): each Plazi name is compared with all of COL26.11 XR: among COL's 2025
-species; in COL with another year; in another genus (already recombined); a Latin ending variant; found by the CLB
-match API; or not in COL. The 229 Plazi names COL holds with an older year were checked by reading each treatment;
+species; in COL with another year; in another genus (a later combination: bracketed or basionym authorship of 2025,
+a shared author, the same kingdom); a Latin ending variant; found by the CLB match API; without a year; or not in COL.
+For a name not in COL, a COL 2025 name up to two letters away in genus or epithet is noted as a candidate spelling
+variant. The 229 Plazi names COL holds with an older year were checked by reading each treatment;
 the verdicts are a hand-made input, `data/review/plazi_older_names_review.tsv`: 200 old names TreatmentBank tags
 "sp. nov." because of an "n. sp." in quoted older text (reported as
 [plazi/community#591](https://github.com/plazi/community/issues/591)), 22 species of 2025 that a COL source dates
-earlier, 3 species of 2025 whose names older species already hold (counted as not in COL) and 4 unclear. The
-**union** is every COL 2025 species, the Plazi names not in COL at all and the 22 misdated ones.
+earlier, 3 species of 2025 whose names older species already hold (counted as not in COL) and 4 unclear.
+The names not in COL and those COL holds without a year were checked the same way, after screening each treatment for
+a 2025 new-species heading; the verdicts are in `data/review/plazi_names_review.tsv`: 45 old names or non-names
+(catalogue entries, nomina nuda, placeholder genera), 9 spelling variants of COL 2025 species (not counted again),
+13 species of 2025 COL holds undated, 3 more homonyms and one wrong CLB match. Both review files are inputs of
+`reconcile.py`; a reviewed name that is no longer in its class stops the run.
+The **union** (21,617) is every COL 2025 species, the Plazi names not in COL at all (817), the 22 misdated ones and
+the 13 undated ones.
 
 **Path into COL**: a COL 2025 name came *via Plazi* when the dataset it was taken from (`sourceID`) is in the Plazi
 installation; *via the base release* when a curated checklist of the base release holds it (the XR merges onto the
@@ -88,6 +101,7 @@ ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
 | Plazi new species of 2025 | `data/derived/plazi_tb_species.tsv`, `plazi_tb_treatments.tsv`, `plazi_tb_summary.json` |
 | Plazi names not in COL, union | `data/derived/plazi_2025_names.tsv`, `union_2025_names.tsv`, `reconcile_summary.json` |
 | Plazi names COL holds with an older year, reviewed | `data/review/plazi_older_names_review.tsv`, `data/derived/plazi_older_names.tsv` |
+| Plazi names not in COL or undated, reviewed | `data/review/plazi_names_review.tsv` |
 | path into COL (via Plazi, base, other) | `data/derived/col_2025_paths.tsv` |
 | reach of TreatmentBank articles (GBIF, CLB, XR) | `data/derived/plazi_tb_articles.tsv`, `reconcile_summary.json` (`articles_reach`) |
 | shares per group and code | `data/derived/breakdown_main.tsv`, `breakdown_taxgroup.tsv`, `breakdown_code.tsv`, `breakdown_taxgroup_code.tsv` |
@@ -101,12 +115,13 @@ ChecklistBank, `c_garrulus_spnov_2025.sql` on Garrulus.
 
 `scripts/lists.py` writes two lists for the Correspondence, both in alphabetical order, to `data/lists/`:
 
-- **`species_2025.tsv`**: one row per species of the union (21,616): name, authorship, origin (COL, Plazi only, COL
-  misdated), taxonomic group, COL's kingdom, phylum, class, order and family (TreatmentBank's for the Plazi-only
+- **`species_2025.tsv`**: one row per species of the union (21,617): name, authorship, origin (COL, Plazi only, COL
+  misdated, COL undated), taxonomic group, COL's kingdom, phylum, class, order and family (TreatmentBank's for the Plazi-only
   names), COL ID and ChecklistBank URL, TreatmentBank treatment ID and URL, the citation of the original description,
   its DOI and the `journalID` of the journal or book it appeared in. The citation is COL's; else the effective
   publication LPSN gives in COL's remarks; else one formatted from Crossref by DOI; else TreatmentBank's authority and
-  journal. `citationFrom` says which.
+  journal. `citationFrom` says which. A bacterial species LPSN says was effectively published before 2025 is
+  dated 2025 by its validation, so its journal is the IJSEM validation list.
 - **`journals_2025.tsv`**: one row per journal, series or monograph: `journalID` (the print ISSN, else another ISSN
   of the journal, `ISBN …` for books, or `X-` and eight hex digits of the SHA-1 of the normalised title when there is
   neither), title, type, all ISSNs, ISBN, publisher, the number of species, publications and Plazi species, whether
@@ -118,7 +133,8 @@ register and Wikidata for titles (an exact title or abbreviation match only). Wi
 the citation. Spellings that no rule resolves were reviewed by hand: `data/review/journal_review.tsv` maps each
 variant to its title and type (`journal`, `series`, `monograph`, `drop` for a string that names no journal, `noissn`
 for a title a register matched wrongly), and optionally to its ISSNs, the first being the journal's ID, for titles several
-journals share ("Conservation", "Ephemera", "Microbe"). A known title is read from a citation only where it starts after
+journals share ("Conservation", "Ephemera", "Microbe"). A row `doi:<prefix>` assigns every DOI with that prefix to
+one journal, ahead of Crossref, whose records for some journals carry another journal's ISSN. A known title is read from a citation only where it starts after
 punctuation, so "Journal of Insect Diversity" is not taken for "Diversity".
 
 ## Licence

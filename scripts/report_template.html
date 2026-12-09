@@ -82,13 +82,14 @@ footer{color:var(--mute);font-size:14px}
 <p class="sub">Checked against Catalogue of Life release <b>317037 (COL26.11 XR)</b>, DOI <a href="https://doi.org/10.48580/dgzzc">10.48580/dgzzc</a>, and TreatmentBank as of 2026-12-04. Every figure here is reproduced from data we hold; the draft's own figures came from Plazi.</p>
 <div class="figs">
 <div class="fc"><b>$col</b><span>species of 2025 in COL26.11 XR</span></div>
-<div class="fp"><b>$extra</b><span>more through TreatmentBank: $ponly not in COL, $mis that COL misdates</span></div>
+<div class="fp"><b>$extra</b><span>more through TreatmentBank: $ponly not in COL, $mis that COL misdates, $und that COL holds undated</span></div>
 <div><b>$union</b><span>in all</span></div>
 <div><b>$listed_pct</b><span>of them listed by TreatmentBank ($listed)</span></div>
 </div>
 <div class="plate">
 <div class="legend"><span><i class="c"></i>COL only</span><span><i class="b"></i>COL and TreatmentBank</span><span><i class="p"></i>TreatmentBank only</span><span>right: species, and the share TreatmentBank lists</span></div>
 $bars
+<p class="note">Shares are of the union. Where COL's sources lag, as for fungi (no 2025 fungi in the base release), the union holds mostly Plazi's own names and the share overstates Plazi's coverage of the year's output.</p>
 </div>
 </div></header>
 
@@ -102,21 +103,21 @@ $bars
 <section class="band"><div class="wrap cols">
 <div>
 <h2>Two thirds of TreatmentBank's new species pass to GBIF</h2>
-<p>Of $pnames species names in TreatmentBank's 2025 articles, $no_gbif ($no_gbif_pct) come from articles without a GBIF dataset. These articles have not passed Plazi's quality control: $art_nogbif of $art_total articles. COL still has $no_gbif_in_col of those names from checklists or ZooBank. The other $no_gbif_only make up almost all of the $ponly Plazi-only names, so “not yet in COL” mostly means “not yet released by Plazi”.</p>
-<p>Plazi's articles are the only source in COL for $col_plazi of COL's 2025 species ($col_plazi_pct). For $both more, TreatmentBank and a checklist or ZooBank both have the name. In the XR the base release wins, so those count as coming through the checklist.</p>
+<p>Of $pnames species names in TreatmentBank's 2025 articles, $no_gbif ($no_gbif_pct) come from articles without a GBIF dataset: $art_nogbif of $art_total articles that Plazi has not, or not yet, released to GBIF after its quality control. COL still has $no_gbif_in_col of those names from checklists or ZooBank. The other $no_gbif_only make up almost all of the $ponly Plazi-only names, so “not yet in COL” mostly means “not yet released by Plazi”.</p>
+<p>COL26.11 XR took $col_plazi of its 2025 species ($col_plazi_pct) from Plazi's article datasets. For $both_other more, TreatmentBank lists the name too, but the XR took it from a checklist of the base release, which wins the merge, or from another merged source such as ZooBank.</p>
 </div>
 <div class="funnel">$funnel</div>
 </div></section>
 
 <section class="band tint"><div class="wrap cols">
 <div>
-<h2>COL's count lies between $acc and $plus</h2>
-<p>The headline counts each species once in its original combination, as an accepted name or a synonym. Counting accepted names only drops the synonyms. Some 2025 species have already been moved to another genus while COL lacks their original combination; adding them gives the upper end.</p>
+<h2>COL's count lies between $lo and $hi</h2>
+<p>The headline counts each species once in its original combination, as an accepted name or a synonym, fossils included. Counting accepted names only drops the synonyms; leaving out the names flagged extinct drops fossils. Some 2025 species have already been moved to another genus while COL lacks their original combination; adding them gives the upper end. Under the same rules COL counts $yr_lo to $yr_hi species a year from 2015 to 2024 (<code>data/derived/skill/years_2015_2025</code>).</p>
 <div class="scroll"><table class="stack"><thead><tr><th>variant</th><th class=num>species</th><th>rule</th></tr></thead><tbody>$sens</tbody></table></div>
 </div>
 <div>
-<h2>TreatmentBank's 10,951 reproduced, and about $tb_err too many</h2>
-<p>Distinct names at rank species marked “sp. nov.” in TreatmentBank articles of 2025 give $tb_strict, Donat's figure exactly. Nine rarer spellings add two more ($pnames). COL knows $reviewed of these names with an earlier year, and we read every one of those treatments. In $tb_err, an old name is tagged new because a quoted original description, type label or cited title says “n. sp.”; $tb_err_cat of them are in two type catalogues (hard ticks, Zootaxa 5606; Miridae, EJT 1032). This is reported to Plazi as <a href="https://github.com/plazi/community/issues/591">plazi/community#591</a>. $mis are real species of 2025 that a COL source dates earlier ($mis_src). $hom share their name with an older species and are counted as Plazi only. $unc remain unclear.</p>
+<h2>TreatmentBank's 10,951 reproduced, and $tb_err_all too many</h2>
+<p>Distinct names at rank species marked “sp. nov.” in TreatmentBank articles of 2025 give $tb_strict, Donat's figure exactly. Nine rarer spellings add two more ($pnames). COL knows $reviewed of these names with an earlier year, and we read every one of those treatments. In $tb_err, an old name is tagged new because a quoted original description, type label or cited title says “n. sp.”; $tb_err_cat of them are in two type catalogues (hard ticks, Zootaxa 5606; Miridae, EJT 1032). This is reported to Plazi as <a href="https://github.com/plazi/community/issues/591">plazi/community#591</a>. $mis are real species of 2025 that a COL source dates earlier ($mis_src). $hom share their name with an older species and are counted as Plazi only. $unc remain unclear. Reading the treatments of the Plazi names that COL lacks or holds without a year found $tb_err_other more old names or non-names (nomina nuda, a placeholder genus), $variants spelling variants of COL's 2025 species and $und species of 2025 that COL holds undated (<code>data/review/plazi_names_review.tsv</code>).</p>
 <div class="scroll"><table class="stack"><thead><tr><th>Plazi name compared with COL26.11 XR</th><th class=num>names</th></tr></thead><tbody>$classes</tbody></table></div>
 </div>
 </div></section>
@@ -146,26 +147,32 @@ $clb
 </div>
 <div>
 <h2>Suggested sentences</h2>
-<blockquote>The November 2026 release of the Catalogue of Life (COL26.11 XR) lists $col species first described in 2025. Plazi's TreatmentBank adds $ponly not yet in COL and $mis that COL's sources date wrongly, $union in all.</blockquote>
+<blockquote>The November 2026 release of the Catalogue of Life (COL26.11 XR) lists $col species first described in 2025. Plazi's TreatmentBank adds $ponly not yet in COL and $mis_und that COL's sources date wrongly or leave undated, $union in all.</blockquote>
 <blockquote>TreatmentBank extracted $tb_strict new species from 2025 articles; about two thirds of them ($with_gbif) have already passed to GBIF.</blockquote>
-<blockquote>Plazi processes about $ins of the year's new insects, $ara of arachnids, $mol of molluscs and $fungi_share of fungi, but almost no bacteria.</blockquote>
+<blockquote>Plazi processes about $ins of the year's new insects, $ara of arachnids and $mol of molluscs, but almost no bacteria.</blockquote>
 $lag_sentence
-<blockquote>Recent estimates put the global rate at more than 16,000 species a year (17,044 in 2020).</blockquote>
+<blockquote>Recent estimates put the global rate at more than 16,000 species a year (17,044 in 2020); counted with synonyms, prokaryotes and fossils, COL holds $yr_lo to $yr_hi a year since 2015.</blockquote>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
+<h2>Weak spots</h2>
+<ul>$caveats</ul>
+</div></section>
+
+<section class="band tint"><div class="wrap">
 <h2>Cases to look at</h2>
 <div class="cols">
 <div><h3>Plazi only (sample)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plazi name</th><th>COL</th><th>journal</th></tr></thead><tbody>$ex_only</tbody></table></div></div>
 <div><h3>Old names TreatmentBank tags sp. nov. (sample)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plazi name</th><th>COL</th><th>journal</th></tr></thead><tbody>$ex_older</tbody></table></div></div>
 <div><h3>2025 species COL's sources misdate (sample)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plazi name</th><th>COL</th><th>journal</th></tr></thead><tbody>$ex_mis</tbody></table></div></div>
+<div><h3>Old names or non-names among those COL lacks (sample)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plazi name</th><th>COL</th><th>journal</th></tr></thead><tbody>$ex_tberr</tbody></table></div></div>
 <div><h3>COL dates them 2024 (sample)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plazi name</th><th>COL</th><th>journal</th></tr></thead><tbody>$ex_2024</tbody></table></div></div>
 </div>
 </div></section>
 
-<footer class="band tint"><div class="wrap">
-<p><b>Rules.</b> COL: species-descriptions skill (ChecklistBank backend 122e8a205) on the extended ColDP export a3b25699 of 317037. It counts rank species, accepted and provisionally accepted names, synonyms and ambiguous synonyms, original combinations only, no replacement names, no nomina nuda or manuscript names, each name and authorship once. Zoological names are dated by their authorship, botanical ones by their publication. Plazi: srsStats treatments with <code>bib.year=2025</code> and a “new species” status at rank species, once per genus and epithet. “Plazi” is every dataset of GBIF's Plazi installation (62,324, 33 publishers). The union adds to COL's names the Plazi names absent from all of 317037, after exact, Latin-ending, other-genus and CLB match checks (20 of them checked by hand on checklistbank.org), and the Plazi names COL holds with an older year that reading the treatment showed to be species of 2025 (<code>data/review/plazi_older_names_review.tsv</code>).</p>
+<footer class="band"><div class="wrap">
+<p><b>Rules.</b> COL: species-descriptions skill (ChecklistBank backend 122e8a205) on the extended ColDP export a3b25699 of 317037. It counts rank species, accepted and provisionally accepted names, synonyms and ambiguous synonyms, original combinations only, no replacement names, no nomina nuda or manuscript names, each name and authorship once. Zoological names are dated by their authorship, botanical ones by their publication. Plazi: srsStats treatments with <code>bib.year=2025</code> and a “new species” status at rank species, once per genus and epithet. “Plazi” is every dataset of GBIF's Plazi installation (62,324, 33 publishers). The union adds to COL's names the Plazi names absent from all of 317037, after exact, Latin-ending, near-spelling and CLB match checks, and the Plazi names COL holds with an older year or without a year that reading the treatment showed to be species of 2025 (<code>data/review/plazi_older_names_review.tsv</code>, <code>plazi_names_review.tsv</code>).</p>
 $still
 </div></footer>
 </body>

@@ -3,5 +3,7 @@ headline	20765	species; accepted, provisionally accepted, synonyms; original com
 accepted_only	19858	skill --accepted-only
 with_infraspecific	21063	skill --rank species,infraspecific
 canonical_dedup	20745	headline names once per scientific name
+variant_dedup	20699	headline names once per genus, epithet stem and first author (spelling variants kept as synonyms)
+extant_only	19779	headline without the 986 names COL flags extinct
 recombined_2025_all	225	species with a bracketed 2025 authorship (later combinations of 2025 species)
 plus_recombined	20941	headline + 176 bracketed 2025 species whose original combination is not counted

@@ -1,0 +1,42 @@
+Dataset 317037 COL26.11 XR - Catalogue of Life (version 2026-11-20 XR, imported 2026-11-22, issued 2026-11-20)
+237,066 original descriptions of species, 2015-2025, accepted names and synonyms
+
+Largest groups as assigned (the TSV and charts include subgroups in their parents):
+  Coleoptera               32,988
+  Angiosperms              27,764
+  Arachnids                16,509
+  Hymenoptera              15,955
+  Ascomycetes              15,632
+  Other animals            14,746
+  Gastropods               13,425
+  Diptera                  12,716
+  Chordates                12,453
+  Lepidoptera              12,393
+  Bacteria                 10,424
+  Crustacean                9,066
+
+Left out, of all 4,927,497 names of the requested ranks in the dataset, any year:
+  year before 2015                                         2,932,631
+  recombination: basionym authorship                       1,343,447
+  no year                                                    152,661
+  recombination: basionym relation to another name           124,230
+  no authorship: original or recombination cannot be told     74,757
+  nomenclatural status not established                        24,472
+  year after 2025                                             13,651
+  replacement name (nomen novum)                               9,810
+  same name counted already (pro parte, duplicate)             6,429
+  status misapplied                                            6,154
+  nomenclatural status manuscript                              1,643
+  recombination: bracketed authorship                            546
+
+Year taken from:
+  other codes: authorship                                    180,921
+  botanical: reference issued                                 43,691
+  botanical: reference citation                               11,077
+  other codes: reference issued                                  872
+  botanical: authorship                                          417
+  other codes: reference citation                                 88
+
+TSV:    data/derived/skill/years_2015_2025/species-descriptions-317037.tsv
+Report: data/derived/skill/years_2015_2025/species-descriptions-317037.html
+SVGs:   data/derived/skill/years_2015_2025/svg/

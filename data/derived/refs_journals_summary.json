@@ -1,7 +1,7 @@
 {
- "publications": 8977,
+ "publications": 8994,
  "publications_by_type": {
-  "journal": 8156,
+  "journal": 8173,
   "unknown": 817,
   "peer-review": 1,
   "posted-content": 1,
@@ -9,11 +9,11 @@
   "monograph": 1
  },
  "journal_identified_by": {
-  "Crossref": 3864,
+  "Crossref": 3882,
   "known title in citation": 2099,
   "citation segment": 1665,
   "none": 817,
-  "COL containerTitle": 495,
+  "COL containerTitle": 494,
   "TreatmentBank": 37
  },
  "journals": 927,
@@ -21,8 +21,8 @@
  "journals_by_title_only": 586,
  "journals_identified_without_citation_parsing": 488,
  "journals_plazi_processed": 139,
- "species_in_plazi_processed_journals": 11299,
- "species_in_journals": 17586,
+ "species_in_plazi_processed_journals": 11298,
+ "species_in_journals": 17587,
  "species_without_reference": {
   "COL": 1685
  },

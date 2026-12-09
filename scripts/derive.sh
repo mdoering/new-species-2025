@@ -14,7 +14,8 @@ R=data/raw
 python3 -I scripts/tb_derive.py $R/tb $D > /dev/null
 python3 -I scripts/reconcile.py --coldp-zip "$COLDP" --col-names $D/col_2025_names.tsv \
   --tb-species $D/plazi_tb_species.tsv --tb-articles $D/plazi_tb_articles.tsv \
-  --gbif $R/gbif/plazi_installation_datasets.tsv.gz --clb $R/clb --review data/review/plazi_older_names_review.tsv --out $D > /dev/null
+  --gbif $R/gbif/plazi_installation_datasets.tsv.gz --clb $R/clb --review data/review/plazi_older_names_review.tsv \
+  --names-review data/review/plazi_names_review.tsv --out $D > /dev/null
 python3 -I scripts/breakdown.py --union $D/union_2025_names.tsv --plazi $D/plazi_2025_names.tsv \
   --vocab $R/clb/vocab_taxgroup.json --out $D
 python3 -I scripts/refs_journals.py --names $D/col_2025_names.tsv --union $D/union_2025_names.tsv \

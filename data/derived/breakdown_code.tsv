@@ -1,6 +1,6 @@
-code	col	col_via_plazi	col_via_base	col_via_xr_other	col_and_plazi	plazi	plazi_in_col_2025	plazi_only	col_misdated	union	plazi_share	journals
-total	20765	1742	13679	5344	9774	10953	9774	829	22	21616	0.492	567
-bacterial	1203	0	1203	0	0	0	0	0	0	1203	0.000	0
-botanical	3678	947	2261	470	1821	2225	1821	362	0	4040	0.540	48
-unknown	57	4	23	30	11	16	11	0	0	57	0.193	0
-zoological	15827	791	10192	4844	7942	8712	7942	467	22	16316	0.517	532
+code	col	col_via_plazi	col_via_base	col_via_xr_other	col_and_plazi	plazi	plazi_in_col_2025	plazi_only	col_misdated	col_undated	union	plazi_share	journals
+total	20765	1742	13679	5344	9811	10953	9774	817	22	13	21617	0.493	567
+bacterial	1203	0	1203	0	0	0	0	0	0	0	1203	0.000	0
+botanical	3678	947	2261	470	1833	2234	1821	382	0	6	4066	0.546	47
+unknown	57	4	23	30	11	16	11	0	0	5	62	0.258	2
+zoological	15827	791	10192	4844	7967	8703	7942	435	22	2	16286	0.517	532

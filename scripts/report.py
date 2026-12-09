@@ -65,9 +65,18 @@ def main():
 
   total = next(r for r in main_rows if r["group"] == "total")
   col, union, ponly = int(total["col"]), int(total["union"]), int(total["plazi_only"])
-  mis = int(total["col_misdated"])
+  mis, und = int(total["col_misdated"]), int(total["col_undated"])
   both, col_plazi = int(total["col_and_plazi"]), int(total["col_via_plazi"])
-  listed = both + ponly + mis
+  listed = both + ponly + mis + und
+  union_rows = tsv(os.path.join(d, "union_2025_names.tsv"))
+  both_other = sum(1 for r in union_rows if r["origin"] == "COL" and r["inPlazi"] == "yes" and r["path"] != "plazi")
+  rvo = rc.get("reviewed_other_names", {})
+  tb_err_other = sum(v for k, v in rvo.items() if k.endswith("treatmentbank_error"))
+  variants = rvo.get("not_in_col -> col_variant", 0)
+  years = {r["year"]: int(r["total"]) for r in tsv(os.path.join(d, "skill", "years_2015_2025",
+                                                                 "species-descriptions-317037.tsv"))}
+  yr_lo, yr_hi = min(v for y, v in years.items() if y != "2025"), max(years.values())
+  yr_peak = max(years, key=years.get)
   rv = rc.get("reviewed_older_names", {})
   tb_err, hom, unc, reviewed = (rv.get("treatmentbank_error", 0), rv.get("homonym", 0), rv.get("unclear", 0),
                                 sum(rv.values()))
@@ -93,15 +102,19 @@ def main():
 
   def share(g):
     r = grp[g]
-    return pct(int(r["col_and_plazi"]) + int(r["plazi_only"]) + int(r["col_misdated"]), int(r["union"]))
+    if not int(r["union"]):
+      return "–"
+    return pct(int(r["col_and_plazi"]) + int(r["plazi_only"]) + int(r["col_misdated"]) + int(r["col_undated"]),
+               int(r["union"]))
 
   serial = [r for r in journals if r["type"] != "monograph"]
+  journal_only = [r for r in journals if r["type"] == "journal"]
   journals_total = len(serial) or None
   jtype = ls["entries_by_type"] if ls else {}
   journal_txt = (f"{n(ls['species_with_journal'])} of the {n(ls['species'])} species have their journal or book "
                  f"identified: {n(jtype.get('journal', 0))} journals and {n(jtype.get('series', 0))} book series "
                  f"({n(ls['journals_with_issn'])} with an ISSN), plus {n(jtype.get('monograph', 0))} monographs. "
-                 f"{n(sum(1 for r in serial if r['treatmentBankJournal']))} of the journals have 2025 articles in "
+                 f"{n(sum(1 for r in journal_only if r['treatmentBankJournal']))} of the journals have 2025 articles in "
                  f"TreatmentBank"
                  if ls else "pending (scripts/lists.py)")
   floor = gar["journals_with_issn_lower_bound"] if gar else None
@@ -113,29 +126,34 @@ def main():
   claims = [
     ("1", "Species in COL26.11 XR carrying a 2025 date", "20,066", n(col),
      "Correct to " + n(col),
-     f"Skill on 317037, original combinations of species, accepted names and synonyms. Range "
-     f"{n(sens['accepted_only']['species'])} (accepted only) to {n(sens['plus_recombined']['species'])} "
+     f"Skill on 317037, original combinations of species, accepted names and synonyms, fossils included. Range "
+     f"{n(sens['extant_only']['species'])} (without the names flagged extinct; accepted only "
+     f"{n(sens['accepted_only']['species'])}) to {n(sens['plus_recombined']['species'])} "
      f"(adding {n(int(sens['plus_recombined']['species']) - col)} species COL has only in a later combination)."),
     ("2", "Plazi species not in COL", "1,462", n(ponly),
      "Correct to " + n(ponly),
-     f"Absent from all of 317037 after exact, Latin-ending, other-genus and CLB-match checks, plus {hom} new species "
-     f"whose names older species already hold. Of the other Plazi names outside COL's 2025 count, {n(tb_err)} are old "
-     f"species TreatmentBank tags sp. nov. in error, {mis} are 2025 species COL misdates and the rest are in COL with "
-     f"another year, genus or spelling."),
+     f"Absent from all of 317037 after exact, Latin-ending, near-spelling and CLB-match checks, plus "
+     f"{hom + rvo.get('col_no_year -> homonym', 0)} new species whose names older species already hold. Of the other "
+     f"Plazi names outside COL's 2025 count, {n(tb_err + tb_err_other)} are old names or non-names TreatmentBank tags "
+     f"sp. nov. in error, {variants} are COL's 2025 species spelt differently, {mis} are 2025 species COL misdates, "
+     f"{und} COL holds without a year, and the rest are in COL with another year or spelling. Every name of these "
+     f"classes was checked against its treatment."),
     ("3", "Total species of 2025", "21,528", n(union), "Correct to " + n(union),
-     f"{n(col)} in COL + {n(ponly)} Plazi only + {mis} species of 2025 that COL's sources date earlier, found by "
-     f"reading the treatments."),
+     f"{n(col)} in COL + {n(ponly)} Plazi only + {mis} species of 2025 that COL's sources date earlier + {und} that "
+     f"COL holds without the year or authorship that would date them, found by reading the treatments."),
     ("4", "Reached GBIF via TreatmentBank", "10,951", n(with_gbif), "Reword",
      f"10,951 is TreatmentBank's own total: distinct species names marked “sp. nov.” in 2025 articles "
      f"(reproduced exactly: {n(tb['species_names_strict'])}). Only {n(with_gbif)} names "
-     f"({pct(with_gbif, pnames)}) come from articles with a GBIF dataset; {n(no_gbif)} did not pass Plazi's QC to "
-     f"GBIF. {n(merged)} are in article datasets the XR merges. About {n(tb_err)} of the 10,951 are old species tagged new "
-     f"from quoted citations or type labels (plazi/community#591)."),
+     f"({pct(with_gbif, pnames)}) come from articles with a GBIF dataset; {n(no_gbif)} come from articles Plazi has not "
+     f"(or not yet) released to GBIF. {n(merged)} are in article datasets the XR merges. {n(tb_err + tb_err_other)} of the "
+     f"{n(pnames)} are old names or non-names tagged new, most from quoted citations or type labels "
+     f"(plazi/community#591)."),
     ("5", "Plazi covers ~60% of insects and arachnids, 26% of molluscs, almost no bacteria", "60 / 26 / ~0",
      f"{share('insects')} / {share('arachnids')} / {share('molluscs')} / {share('prokaryotes')}", "Confirmed",
-     f"Share of the union TreatmentBank lists (insects / arachnids / molluscs / prokaryotes). Fungi "
-     f"{share('fungi')}: COL's base release has no 2025 fungi, and all but "
-     f"{n(int(grp['fungi']['col']) - int(grp['fungi']['col_via_plazi']))} of COL's came in through Plazi articles. "
+     f"Share of the union TreatmentBank lists (insects / arachnids / molluscs / prokaryotes). Not a coverage figure "
+     f"where COL lags: fungi show {share('fungi')} because COL's base release has no 2025 fungi and all but "
+     f"{n(int(grp['fungi']['col']) - int(grp['fungi']['col_via_plazi']))} of COL's came in through Plazi articles, so "
+     f"the union's {n(grp['fungi']['union'])} fungi are far from the year's output. "
      f"COL itself has {n(grp['prokaryotes']['col'])} prokaryotes of 2025."),
     ("6", "More than 1,000 journals, 136 processed by Plazi", ">1,000 / 136",
      (f"≥{n(floor)}" if floor else n(journals_total) if journals_total else "–") + f" / {n(tb['species_journals'])}",
@@ -146,18 +164,21 @@ def main():
      "Reword", "Li et al. 2025 (Sci. Adv. 11: eadz3071): “the fastest rates of species description (>16,000 "
      "species/year) were all since 2015”, “the maximum rate (17,044 species/year) was in 2020”. Costello, May & "
      "Stork 2013: the abstract gives no yearly rate; Li et al. attribute “~16,000 a year (in the 2000s)” to it. "
-     "No source gives 18,000. Full text of Costello et al. not checked."),
+     "No source gives 18,000. Full text of Costello et al. not checked. "
+     f"COL counts more under its own rules (synonyms, prokaryotes, fossils): {n(yr_lo)} to {n(yr_hi)} a year from "
+     f"2015 to 2024 ({n(years[yr_peak])} in {yr_peak}), so {n(col)} for 2025 is no record and not comparable "
+     f"with Li et al.'s rates."),
   ]
 
   bars = []
-  order = ["insects", "arachnids", "otherarthropods", "molluscs", "chordates", "otheranimals", "plants", "fungi",
+  order = ["insects", "arachnids", "crustaceans", "otherarthropods", "molluscs", "chordates", "otheranimals", "plants", "fungi",
            "protists", "prokaryotes", "other", "unknown"]
   biggest = max(int(grp[g]["union"]) for g in order if g in grp)
   for g in order:
-    if g not in grp:
+    if g not in grp or not int(grp[g]["union"]):
       continue
     r = grp[g]
-    u, b, p = int(r["union"]), int(r["col_and_plazi"]), int(r["plazi_only"]) + int(r["col_misdated"])
+    u, b, p = int(r["union"]), int(r["col_and_plazi"]), int(r["plazi_only"]) + int(r["col_misdated"]) + int(r["col_undated"])
     c = u - b - p
     w = 100 * u / biggest
     bars.append(
@@ -169,7 +190,7 @@ def main():
 
   funnel = [
     ("Species names in 2025 TreatmentBank articles marked sp. nov.", pnames),
-    ("… in articles that passed Plazi QC to GBIF", with_gbif),
+    ("… in articles with a GBIF dataset", with_gbif),
     ("… in article datasets COL26.11 XR merges", merged),
     ("… among COL's 2025 species, by any route", classes.get("col_2025", 0)),
   ]
@@ -186,7 +207,10 @@ def main():
                "col_misdated": "a 2025 species a COL source dates earlier (reviewed)", "col_2024": "in COL dated 2024 (online first)",
                "col_2026": "in COL dated 2026", "col_other_genus": "in COL in another genus",
                "col_no_year": "in COL without a year", "col_spelling": "in COL, other Latin ending",
-               "col_match": "found by the CLB match API", "col_2025_uncounted": "in COL 2025, not an original combination"}
+               "col_match": "found by the CLB match API", "col_2025_uncounted": "in COL 2025, not an original combination",
+               "tb_error": "not in COL or without a year: old name or not a name, tagged new (reviewed)",
+               "col_undated": "a 2025 species COL holds without a year (reviewed)",
+               "col_variant": "a COL 2025 species, spelt differently (reviewed)"}
   clrows = "".join(f"<tr><td>{e(cls_label.get(k, k))}</td><td class=num>{v:,}</td></tr>" for k, v in classes.items())
 
   def ex(cls, k=6):
@@ -292,10 +316,39 @@ def main():
 
   jt = ""
   if serial:
-    top = sorted(serial, key=lambda r: (-int(r["species"]), r["title"]))[:15]
+    top = sorted(journal_only, key=lambda r: (-int(r["species"]), r["title"]))[:15]
     jt = "<table><thead><tr><th>journal</th><th class=num>species</th><th class=num>in TreatmentBank</th><th>TreatmentBank journal</th></tr></thead><tbody>" + \
       "".join(f"<tr><td>{e(r['title'])}</td><td class=num>{n(r['species'])}</td><td class=num>{n(r['plaziSpecies'])}</td>"
               f"<td>{'yes' if r['treatmentBankJournal'] else ''}</td></tr>" for r in top) + "</tbody></table>"
+
+  sv = {k: int(v["species"]) for k, v in sens.items() if v["species"]}
+  # species counts under other rules: not the infraspecific ranks, not the recombinations alone
+  lo_hi = [v for k, v in sv.items() if k not in ("recombined_2025_all", "with_infraspecific")]
+  names_rows = tsv(os.path.join(d, "col_2025_names.tsv"))
+  hoser = sum(1 for r in names_rows if r["authorship"].startswith("Hoser"))
+  species_list = tsv(os.path.join(data, "lists", "species_2025.tsv")) or []
+  orchid = next((r for r in journals if r["title"] == "Australian Orchid Research"), None)
+  code_refs = sum(1 for r in species_list if r["journalID"] == "ISBN 9780226839462")
+  xr_merged = int(total["col_via_plazi"]) + int(total["col_via_xr_other"])
+  dated_2024 = classes.get("col_2024", 0)
+  caveats = (
+    f"<li><b>The XR merge.</b> {n(xr_merged)} of COL's {n(col)} ({pct(xr_merged, col)}) come from sources the XR merges "
+    f"onto the base release (ZooBank, Plazi articles and others), its least curated part; the monthly curve below shows "
+    f"that part moving by thousands of names between releases.</li>"
+    f"<li><b>Contested names.</b> {n(hoser)} names by R. Hoser (Australasian Journal of Herpetology, through ZooBank) and "
+    f"{n(orchid['species']) if orchid else 0} orchids of one volume of Australian Orchid Research are counted as COL has them.</li>"
+    f"<li><b>Spelling variants.</b> Sources keep some names twice, once as a misspelt synonym; counted once per genus, "
+    f"epithet stem and first author, COL has {n(sv.get('variant_dedup', col))} ({n(col - sv.get('variant_dedup', col))} "
+    f"fewer).</li>"
+    f"<li><b>Fossils.</b> {n(col - sv.get('extant_only', col))} of COL's species are flagged extinct, and more fossils carry "
+    f"no flag. They are counted.</li>"
+    f"<li><b>Old names COL dates 2025.</b> {code_refs} old <i>caffra</i> names cite the 2025 Madrid Code as their reference, "
+    f"so the skill dates them 2025. Other misdated COL names were not searched for systematically.</li>"
+    f"<li><b>Dates.</b> TreatmentBank dates by the article's year, COL by the authorship year. {n(dated_2024)} Plazi names "
+    f"that COL dates 2024 (online first) are left out of the union, following COL.</li>"
+    f"<li><b>Plazi only.</b> {n(no_gbif_only)} of the {n(ponly)} Plazi-only names come from articles without a GBIF "
+    f"dataset, and many have no authority. Their treatments were screened for a 2025 new-species heading, and every "
+    f"name without one was read.</li>")
 
   page = string.Template(TEMPLATE).substitute(
     col=n(col), union=n(union), ponly=n(ponly), listed_pct=pct(listed, union), listed=n(listed),
@@ -304,7 +357,9 @@ def main():
                    f"<td class=verdict>{e(v)}</td><td>{e(w)}</td></tr>" for a, b, c, dd, v, w in claims),
     bars="".join(bars), funnel=frows, sens=srows, codes=crow, classes=clrows,
     ex_only=ex("not_in_col"), ex_older=ex("col_other_year"), ex_2024=ex("col_2024"), ex_mis=ex("col_misdated"),
-    extra=n(ponly + mis), mis=n(mis), tb_err=n(tb_err), tb_err_cat=n(tb_err_cat), hom=n(hom), unc=n(unc),
+    extra=n(ponly + mis + und), mis=n(mis), und=n(und), mis_und=n(mis + und), tb_err_all=n(tb_err + tb_err_other),
+    tb_err_other=n(tb_err_other), variants=n(variants), both_other=n(both_other), caveats=caveats,
+    lo=n(min(lo_hi)), hi=n(max(lo_hi)), ex_tberr=ex("tb_error"), yr_lo=n(yr_lo), yr_hi=n(yr_hi), tb_err=n(tb_err), tb_err_cat=n(tb_err_cat), hom=n(hom), unc=n(unc),
     reviewed=n(reviewed), mis_src=e(", ".join(sorted({r["detail"].split("; ")[-1].split(" gives")[0] for r in mis_rows}))),
     col_plazi=n(col_plazi), col_plazi_pct=pct(col_plazi, col), both=n(both),
     no_gbif=n(no_gbif), no_gbif_pct=pct(no_gbif, pnames), no_gbif_in_col=n(no_gbif_in_col), no_gbif_only=n(no_gbif_only),

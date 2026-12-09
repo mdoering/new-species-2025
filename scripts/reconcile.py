@@ -17,19 +17,26 @@ Every Plazi species name falls in exactly one class, tried in this order:
   col_2024 / col_2026  in COL, dated one year off (online first versus print)
   col_other_year       in COL with an older year: a homonym, a re-used epithet or a Plazi error
   col_no_year          in COL without any year
-  col_other_genus      the epithet with a 2025 year and a shared author, in another genus: already recombined
+  col_other_genus      a later combination in another genus: bracketed or basionym authorship of 2025, a shared author,
+                       the same kingdom
   col_spelling         same genus, the epithet differs only in its Latin ending
   col_match            the CLB match API on 317037 finds it (variant spellings, authorship), see the match type
-  not_in_col           none of these: Plazi only
+  not_in_col           none of these: Plazi only. A COL 2025 name up to two letters away (same genus, or same epithet
+                       in a genus up to two letters away) is noted in the detail as a candidate spelling variant
 A reviewed verdict (--review, data/review/plazi_older_names_review.tsv, from reading every treatment) then refines
 col_other_year: col_misdated (a 2025 species a COL source gives an older year), homonym (a 2025 species whose name
 an older species already has: becomes not_in_col) or, for TreatmentBank errors and unclear cases, a detail.
-The union holds every COL 2025 name, the Plazi-only names and the col_misdated names.
+A second reviewed file (--names-review, data/review/plazi_names_review.tsv, keyed by name and class) decides the
+names of the other classes after reading their treatments: treatmentbank_error (tb_error: an old name or not a name),
+col_variant (a COL 2025 name spelt differently, the colID given), col_undated (a 2025 species COL holds without a
+year or authorship), homonym or not_in_col (Plazi only).
+The union holds every COL 2025 name, the Plazi-only names and the col_misdated and col_undated names.
 Each COL 2025 name gets a path into COL: plazi (its source dataset is in the Plazi installation), base (a curated
 checklist of the base release) or xr_other (another source the XR merges, e.g. ZooBank).
 
 Writes plazi_2025_names.tsv, col_2025_paths.tsv, union_2025_names.tsv, reconcile_summary.json and
 plazi_match_requests.tsv (names still to send to the match API; scripts/clb_match.py fetches them).
+A reviewed name that is no longer in its class stops the run.
 Standard library only; sorted output, so reruns are byte for byte identical.
 """
 import argparse
@@ -48,6 +55,10 @@ STATUSES = {"accepted", "provisionally accepted", "synonym", "ambiguous synonym"
 HIGHER = {"genus", "family", "order", "class", "phylum", "kingdom"}
 YEAR = re.compile(r"(?<!\d)(1[5-9]\d\d|20\d\d)(?!\d)")
 ENDINGS = re.compile(r"(ensis|ense|iae|ae|us|um|is|os|on|a|e|i)$")
+# Plazi classes that are the same species as the COL usage they point to
+SAME_SPECIES = ("col_2025", "col_spelling", "col_match", "col_variant")
+# Plazi classes the union adds to COL's 2025 species, with their origin
+ORIGIN = {"not_in_col": "Plazi only", "col_misdated": "COL misdated", "col_undated": "COL undated"}
 KINGDOM_CODE = {"Animalia": "zoological", "Plantae": "botanical", "Fungi": "botanical", "Chromista": "botanical",
                 "Protozoa": "zoological", "Bacteria": "bacterial", "Bacillati": "bacterial", "Archaea": "bacterial",
                 "Viruses": "virus"}
@@ -73,6 +84,18 @@ def write_tsv(path, header, rows):
 def year_of(s):
   m = YEAR.search(s or "")
   return int(m.group(1)) if m else None
+
+
+def edits(a, b):
+  """Levenshtein distance."""
+  if abs(len(a) - len(b)) > 2:
+    return 3
+  d = list(range(len(b) + 1))
+  for i, ca in enumerate(a, 1):
+    prev, d[0] = d[0], i
+    for j, cb in enumerate(b, 1):
+      prev, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, prev + (ca != cb))
+  return d[-1]
 
 
 def stem(epithet):
@@ -131,7 +154,8 @@ def read_col(zip_path, epithets, stems, genera):
            "scientificName": g(row, "scientificName"), "authorship": g(row, "authorship"),
            "year": year_of(g(row, "combinationAuthorshipYear")) or year_of(g(row, "basionymAuthorshipYear")),
            "basionymYear": year_of(g(row, "basionymAuthorshipYear")), "code": g(row, "code"),
-           "taxGroup": g(row, "taxGroup"), "sourceID": g(row, "sourceID"), "merged": g(row, "merged")}
+           "taxGroup": g(row, "taxGroup"), "sourceID": g(row, "sourceID"), "merged": g(row, "merged"),
+           "kingdom": g(row, "kingdom"), "family": g(row, "family")}
       by_id[u["ID"]] = u
       species[f"{u['genus']} {ep}"].append(u)
       if ep in epithets:
@@ -180,6 +204,8 @@ def main():
   ap.add_argument("--clb", required=True)
   ap.add_argument("--out", required=True)
   ap.add_argument("--review", help="reviewed verdicts for col_other_year names (canonical, colID, verdict, note)")
+  ap.add_argument("--names-review", help="reviewed verdicts for names of the other classes (canonical, class, colID, "
+                                         "verdict, note)")
   args = ap.parse_args()
 
   vocab = {g["name"]: g for g in json.load(open(os.path.join(args.clb, "vocab_taxgroup.json"), encoding="utf-8"))}
@@ -230,6 +256,30 @@ def main():
   review = {}
   if args.review:
     review = {(r["canonical"], r["colID"]): (r["verdict"], r["note"]) for r in read_tsv(args.review)}
+  older_reviewed = {canon for canon, _ in review}
+  # reviewed verdicts for the other classes (not_in_col, col_no_year, col_match, ...): canonical + class -> verdict
+  names_review = {}
+  if args.names_review:
+    names_review = {(r["canonical"], r["class"]): (r["verdict"], r["colID"], r["note"]) for r in read_tsv(args.names_review)}
+  plazi_canon = {p["canonical"] for p in plazi}
+  col25_by_id = {r["ID"]: {"ID": r["ID"], "scientificName": r["scientificName"], "authorship": r["authorship"],
+                           "year": 2025, "status": r["status"], "code": r["code"], "taxGroup": r["taxGroup"]}
+                 for r in col25}
+  col25_genus = defaultdict(list)
+  col25_epithet = defaultdict(list)
+  for r in col25:
+    parts = r["scientificName"].split()
+    u = {"ID": r["ID"], "genus": parts[0], "epithet": parts[-1], "scientificName": r["scientificName"],
+         "authorship": r["authorship"]}
+    col25_genus[u["genus"]].append(u)
+    col25_epithet[u["epithet"]].append(u)
+
+  def col25_near(genus, ep):
+    out = [u for u in col25_genus.get(genus, []) if u["epithet"] != ep and edits(u["epithet"], ep) <= 2]
+    out += [u for u in col25_epithet.get(ep, []) if u["genus"] != genus and edits(u["genus"], genus) <= 2]
+    return out
+
+  names_review_all = dict(names_review)
   match_cache = {}
   mpath = os.path.join(args.clb, "match_317037.jsonl.gz")
   if os.path.exists(mpath):
@@ -276,8 +326,11 @@ def main():
       else:
         cls, cu = "col_no_year", us[0]
     if cls is None:
+      # a later combination of the Plazi species: bracketed or basionym authorship of 2025 sharing an author, in the
+      # same kingdom. An original combination in another genus is another species with the same epithet.
       other = [u for u in by_epithet.get(ep, []) if u["genus"] != canon.split(" ")[0]
-               and (u["year"] == 2025 or u["basionymYear"] == 2025) and auth & surnames(u["authorship"])]
+               and (u["authorship"].startswith("(") or u["basionymYear"]) and 2025 in (u["year"], u["basionymYear"])
+               and auth & surnames(u["authorship"]) and (not p["kingdom"] or not u["kingdom"] or p["kingdom"] == u["kingdom"])]
       if other:
         cls, cu = "col_other_genus", other[0]
     if cls is None:
@@ -300,6 +353,25 @@ def main():
           detail = f"{m['r'].get('type')}"
     if cls is None:
       cls = "not_in_col"
+      # a COL 2025 name of the same genus whose epithet differs by up to two letters, or of a genus differing by up to
+      # two letters with the same epithet, that no Plazi name matched exactly: a candidate spelling variant, decided
+      # by hand in the names review
+      g0 = canon.split(" ")[0]
+      near = sorted((u for u in col25_near(g0, ep) if f"{u['genus']} {u['epithet']}" not in plazi_canon), key=lambda u: u["ID"])
+      if near:
+        detail = "near " + "; ".join(f"{u['ID']} {u['scientificName']} {u['authorship']}" for u in near)
+    if (canon, cls) in names_review:
+      verdict, target, note = names_review.pop((canon, cls))
+      if verdict == "treatmentbank_error":
+        cls, detail, cu = "tb_error", note, cu
+      elif verdict == "col_variant":
+        cls, detail, cu = "col_variant", note, by_id.get(target) or col25_by_id[target]
+      elif verdict == "col_undated":
+        cls, detail = "col_undated", note
+      elif verdict in ("not_in_col", "homonym"):
+        cls, detail, cu = "not_in_col", (("homonym of an older name: " if verdict == "homonym" else "") + note), None
+      else:
+        detail = verdict + ": " + note
     if cls == "col_other_year" and (canon, cu["ID"]) in review:
       verdict, note = review.pop((canon, cu["ID"]))
       if verdict == "col_misdated":
@@ -341,7 +413,7 @@ def main():
   # union: every COL 2025 name, plus the Plazi names COL does not have at all
   plazi_by_col = defaultdict(list)
   for r in out_rows:
-    if r["class"] == "col_2025":
+    if r["class"] in SAME_SPECIES:
       plazi_by_col[r["colID"]].append(r["canonical"])
   union = []
   for r in col25:
@@ -351,9 +423,11 @@ def main():
                   "journal": r["referenceContainerTitle"], "issn": r["referenceIssn"], "doi": r["referenceDoi"]})
   if review:
     raise SystemExit(f"{len(review)} reviewed names no longer classed col_other_year: {sorted(review)[:5]}")
+  if names_review:
+    raise SystemExit(f"{len(names_review)} reviewed names no longer in their class: {sorted(names_review)[:5]}")
   for r in out_rows:
-    if r["class"] in ("not_in_col", "col_misdated"):
-      union.append({"origin": "Plazi only" if r["class"] == "not_in_col" else "COL misdated", "name": r["canonical"], "authorship": r["authority"], "colID": "",
+    if r["class"] in ORIGIN:
+      union.append({"origin": ORIGIN[r["class"]], "name": r["canonical"], "authorship": r["authority"], "colID": "",
                     "plaziTreatment": r["firstTreatment"], "inPlazi": "yes", "path": "", "taxGroup": r["taxGroup"],
                     "code": r["code"], "journal": r["journals"], "issn": r["issns"], "doi": r["articleDois"]})
   write_tsv(os.path.join(args.out, "union_2025_names.tsv"),
@@ -363,8 +437,8 @@ def main():
   classes = Counter(r["class"] for r in out_rows)
   reviewed = Counter("col_misdated" if r["class"] == "col_misdated" else
                      "homonym" if r["detail"].startswith("homonym") else r["detail"].split(":")[0]
-                     for r in out_rows if r["class"] == "col_misdated" or r["detail"].startswith("homonym")
-                     or (r["class"] == "col_other_year" and r["detail"]))
+                     for r in out_rows if r["canonical"] in older_reviewed and r["class"] in ("col_misdated", "col_other_year", "not_in_col"))
+  reviewed_other = Counter(f"{c} -> {v}" for (_, c), (v, _, _) in names_review_all.items())
   summary = {
     "col_2025": len(col25),
     "col_2025_by_path": dict(sorted(Counter(p["path"] for p in paths).items())),
@@ -373,6 +447,7 @@ def main():
     "plazi_by_class": dict(classes.most_common()),
     "plazi_not_in_col": classes["not_in_col"],
     "reviewed_older_names": dict(sorted(reviewed.items())),
+    "reviewed_other_names": dict(sorted(reviewed_other.items())),
     "union": len(union),
     "plazi_reach": dict(Counter(r["reach"] for r in out_rows).most_common()),
     "plazi_not_in_col_by_reach": dict(Counter(r["reach"] for r in out_rows if r["class"] == "not_in_col").most_common()),

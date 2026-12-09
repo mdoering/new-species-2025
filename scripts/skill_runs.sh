@@ -11,12 +11,14 @@ S=data/derived/skill
 mkdir -p $S
 run() {  # name, extra arguments
   name=$1; shift
-  python3 -I scripts/species_descriptions.py 317037 --coldp-zip "$COLDP" --years 2025 --out $S/$name \
-    --names $S/$name/names.tsv "$@" > $S/$name/summary.txt 2> $S/$name/log.txt || { cat $S/$name/log.txt; exit 1; }
+  mkdir -p $S/$name
+  python3 -I scripts/species_descriptions.py 317037 --coldp-zip "$COLDP" --out $S/$name \
+    "$@" > $S/$name/summary.txt 2> $S/$name/log.txt || { cat $S/$name/log.txt; exit 1; }
 }
-for d in headline accepted_only with_infraspecific; do mkdir -p $S/$d; done
-run headline                                     # the headline: species, accepted names and synonyms
-run accepted_only --accepted-only
-run with_infraspecific --rank species,infraspecific
+run headline --years 2025 --names $S/headline/names.tsv     # the headline: species, accepted names and synonyms
+run accepted_only --years 2025 --names $S/accepted_only/names.tsv --accepted-only
+run with_infraspecific --years 2025 --names $S/with_infraspecific/names.tsv --rank species,infraspecific
+# the same rules for the years before: how COL's counts compare with published yearly rates (no names file)
+run years_2015_2025 --years 2015-2025
 # the headline names file is the one the reconciliation uses
 cmp -s $S/headline/names.tsv data/derived/col_2025_names.tsv && echo "headline names file identical to data/derived/col_2025_names.tsv"

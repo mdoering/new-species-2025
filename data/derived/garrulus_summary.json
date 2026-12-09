@@ -1,16 +1,16 @@
 {
   "current_xr": "317037",
   "journals_with_issn_garrulus": 263,
-  "journals_with_issn_garrulus_only": 63,
-  "journals_with_issn_lower_bound": 801,
-  "journals_with_issn_ours": 738,
+  "journals_with_issn_garrulus_only": 62,
+  "journals_with_issn_lower_bound": 803,
+  "journals_with_issn_ours": 741,
   "names_by_class": {
-    "in the 2025 union": 2128,
+    "in the 2025 union": 2130,
     "in the XR, 2024": 4,
     "in the XR, 2025 but not counted": 32,
     "in the XR, 2026": 47,
-    "in the XR, no year": 204,
-    "in the XR, older name": 435,
+    "in the XR, no year": 203,
+    "in the XR, older name": 434,
     "in the XR, recombination": 101,
     "not in the XR": 27,
     "not in the XR, abbreviated genus": 23

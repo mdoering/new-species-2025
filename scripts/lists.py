@@ -42,7 +42,7 @@ CLB_URL = "https://www.checklistbank.org/dataset/%d/taxon/%s"
 TB_URL = "https://treatment.plazi.org/id/%s"
 MONO_TYPES = {"book", "book-chapter", "monograph", "edited-book", "reference-book", "book-part", "book-section",
               "book-set", "book-series", "book-track", "dissertation", "report", "report-component"}
-VOLUME = re.compile(r"[\s,.]*(?:n\.?\s?s\.?\s+|ns\s+|new series\s+|ser\.?\s*\d+\s*,?\s*|suppl\.?\s*|part\s+|no\.\s*)?(?:vol\.?\s*|volume\s+)?\(?\d+(?:[-–/.]\d+)?"
+VOLUME = re.compile(r"[\s,.]*(?:(?<![A-Za-z])n\.?\s?s\.?\s+|(?<![A-Za-z])ns\s+|new series\s+|ser\.?\s*\d+\s*,?\s*|suppl\.?\s*|part\s+|no\.\s*)?(?:vol\.?\s*|volume\s+)?\(?\d+(?:[-–/.]\d+)?"
                     r"[A-Za-z]?\)?(?:\s*\([^)]*\))*(?:-[A-Za-z]?\d+)?\s*(?::\s*(?:pp?\.\s*)?[\deA-Za-z\[]|,\s+(?:pp?\.\s*)?[\de]\d*)",
                     re.I)
 # a volume and issue that end the citation without pages: "Linzer biologische Beiträge 56(2)."
@@ -56,6 +56,10 @@ AUTHORS_LEFT = re.compile(r"\s&\s|\bet al\b|\b[A-Z]\.$|^in\s|,\s[A-Z]\.|\b[A-Z][
 TITLE_MARKS = re.compile(r"\b(?:sp\.\s?nov|spp\.\s?nov|n\.\s?sp|sp\.\s?n|gen\.\s?nov|new (?:\w+ )?(?:species|genus|subspecies))\b|"
                          r"\((?:Hymenoptera|Coleoptera|Diptera|Lepidoptera|Hemiptera|Araneae|Formicidae|Squamata|Bryozoa)",
                          re.I)
+JOURNALISH = re.compile(r"\b(?:Journal|J\.|Society|Soc\.|Bulletin|Bull\.|Annals|Ann\.|Proceedings|Proc\.|Acta|Revista|"
+                        r"Memoirs|Mem\.|Transactions|Trans\.|Records|Zeitschrift|Academy|Acad\.)", re.I)
+# International Journal of Systematic and Evolutionary Microbiology: the validation lists of bacterial names
+IJSEM = "1466-5026"
 PAGES_ONLY = re.compile(r"\b\d+\s*pp\b|\bpp\.?\s*\d|\b\d+\s*(?:pages|S\.)(?:\W|$)")
 YEARISH = re.compile(r"\(?\b(?:1[89]\d\d|20\d\d)[a-z]?\b\)?\.?|\((?:no date|n\.\s?d\.)\)\.?", re.I)
 STOP = {"the", "of", "and", "de", "la", "le", "des", "du", "et", "and", "for", "in", "a", "an", "di",
@@ -107,8 +111,8 @@ def clean_container(t):
     words.pop()
   t = " ".join(words).strip(" .,;:")
   # series markers: "Elytra, (N.S.)", "Richardiana, N.S", "Catharsius La Revue Nouvelle Série"
-  t = re.sub(r"[,\s]*\(?(?:N\.\s?S\.?|NS|n\.\s?s\.?|nouvelle s[ée]rie|new series|neue folge|N\.\s?F\.?)\)?\.?$", "", t,
-             flags=re.I)
+  t = re.sub(r"(?:[,\s]+\(?|\()(?:N\.\s?S\.?|NS|n\.\s?s\.?|nouvelle s[ée]rie|new series|neue folge|N\.\s?F\.?)\)?\.?$", "",
+             t, flags=re.I)
   return t.strip(" .,;:")
 
 
@@ -124,7 +128,8 @@ def ipni_title(t):
   """IPNI's title without subtitle, place and bracketed romanisation: 'Acta Botanica Mexicana. Patzcuaro'."""
   t = re.sub(r"\s*\[[^\]]*\]", "", t or "")
   t = re.split(r"\s*[;:]\s", t)[0]
-  segs = t.rsplit(". ", 1)
+  ends = [m for m in re.finditer(r"(?<!\bSt)(?<!\bMt)\.\s", t)]
+  segs = [t[:ends[-1].start()], t[ends[-1].end():]] if ends else [t]
   if len(segs) == 2 and len(segs[1].split()) <= 4 and all(w[:1].isupper() or w[:1] in "(&" for w in segs[1].replace(",", " ").split()):
     t = segs[0]
   return t.strip(" .,")
@@ -140,6 +145,13 @@ def abbreviates(short, full):
   'international systematic evolutionary microbiology' (ISO 4 style, stop words dropped by norm_title)."""
   a, f = short.split(), full.split()
   return len(a) == len(f) and len(a) >= 2 and all(w.startswith(x) for x, w in zip(a, f)) and a != f
+
+
+def subtitle(title, q, rest):
+  """True if the register title is the query followed by a subtitle ("Austrobaileya A Journal of Plant Systematics",
+  "Gayana (Concepción)", "Darwiniana nueva serie"), not a longer title ("Fungi Iberici" for "Fungi")."""
+  head = norm_title(re.split(r"\s*[:.(,;–]\s*|\s+-\s+", title)[0])
+  return head == q or bool(re.match(r"(?:a|an|the)\s|.*\b(?:journal|serie|series|bulletin|revista|zeitschrift)\b", rest))
 
 
 def art_key(title):
@@ -241,7 +253,10 @@ def citation_journal(cit, aliases):
     # the journal follows the last author
     m = re.search(r"\s&\s*[^,&]*?(?:,\s|(?<=[a-zà-ž])\.\s)(?=\S)(.+)$", j)
     if m and not re.search(r"\)$", j[:m.start()]):
-      j = re.sub(r"^(?:[A-Z]\.\s?)+(?=[A-Z][a-z])", "", m.group(1))
+      j = m.group(1)
+      stripped = re.sub(r"^(?:[A-Z]\.\s?)+(?=[A-Z][a-z])", "", j)
+      if norm_title(j) not in aliases or len(stripped.split()) > 1:
+        j = stripped
     elif ", " in j and AUTHORS_LEFT.search(j.rsplit(", ", 1)[0]):
       j = j.rsplit(", ", 1)[1]
     j = re.sub(r"^(?:in\s+)?[^.]*\bet al\.,\s*", "", j)
@@ -276,7 +291,7 @@ def citation_journal(cit, aliases):
   for n in range(min(len(words), 14), 0, -1):
     cand = " ".join(words[-n:])
     if re.search(r"(?<![A-Za-z])[a-z]{5,}\.\s", cand):
-      break  # across the end of a sentence: "... eight new species. Diversity"
+      continue  # across the end of a sentence: "... eight new species. Diversity"; a shorter one may start after it
     if n < len(words) and not re.search(r"[.,;:)\]]$", words[-n - 1]):
       continue  # a title starts after punctuation, not inside a longer one: "... Fauna and Environment"
     k = norm_title(cand)
@@ -291,9 +306,18 @@ def citation_journal(cit, aliases):
   last = segs[-1].strip(" .,;:")
   if PUBLISHER.search(last) and len(segs) > 1:
     return segs[0].strip(" .,;:"), "citation, monograph", "monograph"
-  if AUTHORS.search(last) or len(last) < 3 or TITLE_MARKS.search(last):
+  if (AUTHORS.search(last) and norm_title(last) not in aliases) or len(last) < 3 or TITLE_MARKS.search(last):
     return "", "none", ""
   return last, "citation segment", ""
+
+
+def pub_key(doi, cit):
+  """A publication: its DOI, else the citation up to its volume, so that IPNI-style citations of one article
+  ("Austral. Orchid Res. 7: 239 (2025)", "...: 240 (2025)") count once."""
+  if doi:
+    return doi
+  c = re.sub(r"(\d+[A-Za-z]?(?:\s*\([^)]*\))?)\s*:\s*\d.*$", r"\1", strip_tail(cit or ""))
+  return "cit:" + norm_title(c) if c else ""
 
 
 def fmt_people(people):
@@ -354,7 +378,7 @@ def main():
   plazi_by_tr = {p["firstTreatment"]: p for p in plazi}
   plazi_by_col = {}
   for p in plazi:
-    if p["colID"]:
+    if p["colID"] and p["class"] in ("col_2025", "col_spelling", "col_match", "col_variant"):
       plazi_by_col.setdefault(p["colID"], p)
   tb_species = {r["canonical"]: r for r in read_tsv(os.path.join(D, "plazi_tb_species.tsv"))}
   tb_articles = read_tsv(os.path.join(D, "plazi_tb_articles.tsv"))
@@ -367,7 +391,12 @@ def main():
   ipni = [r for r in read_jsonl(os.path.join(R, "lists", "ipni.jsonl.gz")) if r.get("found") and
           first_word_agrees(r["abbreviation"], r["publication"].get("abbreviation"))]
   garrulus = read_tsv(os.path.join(R, "garrulus", "c3_journals.tsv"))
-  review = {norm_title(r["variant"]): r for r in read_tsv(args.review)} if os.path.exists(args.review) else {}
+  review_rows = read_tsv(args.review) if os.path.exists(args.review) else []
+  # "doi:<prefix>" rows: the journal of every DOI with that prefix, where Crossref files them under another journal
+  doi_review = {r["variant"][4:].lower(): r for r in review_rows if r["variant"].startswith("doi:")}
+  review = {norm_title(r["variant"]): r for r in review_rows if not r["variant"].startswith("doi:")}
+  review_type = {**{norm_title(r["title"]): r["type"] for r in review.values() if r["title"]},
+                 **{k: r["type"] for k, r in review.items()}}
   # Crossref's journal register, searched by title: the first candidate whose title matches
   register = []
   for r in read_jsonl(os.path.join(R, "lists", "crossref_journals.jsonl.gz")):
@@ -375,7 +404,8 @@ def main():
     for it in r["items"]:
       t = norm_title(it.get("title"))
       raw_q, raw_t = (re.sub(r"[^a-z ]", "", x.lower()) for x in (clean_container(r["query"]), it.get("title") or ""))
-      ok = q == t or abbreviates(q, t) or (len(q) >= 5 and raw_t.startswith(raw_q + " ") and len(t.split()) <= len(q.split()) + 6)
+      ok = q == t or abbreviates(q, t) or (len(q) >= 5 and raw_t.startswith(raw_q + " ") and
+                                              subtitle(it.get("title") or "", q, raw_t[len(raw_q) + 1:]) and len(t.split()) <= len(q.split()) + 6)
       if review.get(q, {}).get("type") == "noissn":
         ok = False
       ii = [norm_issn(i) for i in it.get("issn") or [] if norm_issn(i)]
@@ -424,7 +454,7 @@ def main():
       if t.get("type") == "print" and norm_issn(t.get("value")):
         preferred[norm_issn(t["value"])] = True
   # reviewed ISSNs: the first is the journal's ID
-  for r in review.values():
+  for r in list(review.values()) + list(doi_review.values()):
     ii = review_issns(r)
     for i in ii[1:]:
       issns.union(ii[0], i)
@@ -575,6 +605,8 @@ def main():
       for n in range(len(words) - 1, 0, -1):
         if not re.search(r"[.,;:)]$", words[-n - 1]):
           continue  # a title starts after punctuation: "... Buprestidae). Onychium", "Vlasenko & al., Phytotaxa"
+        if words[-n - 1].endswith(",") and JOURNALISH.search(" ".join(words[:-n])):
+          continue  # a section of the journal before the comma: "Journal of the Asiatic Society ..., Science"
         sub = " ".join(words[-n:]).strip(" .,;:")
         ks = norm_title(sub)
         if len(ks) >= 4 and ks != k and known(ks):
@@ -629,13 +661,17 @@ def main():
       row.update(cls, classificationFrom=cls_from)
 
       # publication: citation, DOI
-      cit, cit_from, doi = "", "", ""
+      cit, cit_from, doi, validation = "", "", "", False
       if n:
         cit, cit_from, doi = n["referenceCitation"], "COL" if n["referenceCitation"] else "", norm_doi(n["referenceDoi"])
         if not cit and x.get("remarks"):
           m = re.search(r"validly published under the ICNP\.\s*(.+)$", x["remarks"])
           if m:
             cit, cit_from = m.group(1).strip(), "COL remarks (LPSN, effective publication)"
+            ys = [int(y) for y in re.findall(r"\((\d{4})\)", cit)] or [int(y) for y in re.findall(r"\b(?:19|20)\d\d\b", cit)]
+            if ys and ys[0] < 2025:
+              validation = True
+              cit_from = "COL remarks (LPSN, effective publication before 2025, validly published in an IJSEM validation list)"
         if not doi and cit:
           mdoi = re.search(r"\b(10\.\d{4,9}/[^\s,;]+)", cit)
           if mdoi and norm_doi(mdoi.group(1).rstrip(".")) in cr:
@@ -662,8 +698,15 @@ def main():
       row.update(citation=cit, citationFrom=cit_from, doi=doi)
 
       # journal
-      res, pubkey, isbn = None, doi or ("cit:" + norm_title(cit) if cit else ""), ""
-      if c and c.get("type") in MONO_TYPES:
+      res, pubkey, isbn = None, pub_key(doi, cit), ""
+      dov = next((r for pre, r in sorted(doi_review.items()) if doi.startswith(pre)), None) if doi else None
+      if validation:
+        res = (jid_of_issn(IJSEM), "International Journal of Systematic and Evolutionary Microbiology",
+               "LPSN validation list", "journal")
+        pubkey = "validation list:" + pubkey
+      elif dov:
+        res = (jid_of_issn(review_issns(dov)[0]), dov["title"], "DOI prefix; reviewed", dov["type"] or "journal")
+      elif c and c.get("type") in MONO_TYPES:
         book = c.get("container") if c.get("type") not in ("book", "monograph", "edited-book", "reference-book") else c.get("title")
         book = book or c.get("title")
         isbn = sorted(c.get("isbn") or [""])[0]
@@ -700,9 +743,12 @@ def main():
         res = r and (*r, "journal")
       if res:
         jid, title, how, type_ = res
-        if type_ == "journal" and jid.startswith("X-") and norm_title(title) in review:
-          type_ = review[norm_title(title)]["type"] or "journal"
+        rt = review_type.get(norm_title(title)) or review_type.get(norm_title(clean_container(title)))
+        if type_ == "journal" and rt in ("series", "monograph"):
+          type_ = rt
         e = entry(jid, type=type_)
+        if type_ in ("series", "monograph"):
+          e["type"] = type_
         if not jid.startswith(("X-", "ISBN")):
           e["issn"] |= all_issns.get(jid, set()) | {jid}
         if isbn:
@@ -712,7 +758,7 @@ def main():
         if c and c.get("publisher"):
           e["publisher"][c["publisher"]] += 1
         e["species"] += 1
-        e["plaziSpecies"] += 1 if u["inPlazi"] == "yes" else 0
+        e["plaziSpecies"] += 1 if row["plaziTreatmentID"] else 0
         e["publications"].add(pubkey)
         e["how"][how.split(";")[0]] += 1
         row.update(journalID=jid)
@@ -754,16 +800,16 @@ def main():
   # into the group with more species
   by_title = defaultdict(list)
   for r in jrows:
-    if r["type"] == "journal" and r["issn"]:
+    if r["type"] == "journal":
       by_title[norm_title(r["title"])].append(r)
   merged = {}
   for group in by_title.values():
-    if len(group) > 1:
-      group.sort(key=lambda r: (-r["species"], r["journalID"]))
+    if len(group) > 1 and any(r["issn"] for r in group):
+      group.sort(key=lambda r: (not r["issn"], -r["species"], r["journalID"]))
       keep = group[0]
       for r in group[1:]:
         merged[r["journalID"]] = keep["journalID"]
-        keep["issn"] = ";".join(sorted(set(keep["issn"].split(";")) | set(r["issn"].split(";"))))
+        keep["issn"] = ";".join(sorted((set(keep["issn"].split(";")) | set(r["issn"].split(";"))) - {""}))
         for k in ("species", "plaziSpecies"):
           keep[k] += r[k]
         keep["publications"] = len(entries[keep["journalID"]]["publications"] | entries[r["journalID"]]["publications"])
@@ -796,8 +842,9 @@ def main():
              "species_with_journal": sum(1 for r in species_rows if r["journalID"]),
              "citation_from": dict(Counter(r["citationFrom"] or "none" for r in species_rows).most_common()),
              "entries": len(jrows), "entries_by_type": dict(Counter(r["type"] for r in jrows).most_common()),
-             "journals_with_issn": sum(1 for r in jrows if r["type"] != "monograph" and r["issn"]),
-             "journals_without_issn": sum(1 for r in jrows if r["type"] != "monograph" and not r["issn"])}
+             "journals_with_issn": sum(1 for r in jrows if r["type"] == "journal" and r["issn"]),
+             "journals_without_issn": sum(1 for r in jrows if r["type"] == "journal" and not r["issn"]),
+             "series_with_issn": sum(1 for r in jrows if r["type"] == "series" and r["issn"])}
   with open(os.path.join(args.out, "lists_summary.json"), "w", encoding="utf-8") as f:
     json.dump(summary, f, indent=1)
     f.write("\n")
