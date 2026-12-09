@@ -3,7 +3,7 @@
 The range the COL headline sits in: how the count of 2025 species changes with the counting rules.
 
   python3 -I scripts/sensitivity.py --coldp-zip clb-exports/a3b25699-....zip \
-      --names data/derived/col_2025_names.tsv --skill data/derived/skill --out data/derived
+      --names data/derived/col_2025_names.tsv --skill data/derived/skill --out data/derived [--year 2025]
 
 Variants:
   headline              the skill: species, accepted names and synonyms, original combinations (skill_runs.sh)
@@ -17,7 +17,9 @@ Variants:
   plus_recombined       the headline plus species of 2025 that COL only has in a later combination: bracketed
                         authorship with the year 2025, whose original combination is not among the counted names
                         (same epithet stem, a shared author and the same family). The skill drops these by design.
-Writes sensitivity.tsv and recombined_2025.tsv (the names behind plus_recombined). Standard library only.
+Writes sensitivity.tsv and recombined_2025.tsv (the names behind plus_recombined). For another --year, its number
+replaces 2025. The skill totals are read from the skill's TSV (the row of the year), so a run over several years
+serves each of them. Standard library only.
 """
 import argparse
 import csv
@@ -49,12 +51,16 @@ def variant_key(r):
   return parts[0], stem(parts[-1]), first.group(1).lower() if first else ""
 
 
-def skill_total(path):
-  with open(path, encoding="utf-8") as f:
-    for line in f:
-      m = re.match(r"([\d,]+) original descriptions", line)
-      if m:
-        return int(m.group(1).replace(",", ""))
+def skill_total(run_dir, year):
+  """The skill's total for the year: the year's row of its TSV."""
+  if not os.path.isdir(run_dir):
+    return None
+  for name in sorted(os.listdir(run_dir)):
+    if name.startswith("species-descriptions-") and name.endswith(".tsv"):
+      with open(os.path.join(run_dir, name), encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+          if r["year"] == str(year):
+            return int(r["total"])
   return None
 
 
@@ -64,7 +70,9 @@ def main():
   ap.add_argument("--names", required=True)
   ap.add_argument("--skill", default="data/derived/skill")
   ap.add_argument("--out", required=True)
+  ap.add_argument("--year", type=int, default=2025)
   args = ap.parse_args()
+  Y = str(args.year)
 
   with open(args.names, encoding="utf-8", newline="") as f:
     counted = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -96,7 +104,7 @@ def main():
         m = re.match(r"\(([^)]*)\)", auth)
         by = m.group(1) if m else ""
       y = YEAR.search(by or "")
-      if not y or y.group(1) != "2025":
+      if not y or y.group(1) != Y:
         continue
       key = (g(row, "scientificName"), auth)
       if key in seen:
@@ -110,7 +118,7 @@ def main():
                   "merged": g(row, "merged"), "originalCounted": "yes" if has_original else ""})
   rec.sort(key=lambda r: (r["scientificName"], r["authorship"], r["ID"]))
   cols = ["ID", "scientificName", "authorship", "status", "taxGroup", "code", "sourceID", "merged", "originalCounted"]
-  with open(os.path.join(args.out, "recombined_2025.tsv"), "w", encoding="utf-8") as f:
+  with open(os.path.join(args.out, f"recombined_{Y}.tsv"), "w", encoding="utf-8") as f:
     f.write("\t".join(cols) + "\n")
     for r in rec:
       f.write("\t".join(" ".join(r[c].split()) for c in cols) + "\n")
@@ -119,16 +127,16 @@ def main():
   extra = sum(1 for r in rec if not r["originalCounted"])
   rows = [
     ("headline", headline, "species; accepted, provisionally accepted, synonyms; original combinations; 317037"),
-    ("accepted_only", skill_total(os.path.join(args.skill, "accepted_only", "summary.txt")), "skill --accepted-only"),
-    ("with_infraspecific", skill_total(os.path.join(args.skill, "with_infraspecific", "summary.txt")),
+    ("accepted_only", skill_total(os.path.join(args.skill, "accepted_only"), Y), "skill --accepted-only"),
+    ("with_infraspecific", skill_total(os.path.join(args.skill, "with_infraspecific"), Y),
      "skill --rank species,infraspecific"),
     ("canonical_dedup", len({r["scientificName"] for r in counted}), "headline names once per scientific name"),
     ("variant_dedup", len({variant_key(r) for r in counted}),
      "headline names once per genus, epithet stem and first author (spelling variants kept as synonyms)"),
     ("extant_only", headline - len(extinct), f"headline without the {len(extinct)} names COL flags extinct"),
-    ("recombined_2025_all", len(rec), "species with a bracketed 2025 authorship (later combinations of 2025 species)"),
+    (f"recombined_{Y}_all", len(rec), f"species with a bracketed {Y} authorship (later combinations of {Y} species)"),
     ("plus_recombined", headline + extra,
-     f"headline + {extra} bracketed 2025 species whose original combination is not counted"),
+     f"headline + {extra} bracketed {Y} species whose original combination is not counted"),
   ]
   with open(os.path.join(args.out, "sensitivity.tsv"), "w", encoding="utf-8") as f:
     f.write("variant\tspecies\trule\n")

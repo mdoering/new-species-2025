@@ -4,8 +4,10 @@ The clean lists for the Correspondence: every 2025 species of the union, and the
 published them. Offline and deterministic.
 
   python3 -I scripts/lists.py --coldp-zip clb-exports/<export>.zip --derived data/derived --raw data/raw \
-      --review data/review/journal_review.tsv --out data/lists
+      --review data/review/journal_review.tsv --out data/lists [--year 2025]
 
+For another --year, its number replaces 2025 in the file names and rules below. The Garrulus journals
+(data/raw/garrulus/c3_journals.tsv) are used as known titles where the file exists.
 species_2025.tsv   one row per species of the union (COL26.11 XR + Plazi only + COL misdated), alphabetical:
                    name, authorship, origin, taxonomic group, kingdom to family (COL's; TreatmentBank's for
                    species COL lacks), COL ID and ChecklistBank URL, TreatmentBank treatment ID and URL, citation
@@ -369,16 +371,17 @@ def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   for a in ("--coldp-zip", "--derived", "--raw", "--review", "--out"):
     ap.add_argument(a, required=True)
+  ap.add_argument("--year", type=int, default=2025)
   args = ap.parse_args()
-  D, R = args.derived, args.raw
+  D, R, Y = args.derived, args.raw, args.year
 
-  names = {r["ID"]: r for r in read_tsv(os.path.join(D, "col_2025_names.tsv"))}
-  union = read_tsv(os.path.join(D, "union_2025_names.tsv"))
-  plazi = read_tsv(os.path.join(D, "plazi_2025_names.tsv"))
+  names = {r["ID"]: r for r in read_tsv(os.path.join(D, f"col_{Y}_names.tsv"))}
+  union = read_tsv(os.path.join(D, f"union_{Y}_names.tsv"))
+  plazi = read_tsv(os.path.join(D, f"plazi_{Y}_names.tsv"))
   plazi_by_tr = {p["firstTreatment"]: p for p in plazi}
   plazi_by_col = {}
   for p in plazi:
-    if p["colID"] and p["class"] in ("col_2025", "col_spelling", "col_match", "col_variant"):
+    if p["colID"] and p["class"] in (f"col_{Y}", "col_spelling", "col_match", "col_variant"):
       plazi_by_col.setdefault(p["colID"], p)
   tb_species = {r["canonical"]: r for r in read_tsv(os.path.join(D, "plazi_tb_species.tsv"))}
   tb_articles = read_tsv(os.path.join(D, "plazi_tb_articles.tsv"))
@@ -390,7 +393,8 @@ def main():
   # IPNI's record of a name can link an older publication of it: keep only those whose abbreviation agrees
   ipni = [r for r in read_jsonl(os.path.join(R, "lists", "ipni.jsonl.gz")) if r.get("found") and
           first_word_agrees(r["abbreviation"], r["publication"].get("abbreviation"))]
-  garrulus = read_tsv(os.path.join(R, "garrulus", "c3_journals.tsv"))
+  gpath = os.path.join(R, "garrulus", "c3_journals.tsv")
+  garrulus = read_tsv(gpath) if os.path.exists(gpath) else []
   review_rows = read_tsv(args.review) if os.path.exists(args.review) else []
   # "doi:<prefix>" rows: the journal of every DOI with that prefix, where Crossref files them under another journal
   doi_review = {r["variant"][4:].lower(): r for r in review_rows if r["variant"].startswith("doi:")}
@@ -669,9 +673,9 @@ def main():
           if m:
             cit, cit_from = m.group(1).strip(), "COL remarks (LPSN, effective publication)"
             ys = [int(y) for y in re.findall(r"\((\d{4})\)", cit)] or [int(y) for y in re.findall(r"\b(?:19|20)\d\d\b", cit)]
-            if ys and ys[0] < 2025:
+            if ys and ys[0] < Y:
               validation = True
-              cit_from = "COL remarks (LPSN, effective publication before 2025, validly published in an IJSEM validation list)"
+              cit_from = f"COL remarks (LPSN, effective publication before {Y}, validly published in an IJSEM validation list)"
         if not doi and cit:
           mdoi = re.search(r"\b(10\.\d{4,9}/[^\s,;]+)", cit)
           if mdoi and norm_doi(mdoi.group(1).rstrip(".")) in cr:
@@ -690,7 +694,7 @@ def main():
         cit, cit_from = fmt_crossref(c), "Crossref"
       if not cit and p:
         j = (p["journals"] or "").split(";")[0]
-        cit = f"{u['authorship']} (2025). {j}." if j else ""
+        cit = f"{u['authorship']} ({Y}). {j}." if j else ""
         cit_from = "TreatmentBank (authority and journal only)" if cit else ""
         if doi:
           cit += f" https://doi.org/{doi}"
@@ -829,8 +833,8 @@ def main():
            "journalID"]
   jcols = ["journalID", "title", "type", "issn", "isbn", "publisher", "species", "publications", "plaziSpecies",
            "treatmentBankJournal", "identifiedBy", "otherTitles"]
-  for path, cols, rows in ((os.path.join(args.out, "species_2025.tsv"), scols, species_rows),
-                           (os.path.join(args.out, "journals_2025.tsv"), jcols, jrows)):
+  for path, cols, rows in ((os.path.join(args.out, f"species_{Y}.tsv"), scols, species_rows),
+                           (os.path.join(args.out, f"journals_{Y}.tsv"), jcols, jrows)):
     with open(path, "w", encoding="utf-8", newline="") as f:
       f.write("\t".join(cols) + "\n")
       for r in rows:

@@ -85,6 +85,12 @@ sh scripts/derive.sh
 
 All scripts are Python 3 standard library only (tested with 3.13), run with `python3 -I`, paths as arguments.
 `clb_match.py` needs `plazi_match_requests.tsv` from a first `reconcile.py` run; a rerun with the cache answers them.
+
+**Other years.** The fetch and derive scripts take `--year` (default 2025), and `skill_runs.sh` and `derive.sh` take
+`YEAR` and the directories as environment variables (see their headers): `tb_fetch.py --year 2022` into its own
+directory, `YEAR=2022 … sh scripts/skill_runs.sh`, then `YEAR=2022 … sh scripts/derive.sh`. COL26.11 XR serves every
+year, as do the ChecklistBank and GBIF fetches. The hand reviews, the SQL checks, Garrulus and the report are made for
+2025 only; another year's union is unreviewed unless review files are given.
 `lists_fetch.py` searches the journal registers for the titles a previous `lists.py` run left without ISSN; with the
 committed caches it fetches nothing and `derive.sh` rebuilds the lists as they are.
 

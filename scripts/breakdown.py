@@ -3,11 +3,11 @@
 Breaks the 2025 figures down by taxGroup and by nomenclatural code.
 
   python3 -I scripts/breakdown.py --union data/derived/union_2025_names.tsv \
-      --plazi data/derived/plazi_2025_names.tsv --vocab data/raw/clb/vocab_taxgroup.json --out data/derived
+      --plazi data/derived/plazi_2025_names.tsv --vocab data/raw/clb/vocab_taxgroup.json --out data/derived [--year 2025]
 
 Writes breakdown_taxgroup.tsv (every group of the CLB TaxGroup vocabulary in hierarchy order, each including its
 subgroups, then 'unknown'), breakdown_code.tsv, and breakdown_taxgroup_code.tsv (top level groups x code).
-Columns:
+Columns (for another --year, its number replaces 2025):
   col                 2025 species in COL26.11 XR (the skill's count)
   col_via_plazi       ... whose source dataset is in the Plazi installation (article datasets merged by the XR)
   col_via_base        ... from a curated checklist of the base release
@@ -58,7 +58,9 @@ def main():
   ap.add_argument("--plazi", required=True)
   ap.add_argument("--vocab", required=True)
   ap.add_argument("--out", required=True)
+  ap.add_argument("--year", type=int, default=2025)
   args = ap.parse_args()
+  in_col = f"plazi_in_col_{args.year}"
   vocab = {g["name"]: g for g in json.load(open(args.vocab, encoding="utf-8"))}
   order = list(vocab) + ["unknown"]
 
@@ -86,7 +88,7 @@ def main():
   stray = {ALIASES.get(r["taxGroup"], r["taxGroup"]) for r in union + plazi} - set(vocab) - {""}
   if stray:
     raise SystemExit(f"taxGroups missing from the vocabulary, add them to ALIASES: {sorted(stray)}")
-  cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "col_and_plazi", "plazi", "plazi_in_col_2025", "plazi_only",
+  cols = ["col", "col_via_plazi", "col_via_base", "col_via_xr_other", "col_and_plazi", "plazi", in_col, "plazi_only",
           "col_misdated", "col_undated", "union", "plazi_share", "journals"]
 
   def tally(key_fn, keys):
@@ -113,8 +115,8 @@ def main():
     for r in plazi:
       for k in key_fn(r["taxGroup"], r["code"]):
         t[k]["plazi"] += 1
-        if r["class"] == "col_2025":
-          t[k]["plazi_in_col_2025"] += 1
+        if r["class"] == f"col_{args.year}":
+          t[k][in_col] += 1
         if r["class"] == "not_in_col":
           t[k]["plazi_only"] += 1
     rows = []

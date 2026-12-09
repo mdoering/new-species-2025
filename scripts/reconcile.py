@@ -5,7 +5,10 @@ Reconciles the Plazi (TreatmentBank) new species of 2025 with COL26.11 XR and bu
   python3 -I scripts/reconcile.py --coldp-zip clb-exports/a3b25699-2de1-4bc5-a4e7-24a3f822eb6b.zip \
       --col-names data/derived/col_2025_names.tsv --tb-species data/derived/plazi_tb_species.tsv \
       --tb-articles data/derived/plazi_tb_articles.tsv --gbif data/raw/gbif/plazi_installation_datasets.tsv.gz \
-      --clb data/raw/clb --out data/derived
+      --clb data/raw/clb --out data/derived [--year 2025]
+
+--year sets the year of the comparison (default 2025): it replaces 2025 in the classes and file names below, and
+2024 and 2026 are then the years before and after it.
 
 Inputs are the extended ColDP export of 317037 (outside the repository, identified by export key and SHA-256 in
 the README), the skill's names file, the TreatmentBank tables, the GBIF Plazi installation list and the CLB fetch
@@ -56,7 +59,7 @@ HIGHER = {"genus", "family", "order", "class", "phylum", "kingdom"}
 YEAR = re.compile(r"(?<!\d)(1[5-9]\d\d|20\d\d)(?!\d)")
 ENDINGS = re.compile(r"(ensis|ense|iae|ae|us|um|is|os|on|a|e|i)$")
 # Plazi classes that are the same species as the COL usage they point to
-SAME_SPECIES = ("col_2025", "col_spelling", "col_match", "col_variant")
+SAME_SPECIES = ("col_{year}", "col_spelling", "col_match", "col_variant")
 # Plazi classes the union adds to COL's 2025 species, with their origin
 ORIGIN = {"not_in_col": "Plazi only", "col_misdated": "COL misdated", "col_undated": "COL undated"}
 KINGDOM_CODE = {"Animalia": "zoological", "Plantae": "botanical", "Fungi": "botanical", "Chromista": "botanical",
@@ -203,10 +206,13 @@ def main():
   ap.add_argument("--gbif", required=True)
   ap.add_argument("--clb", required=True)
   ap.add_argument("--out", required=True)
+  ap.add_argument("--year", type=int, default=2025)
   ap.add_argument("--review", help="reviewed verdicts for col_other_year names (canonical, colID, verdict, note)")
   ap.add_argument("--names-review", help="reviewed verdicts for names of the other classes (canonical, class, colID, "
                                          "verdict, note)")
   args = ap.parse_args()
+  Y = args.year
+  same_species = tuple(c.format(year=Y) for c in SAME_SPECIES)
 
   vocab = {g["name"]: g for g in json.load(open(os.path.join(args.clb, "vocab_taxgroup.json"), encoding="utf-8"))}
 
@@ -263,7 +269,7 @@ def main():
     names_review = {(r["canonical"], r["class"]): (r["verdict"], r["colID"], r["note"]) for r in read_tsv(args.names_review)}
   plazi_canon = {p["canonical"] for p in plazi}
   col25_by_id = {r["ID"]: {"ID": r["ID"], "scientificName": r["scientificName"], "authorship": r["authorship"],
-                           "year": 2025, "status": r["status"], "code": r["code"], "taxGroup": r["taxGroup"]}
+                           "year": Y, "status": r["status"], "code": r["code"], "taxGroup": r["taxGroup"]}
                  for r in col25}
   col25_genus = defaultdict(list)
   col25_epithet = defaultdict(list)
@@ -311,15 +317,15 @@ def main():
     cls, cu, detail = None, None, ""
     if canon in col25_canon:
       # homonyms or duplicates with other authors: the one sharing an author with Plazi, then the lowest id
-      cls, cu = "col_2025", min(col25_canon[canon], key=lambda u: (not (auth & surnames(u["authorship"])), u["ID"]))
+      cls, cu = f"col_{Y}", min(col25_canon[canon], key=lambda u: (not (auth & surnames(u["authorship"])), u["ID"]))
     elif canon in species:
       us = species[canon]
       by_year = {u["year"] for u in us}
-      if 2025 in by_year:
-        cls, cu = "col_2025_uncounted", next(u for u in us if u["year"] == 2025)
+      if Y in by_year:
+        cls, cu = f"col_{Y}_uncounted", next(u for u in us if u["year"] == Y)
         detail = "bracketed or basionym authorship" if cu["authorship"].startswith("(") or cu["basionymYear"] else "other rule"
-      elif 2024 in by_year or 2026 in by_year:
-        y = 2024 if 2024 in by_year else 2026
+      elif Y - 1 in by_year or Y + 1 in by_year:
+        y = Y - 1 if Y - 1 in by_year else Y + 1
         cls, cu = f"col_{y}", next(u for u in us if u["year"] == y)
       elif any(by_year - {None}):
         cls, cu = "col_other_year", min((u for u in us if u["year"]), key=lambda u: u["year"])
@@ -329,13 +335,13 @@ def main():
       # a later combination of the Plazi species: bracketed or basionym authorship of 2025 sharing an author, in the
       # same kingdom. An original combination in another genus is another species with the same epithet.
       other = [u for u in by_epithet.get(ep, []) if u["genus"] != canon.split(" ")[0]
-               and (u["authorship"].startswith("(") or u["basionymYear"]) and 2025 in (u["year"], u["basionymYear"])
+               and (u["authorship"].startswith("(") or u["basionymYear"]) and Y in (u["year"], u["basionymYear"])
                and auth & surnames(u["authorship"]) and (not p["kingdom"] or not u["kingdom"] or p["kingdom"] == u["kingdom"])]
       if other:
         cls, cu = "col_other_genus", other[0]
     if cls is None:
       var = [u for u in by_stem.get((canon.split(" ")[0], stem(ep)), []) if u["epithet"] != ep
-             and (u["year"] in (2024, 2025, 2026, None))]
+             and (u["year"] in (Y - 1, Y, Y + 1, None))]
       if var:
         cls, cu = "col_spelling", var[0]
     if cls is None:
@@ -404,8 +410,8 @@ def main():
             "colStatus", "colPath", "taxGroup", "code", "placedBy", "kingdom", "order", "family", "treatments",
             "articles", "gbifTaxonIds", "articleGbifKeys", "articleClbKeys", "reach", "articleDois", "journals",
             "issns", "firstPubDate", "firstUploadDate", "firstTreatment"]
-  write_tsv(os.path.join(args.out, "plazi_2025_names.tsv"), header, sorted(out_rows, key=lambda r: r["canonical"]))
-  write_tsv(os.path.join(args.out, "col_2025_paths.tsv"), ["ID", "path", "merged", "sourceID", "sourceTitle", "sourceGbifKey"],
+  write_tsv(os.path.join(args.out, f"plazi_{Y}_names.tsv"), header, sorted(out_rows, key=lambda r: r["canonical"]))
+  write_tsv(os.path.join(args.out, f"col_{Y}_paths.tsv"), ["ID", "path", "merged", "sourceID", "sourceTitle", "sourceGbifKey"],
             sorted(paths, key=lambda r: r["ID"]))
   write_tsv(os.path.join(args.out, "plazi_match_requests.tsv"), ["scientificName", "authorship"],
             sorted(requests, key=lambda r: (r["scientificName"], r["authorship"])))
@@ -413,7 +419,7 @@ def main():
   # union: every COL 2025 name, plus the Plazi names COL does not have at all
   plazi_by_col = defaultdict(list)
   for r in out_rows:
-    if r["class"] in SAME_SPECIES:
+    if r["class"] in same_species:
       plazi_by_col[r["colID"]].append(r["canonical"])
   union = []
   for r in col25:
@@ -430,7 +436,7 @@ def main():
       union.append({"origin": ORIGIN[r["class"]], "name": r["canonical"], "authorship": r["authority"], "colID": "",
                     "plaziTreatment": r["firstTreatment"], "inPlazi": "yes", "path": "", "taxGroup": r["taxGroup"],
                     "code": r["code"], "journal": r["journals"], "issn": r["issns"], "doi": r["articleDois"]})
-  write_tsv(os.path.join(args.out, "union_2025_names.tsv"),
+  write_tsv(os.path.join(args.out, f"union_{Y}_names.tsv"),
             ["origin", "name", "authorship", "colID", "plaziTreatment", "inPlazi", "path", "taxGroup", "code",
              "journal", "issn", "doi"], sorted(union, key=lambda r: (r["origin"], r["name"], r["authorship"], r["colID"])))
 
@@ -440,9 +446,9 @@ def main():
                      for r in out_rows if r["canonical"] in older_reviewed and r["class"] in ("col_misdated", "col_other_year", "not_in_col"))
   reviewed_other = Counter(f"{c} -> {v}" for (_, c), (v, _, _) in names_review_all.items())
   summary = {
-    "col_2025": len(col25),
-    "col_2025_by_path": dict(sorted(Counter(p["path"] for p in paths).items())),
-    "col_2025_ids_without_plazi_epithet": len(missing_ids),
+    f"col_{Y}": len(col25),
+    f"col_{Y}_by_path": dict(sorted(Counter(p["path"] for p in paths).items())),
+    f"col_{Y}_ids_without_plazi_epithet": len(missing_ids),
     "plazi_species_names": len(out_rows),
     "plazi_by_class": dict(classes.most_common()),
     "plazi_not_in_col": classes["not_in_col"],

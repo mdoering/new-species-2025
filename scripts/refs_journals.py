@@ -4,8 +4,10 @@ Publications and journals of the 2025 species (union of COL and Plazi).
 
   python3 -I scripts/refs_journals.py --names data/derived/col_2025_names.tsv \
       --union data/derived/union_2025_names.tsv --plazi data/derived/plazi_2025_names.tsv \
-      --tb-articles data/derived/plazi_tb_articles.tsv --crossref data/raw/crossref/works.jsonl.gz --out data/derived
+      --tb-articles data/derived/plazi_tb_articles.tsv --crossref data/raw/crossref/works.jsonl.gz --out data/derived \
+      [--year 2025]
 
+For another --year, its number replaces 2025 in the file names.
 references_2025.tsv  one row per publication describing at least one 2025 species of the union. Identity: the DOI,
                      else the normalised citation of COL's reference, else the Plazi article. Columns: key, citation,
                      doi, journal, issn, type, species, inCol, plaziListed, plaziArticle, colReferenceIDs.
@@ -84,6 +86,7 @@ def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   for a in ("--names", "--union", "--plazi", "--tb-articles", "--crossref", "--out"):
     ap.add_argument(a, required=True)
+  ap.add_argument("--year", type=int, default=2025)
   args = ap.parse_args()
 
   cr = {}
@@ -194,7 +197,7 @@ def main():
     routes[route] += 1
 
   refs = sorted(pubs.values(), key=lambda p: p["key"])
-  with open(os.path.join(args.out, "references_2025.tsv"), "w", encoding="utf-8") as f:
+  with open(os.path.join(args.out, f"references_{args.year}.tsv"), "w", encoding="utf-8") as f:
     cols = ["key", "citation", "doi", "journal", "issn", "type", "year", "species", "inCol", "plaziListed",
             "plaziArticle", "identifiedBy", "colReferenceIDs"]
     f.write("\t".join(cols) + "\n")
@@ -225,7 +228,7 @@ def main():
                  "inCol": j["inCol"], "plaziListed": j["plaziListed"], "plaziProcessed": "yes" if processed else "",
                  "identifiedBy": ";".join(r for r, _ in j["routes"].most_common()), "key": key})
   rows.sort(key=lambda r: (-r["species"], r["key"]))
-  with open(os.path.join(args.out, "journals_first_pass_2025.tsv"), "w", encoding="utf-8") as f:
+  with open(os.path.join(args.out, f"journals_first_pass_{args.year}.tsv"), "w", encoding="utf-8") as f:
     cols = ["journal", "issn", "publications", "species", "inCol", "plaziListed", "plaziProcessed", "identifiedBy", "key"]
     f.write("\t".join(cols) + "\n")
     for r in rows:

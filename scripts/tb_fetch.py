@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Fetches the 2025 new species treatments and their articles from the Plazi TreatmentBank statistics API.
+Fetches the new species treatments of one year (default 2025) and their articles from the Plazi TreatmentBank
+statistics API.
 
   python3 -I scripts/tb_fetch.py data/raw/tb [--year 2025]
 

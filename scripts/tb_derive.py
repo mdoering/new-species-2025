@@ -2,9 +2,10 @@
 """
 Turns the raw TreatmentBank responses (tb_fetch.py) into tables.
 
-  python3 -I scripts/tb_derive.py data/raw/tb data/derived
+  python3 -I scripts/tb_derive.py data/raw/tb data/derived [--year 2025]
 
-Writes:
+The raw directory holds the responses tb_fetch.py fetched for one year (its --year); --year only names that year in
+the summary. Writes:
   plazi_tb_treatments.tsv  one row per treatment of a 2025 article whose tax.status is a spelling of "new species"
   plazi_tb_species.tsv     one row per distinct species name (genus + species epithet) of those at rank species,
                            with the number of treatments and articles, the GBIF and CoL links and the journals
@@ -80,6 +81,7 @@ def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   ap.add_argument("raw")
   ap.add_argument("out")
+  ap.add_argument("--year", type=int, default=2025)
   args = ap.parse_args()
   os.makedirs(args.out, exist_ok=True)
   spellings = json.load(open(os.path.join(args.raw, "status_spellings.json"), encoding="utf-8"))
@@ -168,7 +170,7 @@ def main():
     "species_articles": len({t["DocArticleUuid"] for t in sp}),
     "species_journals": len({t["BibSource"] for t in sp if t.get("BibSource")}),
     "species_issns": len({t["PubLnkIssn"] for t in sp if t.get("PubLnkIssn")}),
-    "dio_articles_2025": len(arts),
+    f"dio_articles_{args.year}": len(arts),
     "dio_articles_with_spnov": len(with_spnov),
     "dio_spnov_treatments": sum(spnov_dio.values()),
     "dio_articles_with_spnov_and_clb": sum(1 for u in with_spnov if arts[u].get("DocClbId")),
